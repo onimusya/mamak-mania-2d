@@ -1,0 +1,87 @@
+# ---------------------------------------------------------------
+# Mamak Mania .gitignore
+# Rule of thumb: secrets, local tool state, third-party captures,
+# raw AI generations and build/test output never get committed.
+# ---------------------------------------------------------------
+
+# Dependencies
+node_modules/
+.pnpm-store/
+.yarn/
+.npm/
+
+# Builds and caches
+dist/
+dist-ssr/
+build/
+.vite/
+.cache/
+.turbo/
+*.tsbuildinfo
+.eslintcache
+.stylelintcache
+
+# Tests and reports (curated evidence goes to progress/shots instead)
+coverage/
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+.vitest/
+
+# Secrets and local environment. NEVER commit keys.
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+id_rsa*
+secrets/
+.secrets/
+.npmrc
+.media-gen/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Agent and tool scratch space
+.playwright-mcp/
+.agents/
+.worktrees/
+outputs/
+.kiro/settings/
+
+# Third-party reference captures (copyrighted, local study only)
+.research/
+
+# Raw AI generations (large). Cleaned, game-ready results are committed.
+assets/_raw/
+assets/**/_work/
+
+# Python tooling for asset scripts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/*
+!.vscode/extensions.json
