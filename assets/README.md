@@ -11,7 +11,7 @@ Source of truth for all art and audio. Specs, folder layout, naming, sheet forma
 | `fonts/` | Pixel fonts with their licence files, generated bitmap fonts |
 | `audio/` | Music, SFX and voices with a README of sources, voices and loudness |
 | `prompts/` | One JSON per generated asset: provider, model, prompt, parameters, seed, date, cost |
-| `ledger.csv` | Every generation call with its estimated cost. Total must stay at or below $50 |
+| `ledger.csv` | Every generation call with its estimated cost. Total must stay at or below $100 (audio included) |
 | `_raw/` | Raw generations, git-ignored |
 
 Pipeline usage (process, check, preview) is added here by task 05.

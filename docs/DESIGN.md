@@ -421,21 +421,21 @@ A sheet that passes the checks still needs a critic verdict (consistency, readab
 
 ---
 
-## 16. Generation budget ($50 total)
+## 16. Generation budget ($100 total, all generation including audio)
 
 | Task | Cap (USD) |
 |---|---|
-| 04 Style exploration and reference screens | 12 |
-| 05 Pipeline samples | 2 |
-| 06 Ali | 6 |
-| 07 Anneh Rajan | 5 |
-| 08 Supporting cast | 6 |
-| 09 Items, hazards, VFX | 5 |
-| 10 Environments and title art | 5 |
-| 11 UI kit and logo | 3 |
+| 04 Style exploration and reference screens | 20 |
+| 05 Pipeline samples | 3 |
+| 06 Ali | 14 |
+| 07 Anneh Rajan | 10 |
+| 08 Supporting cast | 12 |
+| 09 Items, hazards, VFX | 8 |
+| 10 Environments and title art | 10 |
+| 11 UI kit and logo | 6 |
 | 20 Mamak audio (ElevenLabs) | 4 |
 | 26 Pasar Malam audio | 1 |
-| Reserve | 1 |
+| Reserve (released by the lead on request) | 12 |
 
 Rules: check the provider's current published price before each batch and log every call in `assets/ledger.csv`. Explore with cheaper models, use premium models only for finals. A task that would exceed its cap stops and reports to the lead agent. Redrawing in code costs nothing and is allowed after a failed critic verdict.
 
@@ -443,3 +443,4 @@ Rules: check the provider's current published price before each batch and log ev
 
 ## Change log
 - 2026-11-29: v1.0.
+- 2026-11-29: generation budget raised from $50 to $100 by the user; caps in section 16 re-split.

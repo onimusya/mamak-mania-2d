@@ -90,7 +90,7 @@ pending/ --builder starts--> in-progress/ --builder done--> testing/ --critic PA
 ## 9. Asset generation rules
 - Load the `media-generation` skill before generating. CLI: `node "C:\Users\franc\.kiro\skills\media-generation\scripts\media-gen.mjs" <command> ... --json`. Use `--dry-run` when unsure. Never use `--overwrite` without the user's confirmation; write each output to a new path.
 - Raw outputs go to `assets/_raw/<task-id>/` (git-ignored). Cleaned, game-ready files go to the folders in DESIGN.md section 15.
-- Log every generation call in `assets/ledger.csv` with an estimated cost from the provider's current published price, and save the prompt and parameters in `assets/prompts/`. Respect the per-task caps in DESIGN.md section 16 and the $50 total. Stop and report if a cap would be exceeded.
+- Log every generation call in `assets/ledger.csv` with an estimated cost from the provider's current published price, and save the prompt and parameters in `assets/prompts/`. Respect the per-task caps in DESIGN.md section 16 and the $100 total (all generation, audio included). Stop and report if a cap would be exceeded.
 - Every sheet passes the automated checks, then a critic. After a failed critic verdict, redrawing the asset as pixel art in code is allowed.
 - No third-party art, fonts or audio without a verified licence recorded next to the files. Never use Stardew Valley assets.
 

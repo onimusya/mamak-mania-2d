@@ -19,7 +19,7 @@ Entry format:
 ---
 
 ## 2026-11-29 · task-20261129-01 · Requirements, plan and project documents
-- Status: done (waiting for the user's plan approval before building)
+- Status: done (plan approved by the user on 2026-11-29; generation budget raised to $100, audio included)
 - Builder: lead agent (Claude Opus 5.5), no sub-agents
 - Critic: the user (requirements approved 2026-11-29)
 - What was done:
@@ -28,6 +28,6 @@ Entry format:
   - Two batches of requirement questions answered; requirements summary approved, including a public repo and a style checkpoint before sprite generation.
   - Wrote AGENTS.md, docs/SPEC.md (3 phases with acceptance criteria F1-F8, E1-E7, X1-X4), docs/DESIGN.md, this file, the task template, tasks 02-27, the assets skeleton and ledger, and a secure .gitignore.
 - Evidence: the documents themselves; research captures in git-ignored `.research/`.
-- Commits: initial commit (docs: project plan, spec, design and task board).
+- Commits: 331649b docs: project plan, spec, design guide, agent rules and task board; ec661f4 docs(task-20261129-02): add .gitattributes to scaffold scope; plus the budget update commit.
 - Biggest remaining gap: nothing is built yet; the art style is unproven until task 04's blind judging and the user's checkpoint.
 - Next: user approves the plan, then tasks 02 (scaffold, repo, CI, Pages) and 04 (style exploration and reference screens) start in parallel, followed by 03.

@@ -421,7 +421,7 @@ Scope: tasks 02-15. Project setup, CI and Pages deploy, progress page, reference
 Acceptance criteria:
 - **F1 Deploy.** Public repo exists; CI (lint, typecheck, unit, build, smoke) is green on the latest commit; GitHub Pages serves that commit; the progress page shows it.
 - **F2 References.** R01-R16 exist at desktop and phone sizes (R13 phone portrait only) as honest pixel art at the logical resolution, and the user approved the style at the checkpoint.
-- **F3 Art set.** Every sprite sheet, background and UI asset for both modes is in `assets/`, passes the automated pipeline checks (DESIGN.md section 15) and has a passing critic verdict, or was redrawn in code after a failed verdict. The cost ledger total is at most $50.
+- **F3 Art set.** Every sprite sheet, background and UI asset for both modes is in `assets/`, passes the automated pipeline checks (DESIGN.md section 15) and has a passing critic verdict, or was redrawn in code after a failed verdict. The cost ledger total is at most $100 (all generation, audio included).
 - **F4 Rules.** Unit tests cover every rule in sections 6 and 7 including fairness constraints; a determinism test replays a seeded input log to an identical event log.
 - **F5 Flow.** A scripted Playwright run goes Preloader -> Title -> Mode select -> Mamak -> catches, a perfect, a drop, a bomb hit, a meter-full life loss -> game over -> results -> initials -> retry, on every test viewport, with zero console errors. High score and settings survive a reload.
 - **F6 Controls.** Keyboard and touch each complete a full run; touch hit areas measure at least 48 CSS px; simultaneous run + jump touch works; pause on blur and on portrait rotation works.
@@ -484,3 +484,4 @@ Content from these sources was summarised and rephrased for compliance with lice
 
 ## Change log
 - 2026-11-29: v1.0 written from the approved requirements summary.
+- 2026-11-29: plan approved by the user; generation budget raised from $50 to $100 (all generation, audio included).
