@@ -1,0 +1,35 @@
+{
+  "id": "style-R05-gameplay-early.desktop.flux-2-pro",
+  "task": "task-20261129-04",
+  "purpose": "style exploration candidate for blind judging (work item 1)",
+  "screen": "R05",
+  "file": "R05-gameplay-early.desktop",
+  "variant": "desktop",
+  "logical_size": [
+    640,
+    360
+  ],
+  "provider": "fal",
+  "model": "fal-ai/flux-2-pro",
+  "parameters": {
+    "size": "1920x1080",
+    "n": 1
+  },
+  "seed": null,
+  "cli": "media-gen image generate --provider fal --model fal-ai/flux-2-pro --size 1920x1080 --prompt <prompt> --output assets/_raw/task-20261129-04/style/flux-2-pro/R05-gameplay-early.desktop.jpg --json",
+  "prompt": "A gameplay screenshot of 'Mamak Mania', a cute 2D arcade game in which a waiter runs around a Malaysian mamak restaurant at night catching food thrown by the chef. Single fixed screen, flat side view, no perspective tilt, landscape 16:9.\n\nLayout from top to bottom:\n1. Top 11%: ceiling with two ceiling fans, white fluorescent tube lights and a line of warm string-light bulbs.\n2. From 11% to 42%: back wall of mint-green square tiles with a red-and-yellow price board reading 'ROTI CANAI RM1.50' and 'TEH TARIK RM2.00', a round wall clock, a small wall TV showing a green football pitch, and a string of small Malaysian flag bunting.\n3. From 42% to 56%: a long stainless-steel kitchen counter spanning almost the full width, used as a raised platform. On its left, a flat roti griddle and two steaming curry pots; at its right end, a drinks station with glass mugs. Anneh Rajan stands on the counter platform left of centre, one arm raised in a throwing pose.\n4. From 56% to 84%: dining area with cream marble-top tables and red and blue plastic stools, calm and low in contrast as a backdrop.\n5. The floor line is at 84% of the height. Ali runs to the right along it with his tray held up; he is about 18% of the screen height tall.\n6. Bottom 16%: the front edge of a beige terrazzo floor.\n\nIn the air between the chef and Ali, each small (about 7% of the screen height): a roti canai (flat round golden flatbread), a nasi lemak (green banana-leaf pyramid parcel) and a satay bundle (three brown meat skewers on pale sticks). Directly below each item, a small dark oval shadow on the floor. Keep the air above the floor calm and uncluttered so the food reads instantly.\n\nHUD, small and tidy, in the same pixel art:\n- Top-left corner: a small brushed-steel panel with corner rivets showing 'SCORE' and '001250', with 'BEST 004800' and a tiny 'LV 1' chip beneath it.\n- Top-right corner: three red pixel hearts and a small square pause button; under the hearts, a tiny chef-face icon followed by three small rectangular meter segments, the first filled red and the other two empty.\n\nCharacters (keep them exactly like this):\n- Ali, the player: a young trainee waiter of about 18 with messy black hair, a white short-sleeve shirt, a red apron that is slightly too big, a chequered towel over one shoulder, black trousers and sandals. He holds a round steel tray flat above his head with one hand.\n- Anneh Rajan, the thrower: the mamak restaurant owner and roti master in his 40s, with a thick moustache, a warm proud smile, a white vest-style shirt with rolled sleeves and a checked kain pelikat sarong. A lovable showman, drawn with respect, never as a caricature.\n\nArt style: polished, cosy indie-game pixel art with a distinct Malaysian identity. The picture is one 640x360-pixel game screen enlarged with nearest-neighbour scaling, so every art pixel is a crisp square block of the same size, about 640 art pixels across the full width. No anti-aliasing, no blur, no smooth gradients, no painterly texture, no 3D rendering, no photorealism. Warm saturated colours against cool night blues; 1-pixel outlines in dark brown or dark navy, never pure black; 3 to 4 shading tones per material with light from the top-left; chunky rounded shapes; cute characters with big expressive eyes and friendly faces.\n\nText: only the words given in quotes, spelled exactly, in a chunky pixel font with a 1-pixel dark drop shadow; no other writing anywhere. The image is the game screen itself, full-bleed from edge to edge, with no watermark, signature or frame around it.",
+  "date": "2026-11-29T01:05:41+08:00",
+  "est_cost_usd": 0.0,
+  "price_source": "https://fal.ai/models/fal-ai/flux-2-pro/llms.txt ($0.03 first MP + $0.015 per extra MP, rounded up; 1920x1080 = $0.045)",
+  "estimate": "about 2 MP output, rounded up to 2 MP = $0.045",
+  "raw_output": null,
+  "result": {
+    "ok": false,
+    "error": {
+      "code": "API_ERROR",
+      "provider": "fal",
+      "message": "User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing."
+    }
+  },
+  "notes": "Failed: fal returned API_ERROR 'User is locked. Reason: Exhausted balance.' No image was produced and nothing was billed. FLUX.2 was dropped from the exploration; three models remain."
+}

@@ -1,0 +1,35 @@
+{
+  "id": "style-R02-title.desktop.recraft-v4.1",
+  "task": "task-20261129-04",
+  "purpose": "style exploration candidate for blind judging (work item 1)",
+  "screen": "R02",
+  "file": "R02-title.desktop",
+  "variant": "desktop",
+  "logical_size": [
+    640,
+    360
+  ],
+  "provider": "openrouter",
+  "model": "recraft/recraft-v4.1",
+  "parameters": {
+    "size": "1344x768",
+    "n": 1
+  },
+  "seed": null,
+  "cli": "media-gen image generate --provider openrouter --model recraft/recraft-v4.1 --size 1344x768 --prompt <prompt> --output assets/_raw/task-20261129-04/style/recraft-v4.1/R02-title.desktop.png --json",
+  "prompt": "The title screen of 'Mamak Mania', a cute 2D arcade game set at a Malaysian mamak restaurant. Flat front view of the restaurant's storefront at night, landscape 16:9.\n\n- Sky: a night gradient from deep navy at the top to dusky purple near the horizon, with small twinkling pixel stars and a thin crescent moon, above a generic dark city skyline silhouette with no real landmarks.\n- Storefront across the middle: a cheerful 24-hour mamak shop with open roller shutters and warm light spilling out, a big yellow-and-red signboard above the entrance reading 'RESTORAN MAMAK MANIA 24 JAM', strings of warm light bulbs, a few outdoor cream marble tables with red and blue plastic stools, and a small parked kapchai motorbike at one side.\n- Logo at the top centre, about half the screen width: the words 'MAMAK MANIA' in big chunky letters textured like golden flaky roti canai dough with toasted edges, small pandan leaves and white steam curls, with a small pink neon badge reading '24 JAM'.\n- Menu in the centre below the logo: a vertical stack of four buttons. 'PLAY' is the largest: a red signboard button with gold text and a steel frame. Below it, three smaller brushed-steel buttons with dark text: 'HOW TO PLAY', 'HIGH SCORES', 'SETTINGS'.\n- Top-right corner: a small steel chip reading 'BEST 004800'.\n- Foreground, on the pavement in front of the shop: Ali at the lower left, idling with his tray held up, and Anneh Rajan at the lower right tossing a sheet of roti dough into the air. Each is about 20% of the screen height tall.\n\nCharacters (keep them exactly like this):\n- Ali, the player: a young trainee waiter of about 18 with messy black hair, a white short-sleeve shirt, a red apron that is slightly too big, a chequered towel over one shoulder, black trousers and sandals. He holds a round steel tray flat above his head with one hand.\n- Anneh Rajan, the thrower: the mamak restaurant owner and roti master in his 40s, with a thick moustache, a warm proud smile, a white vest-style shirt with rolled sleeves and a checked kain pelikat sarong. A lovable showman, drawn with respect, never as a caricature.\n\nArt style: polished, cosy indie-game pixel art with a distinct Malaysian identity. The picture is one 640x360-pixel game screen enlarged with nearest-neighbour scaling, so every art pixel is a crisp square block of the same size, about 640 art pixels across the full width. No anti-aliasing, no blur, no smooth gradients, no painterly texture, no 3D rendering, no photorealism. Warm saturated colours against cool night blues; 1-pixel outlines in dark brown or dark navy, never pure black; 3 to 4 shading tones per material with light from the top-left; chunky rounded shapes; cute characters with big expressive eyes and friendly faces.\n\nText: only the words given in quotes, spelled exactly, in a chunky pixel font with a 1-pixel dark drop shadow; no other writing anywhere. The image is the game screen itself, full-bleed from edge to edge, with no watermark, signature or frame around it.",
+  "date": "2026-11-29T01:06:07+08:00",
+  "est_cost_usd": 0.035,
+  "price_source": "https://www.recraft.ai/docs/api-reference/pricing (Recraft V4.1 $0.035/image); OpenRouter recraft/recraft-v4.1 endpoint pricing matches",
+  "estimate": "Recraft V4.1 1K raster, flat $0.035 per image",
+  "raw_output": "assets/_raw/task-20261129-04/style/recraft-v4.1/R02-title.desktop.webp",
+  "result": {
+    "ok": true,
+    "durationMs": 10985,
+    "format": "WEBP",
+    "pixelSize": [
+      1344,
+      768
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "style-R05-gameplay-early.phone.take2.nano-banana-2.1",
+  "task": "task-20261129-04",
+  "purpose": "style exploration candidate for blind judging (work item 1)",
+  "screen": "R05",
+  "file": "R05-gameplay-early.phone.take2",
+  "variant": "phone",
+  "logical_size": [
+    794,
+    360
+  ],
+  "provider": "google",
+  "model": "gemini-nano-banana-2.1",
+  "parameters": {
+    "size": "2048x878",
+    "n": 1
+  },
+  "seed": null,
+  "cli": "media-gen image generate --provider google --model gemini-nano-banana-2.1 --size 2048x878 --prompt <prompt> --output assets/_raw/task-20261129-04/style/nano-banana-2.1/R05-gameplay-early.phone.take2.png --json",
+  "prompt": "A gameplay screenshot of 'Mamak Mania', a cute 2D arcade game in which a waiter runs around a Malaysian mamak restaurant at night catching food thrown by the chef. Single fixed screen, flat side view, no perspective tilt, extra-wide 2.2:1 landscape format.\n\nThe central 81% of the width is the play arena; the extra strip at each side shows more of the shop: on the far left, a shop pillar and a parked small kapchai motorbike on the pavement outside; on the far right, a glass-door drinks fridge and a glimpse of the night street with generic low shophouses and no real landmarks.\n\nLayout from top to bottom:\n1. Top 11%: ceiling with two ceiling fans, white fluorescent tube lights and a line of warm string-light bulbs.\n2. From 11% to 42%: back wall of mint-green square tiles with a red-and-yellow price board reading 'ROTI CANAI RM1.50' and 'TEH TARIK RM2.00', a round wall clock, a small wall TV showing a green football pitch, and a string of small Malaysian flag bunting.\n3. From 42% to 56%: a long stainless-steel kitchen counter spanning almost the full width, used as a raised platform. On its left, a flat roti griddle and two steaming curry pots; at its right end, a drinks station with glass mugs. Anneh Rajan stands on the counter platform left of centre, one arm raised in a throwing pose.\n4. From 56% to 84%: dining area with cream marble-top tables and red and blue plastic stools, calm and low in contrast as a backdrop.\n5. The floor line is at 84% of the height. Ali runs to the right along it with his tray held up; he is about 18% of the screen height tall.\n6. Bottom 16%: the front edge of a beige terrazzo floor.\n\nIn the air between the chef and Ali, each small (about 7% of the screen height): a roti canai (flat round golden flatbread), a nasi lemak (green banana-leaf pyramid parcel) and a satay bundle (three brown meat skewers on pale sticks). Directly below each item, a small dark oval shadow on the floor. Keep the air above the floor calm and uncluttered so the food reads instantly.\n\nHUD, small and tidy, in the same pixel art, anchored to the corners of the whole screen:\n- Top-left corner: a small brushed-steel panel with corner rivets showing 'SCORE' and '001250', with 'BEST 004800' and a tiny 'LV 1' chip beneath it.\n- Top-right corner: three red pixel hearts and a small square pause button; under the hearts, a tiny chef-face icon followed by three small rectangular meter segments, the first filled red and the other two empty.\n- Bottom-left corner: two round semi-transparent steel touch buttons with left and right arrows.\n- Bottom-right corner: a larger round semi-transparent touch button labelled 'JUMP' and a smaller one labelled 'DIVE'. The touch buttons sit over the side strips and the floor edge.\n\nCharacters (keep them exactly like this):\n- Ali, the player: a young trainee waiter of about 18 with messy black hair, a white short-sleeve shirt, a red apron that is slightly too big, a chequered towel over one shoulder, black trousers and sandals. He holds a round steel tray flat above his head with one hand.\n- Anneh Rajan, the thrower: the mamak restaurant owner and roti master in his 40s, with a thick moustache, a warm proud smile, a white vest-style shirt with rolled sleeves and a checked kain pelikat sarong. A lovable showman, drawn with respect, never as a caricature.\n\nArt style: polished, cosy indie-game pixel art with a distinct Malaysian identity. The picture is one 794x360-pixel game screen enlarged with nearest-neighbour scaling, so every art pixel is a crisp square block of the same size, about 794 art pixels across the full width. No anti-aliasing, no blur, no smooth gradients, no painterly texture, no 3D rendering, no photorealism. Warm saturated colours against cool night blues; 1-pixel outlines in dark brown or dark navy, never pure black; 3 to 4 shading tones per material with light from the top-left; chunky rounded shapes; cute characters with big expressive eyes and friendly faces.\n\nText: only the words given in quotes, spelled exactly, in a chunky pixel font with a 1-pixel dark drop shadow; no other writing anywhere. The image is the game screen itself, full-bleed from edge to edge, with no watermark, signature or frame around it.",
+  "date": "2026-11-29T01:16:19+08:00",
+  "est_cost_usd": 0.059,
+  "price_source": "https://aistudio.google.com/docs/pricing (Nano Banana 2.1: $0.0504 per 2K image; input $1.50/M; text/thinking $7.50/M)",
+  "estimate": "2K image $0.0504 + ~650 input tokens + up to ~1000 thinking tokens",
+  "raw_output": "assets/_raw/task-20261129-04/style/nano-banana-2.1/R05-gameplay-early.phone.take2.jpg",
+  "notes": "Take 2 for every model: one first-take R05 phone candidate showed a tower resembling a real landmark (against DESIGN.md section 5), so the R05 phone prompt now asks for generic low shophouses and no real landmarks, and all models were re-run with the same amended prompt. Take 2 replaces take 1 in judging.",
+  "result": {
+    "ok": true,
+    "durationMs": 19339,
+    "format": "JPEG",
+    "pixelSize": [
+      3168,
+      1344
+    ]
+  }
+}
