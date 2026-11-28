@@ -1,0 +1,39 @@
+Mamak Mania: style candidates for blind judging
+
+Each candidate is one game screen drawn as pixel art at the game's true logical size.
+<letter>.png is the true-size image; <letter>@3x.png is the same image enlarged 3x
+with nearest-neighbour sampling for easier viewing.
+Compare candidates that show the same screen at the same size.
+
+Groups
+R02 Title, desktop 640x360: C, D, G
+R02 Title, phone 794x360: E, F, L
+R05 Gameplay (early), desktop 640x360: H, I, J
+R05 Gameplay (early), phone 794x360: A, B, K
+
+Files
+A.png      R05 Gameplay (early), phone 794x360, true size
+A@3x.png   R05 Gameplay (early), phone 794x360, 3x preview 2382x1080
+B.png      R05 Gameplay (early), phone 794x360, true size
+B@3x.png   R05 Gameplay (early), phone 794x360, 3x preview 2382x1080
+C.png      R02 Title, desktop 640x360, true size
+C@3x.png   R02 Title, desktop 640x360, 3x preview 1920x1080
+D.png      R02 Title, desktop 640x360, true size
+D@3x.png   R02 Title, desktop 640x360, 3x preview 1920x1080
+E.png      R02 Title, phone 794x360, true size
+E@3x.png   R02 Title, phone 794x360, 3x preview 2382x1080
+F.png      R02 Title, phone 794x360, true size
+F@3x.png   R02 Title, phone 794x360, 3x preview 2382x1080
+G.png      R02 Title, desktop 640x360, true size
+G@3x.png   R02 Title, desktop 640x360, 3x preview 1920x1080
+H.png      R05 Gameplay (early), desktop 640x360, true size
+H@3x.png   R05 Gameplay (early), desktop 640x360, 3x preview 1920x1080
+I.png      R05 Gameplay (early), desktop 640x360, true size
+I@3x.png   R05 Gameplay (early), desktop 640x360, 3x preview 1920x1080
+J.png      R05 Gameplay (early), desktop 640x360, true size
+J@3x.png   R05 Gameplay (early), desktop 640x360, 3x preview 1920x1080
+K.png      R05 Gameplay (early), phone 794x360, true size
+K@3x.png   R05 Gameplay (early), phone 794x360, 3x preview 2382x1080
+L.png      R02 Title, phone 794x360, true size
+L@3x.png   R02 Title, phone 794x360, 3x preview 2382x1080
+index.txt   this list

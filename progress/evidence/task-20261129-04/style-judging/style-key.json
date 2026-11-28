@@ -1,0 +1,256 @@
+{
+  "task": "task-20261129-04",
+  "purpose": "Sealed key for the style-exploration blind judging. Never show it to judges; unseal only after all judges have answered.",
+  "created": "2026-11-29T01:20:16+08:00",
+  "judging_folder": "c:\\Projects\\Web\\mamak-mania-2d\\.agents\\tasks\\task-20261129-04\\judging",
+  "shuffle": "random.SystemRandom().shuffle over all candidates, letters assigned in shuffled order",
+  "note": "R05 phone candidates are take 2 for every model (prompt amended to ask for no real landmarks after one take-1 candidate showed a landmark-like tower). Take-1 files stay in _raw for the record.",
+  "letters": {
+    "A": {
+      "screen": "R05",
+      "variant": "phone",
+      "logical_size": [
+        794,
+        360
+      ],
+      "provider": "openrouter",
+      "model": "recraft/recraft-v4.1",
+      "raw": "assets/_raw/task-20261129-04/style/recraft-v4.1/R05-gameplay-early.phone.take2.webp",
+      "snapped": "assets/_raw/task-20261129-04/style-snapped/recraft-v4.1/R05-gameplay-early.phone.take2.png",
+      "prompt_record": "assets/prompts/task-20261129-04/style-R05-gameplay-early.phone.take2.recraft-v4.1.json",
+      "sha256": {
+        "A.png": "452c750d0f2ddbd6c69ac8ac59eef00cfe374ffb1091739a01a142042198191f",
+        "A@3x.png": "9c88729eb9946ca2d82249bd0fa6daff664e2d0a7f03b17c268ffbd444d96ebc"
+      }
+    },
+    "B": {
+      "screen": "R05",
+      "variant": "phone",
+      "logical_size": [
+        794,
+        360
+      ],
+      "provider": "openai",
+      "model": "gpt-image-2",
+      "raw": "assets/_raw/task-20261129-04/style/gpt-image-2/R05-gameplay-early.phone.take2.png",
+      "snapped": "assets/_raw/task-20261129-04/style-snapped/gpt-image-2/R05-gameplay-early.phone.take2.png",
+      "prompt_record": "assets/prompts/task-20261129-04/style-R05-gameplay-early.phone.take2.gpt-image-2.json",
+      "sha256": {
+        "B.png": "a904c98c3d2dc77835a6d474e00467d0f3a2d0e69f8fb9b6afeac6386c8ecf53",
+        "B@3x.png": "73db920ecb1eff0ad7c8cfc51f0c55147dfea40c74238729f19fdd511cbf68df"
+      }
+    },
+    "C": {
+      "screen": "R02",
+      "variant": "desktop",
+      "logical_size": [
+        640,
+        360
+      ],
+      "provider": "openai",
+      "model": "gpt-image-2",
+      "raw": "assets/_raw/task-20261129-04/style/gpt-image-2/R02-title.desktop.png",
+      "snapped": "assets/_raw/task-20261129-04/style-snapped/gpt-image-2/R02-title.desktop.png",
+      "prompt_record": "assets/prompts/task-20261129-04/style-R02-title.desktop.gpt-image-2.json",
+      "sha256": {
+        "C.png": "5349dd35f29fa825edd11598fa241eefda82eb889bd7902eee9fe4b626881c1a",
+        "C@3x.png": "348cc79b5f5a183da24bda1d18e788d218c151e27565685ca396bd52f77b6904"
+      }
+    },
+    "D": {
+      "screen": "R02",
+      "variant": "desktop",
+      "logical_size": [
+        640,
+        360
+      ],
+      "provider": "google",
+      "model": "gemini-nano-banana-2.1",
+      "raw": "assets/_raw/task-20261129-04/style/nano-banana-2.1/R02-title.desktop.jpg",
+      "snapped": "assets/_raw/task-20261129-04/style-snapped/nano-banana-2.1/R02-title.desktop.png",
+      "prompt_record": "assets/prompts/task-20261129-04/style-R02-title.desktop.nano-banana-2.1.json",
+      "sha256": {
+        "D.png": "e786834d31b984d0ac6831da66f0380ad79785003164b9324f41513c3a4aa28b",
+        "D@3x.png": "3d696d7eaa0eb50e4538fc67f1ff9c3a0ef6a096c8ea1b4236a67071f979e9e8"
+      }
+    },
+    "E": {
+      "screen": "R02",
+      "variant": "phone",
+      "logical_size": [
+        794,
+        360
+      ],
+      "provider": "openrouter",
+      "model": "recraft/recraft-v4.1",
+      "raw": "assets/_raw/task-20261129-04/style/recraft-v4.1/R02-title.phone.webp",
+      "snapped": "assets/_raw/task-20261129-04/style-snapped/recraft-v4.1/R02-title.phone.png",
+      "prompt_record": "assets/prompts/task-20261129-04/style-R02-title.phone.recraft-v4.1.json",
+      "sha256": {
+        "E.png": "263dbbfa83d4250086a041361c06360559ec04df103235622b8b4c188aaf32ed",
+        "E@3x.png": "69ee31cd2b3862e0fb7cf99ef30fc7568cfd8e8559153074d4829719789d13a7"
+      }
+    },
+    "F": {
+      "screen": "R02",
+      "variant": "phone",
+      "logical_size": [
+        794,
+        360
+      ],
+      "provider": "openai",
+      "model": "gpt-image-2",
+      "raw": "assets/_raw/task-20261129-04/style/gpt-image-2/R02-title.phone.png",
+      "snapped": "assets/_raw/task-20261129-04/style-snapped/gpt-image-2/R02-title.phone.png",
+      "prompt_record": "assets/prompts/task-20261129-04/style-R02-title.phone.gpt-image-2.json",
+      "sha256": {
+        "F.png": "b5cf3f28e1ee9383bdc740515b91cdf1506f04acc8a730584bfde4410015a3ac",
+        "F@3x.png": "72521cb44cf5c77a8702b49fb5b5a14acb41f641a2de00372fa2944d12bce6ae"
+      }
+    },
+    "G": {
+      "screen": "R02",
+      "variant": "desktop",
+      "logical_size": [
+        640,
+        360
+      ],
+      "provider": "openrouter",
+      "model": "recraft/recraft-v4.1",
+      "raw": "assets/_raw/task-20261129-04/style/recraft-v4.1/R02-title.desktop.webp",
+      "snapped": "assets/_raw/task-20261129-04/style-snapped/recraft-v4.1/R02-title.desktop.png",
+      "prompt_record": "assets/prompts/task-20261129-04/style-R02-title.desktop.recraft-v4.1.json",
+      "sha256": {
+        "G.png": "059fa36ed7597df326ef613ad56041beaf85cf3ed781d9f48850659be12f6a48",
+        "G@3x.png": "ea2bdca27544f5e494d515324ece97b7a72a5fbfa64ebbbd3a28f0ee4b55c423"
+      }
+    },
+    "H": {
+      "screen": "R05",
+      "variant": "desktop",
+      "logical_size": [
+        640,
+        360
+      ],
+      "provider": "openrouter",
+      "model": "recraft/recraft-v4.1",
+      "raw": "assets/_raw/task-20261129-04/style/recraft-v4.1/R05-gameplay-early.desktop.webp",
+      "snapped": "assets/_raw/task-20261129-04/style-snapped/recraft-v4.1/R05-gameplay-early.desktop.png",
+      "prompt_record": "assets/prompts/task-20261129-04/style-R05-gameplay-early.desktop.recraft-v4.1.json",
+      "sha256": {
+        "H.png": "86995e3bb28a2c63e1d0af64f487efb8d001231c7054761a7203f123f0f3307a",
+        "H@3x.png": "88fe0d26accfb974d2f2db7f349021002b333ffcaa2b4d94df9366470dbf5d2b"
+      }
+    },
+    "I": {
+      "screen": "R05",
+      "variant": "desktop",
+      "logical_size": [
+        640,
+        360
+      ],
+      "provider": "openai",
+      "model": "gpt-image-2",
+      "raw": "assets/_raw/task-20261129-04/style/gpt-image-2/R05-gameplay-early.desktop.png",
+      "snapped": "assets/_raw/task-20261129-04/style-snapped/gpt-image-2/R05-gameplay-early.desktop.png",
+      "prompt_record": "assets/prompts/task-20261129-04/style-R05-gameplay-early.desktop.gpt-image-2.json",
+      "sha256": {
+        "I.png": "a05e8110bedf9b6937a3ffcced46deb0e664b2bfb49108d951aac5b35c7d01cb",
+        "I@3x.png": "5adcfe37462c094725e1cbfe63ac0315c9b79db9b2affd88ee106199225bd71a"
+      }
+    },
+    "J": {
+      "screen": "R05",
+      "variant": "desktop",
+      "logical_size": [
+        640,
+        360
+      ],
+      "provider": "google",
+      "model": "gemini-nano-banana-2.1",
+      "raw": "assets/_raw/task-20261129-04/style/nano-banana-2.1/R05-gameplay-early.desktop.jpg",
+      "snapped": "assets/_raw/task-20261129-04/style-snapped/nano-banana-2.1/R05-gameplay-early.desktop.png",
+      "prompt_record": "assets/prompts/task-20261129-04/style-R05-gameplay-early.desktop.nano-banana-2.1.json",
+      "sha256": {
+        "J.png": "26983c9f63b32fc82c4c2e0db981ba8f03c48047d675abd14ae83a5cca6cfdfb",
+        "J@3x.png": "81ad807e7162e4f61e8d41c6700235f231148c7d2b54b20b051b6e3dec9c09c2"
+      }
+    },
+    "K": {
+      "screen": "R05",
+      "variant": "phone",
+      "logical_size": [
+        794,
+        360
+      ],
+      "provider": "google",
+      "model": "gemini-nano-banana-2.1",
+      "raw": "assets/_raw/task-20261129-04/style/nano-banana-2.1/R05-gameplay-early.phone.take2.jpg",
+      "snapped": "assets/_raw/task-20261129-04/style-snapped/nano-banana-2.1/R05-gameplay-early.phone.take2.png",
+      "prompt_record": "assets/prompts/task-20261129-04/style-R05-gameplay-early.phone.take2.nano-banana-2.1.json",
+      "sha256": {
+        "K.png": "8e6ea4dcf39006243845f0a585dbe3856b0e65584410506cde6cc89138a2ce02",
+        "K@3x.png": "edb8d17df06350601809c50aa956a921867cabdf54aa027cf452117065f30cd2"
+      }
+    },
+    "L": {
+      "screen": "R02",
+      "variant": "phone",
+      "logical_size": [
+        794,
+        360
+      ],
+      "provider": "google",
+      "model": "gemini-nano-banana-2.1",
+      "raw": "assets/_raw/task-20261129-04/style/nano-banana-2.1/R02-title.phone.jpg",
+      "snapped": "assets/_raw/task-20261129-04/style-snapped/nano-banana-2.1/R02-title.phone.png",
+      "prompt_record": "assets/prompts/task-20261129-04/style-R02-title.phone.nano-banana-2.1.json",
+      "sha256": {
+        "L.png": "f5775b75e233bbd3226fafdf08c350f64a9dbe5486b65e929e91a4b6631335d8",
+        "L@3x.png": "8351bfcb2867efd6cdf27196df2c30571ed393d25fd5006f521ae48c31d3965f"
+      }
+    }
+  },
+  "by_model": {
+    "recraft/recraft-v4.1": [
+      "A",
+      "E",
+      "G",
+      "H"
+    ],
+    "gpt-image-2": [
+      "B",
+      "C",
+      "F",
+      "I"
+    ],
+    "gemini-nano-banana-2.1": [
+      "D",
+      "J",
+      "K",
+      "L"
+    ]
+  },
+  "groups": {
+    "R02 Title, desktop 640x360": [
+      "C",
+      "D",
+      "G"
+    ],
+    "R02 Title, phone 794x360": [
+      "E",
+      "F",
+      "L"
+    ],
+    "R05 Gameplay (early), desktop 640x360": [
+      "H",
+      "I",
+      "J"
+    ],
+    "R05 Gameplay (early), phone 794x360": [
+      "A",
+      "B",
+      "K"
+    ]
+  }
+}

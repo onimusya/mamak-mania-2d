@@ -1,0 +1,86 @@
+{
+  "task": "task-20261129-04",
+  "work_item": 2,
+  "kind": "blind style judging",
+  "date": "2026-11-29",
+  "rule": "The winner is the model option that at least 2 of 3 judges prefer.",
+  "rubric": "AGENTS.md section 5.4: overall appeal; pixel-art quality (crisp, consistent, palette harmony); readability within one second; Malaysian identity; UI polish (alignment, hierarchy, typography); for gameplay, clarity of items and hazards.",
+  "judges_saw": "candidates/ (A-L true size and @3x, index.txt) and the rubric only; the key was unsealed after all three answers were in",
+  "judges": {
+    "judge-1": { "sub_agent": "wf-code-reviewer", "model": "claude-sonnet-5.5", "answer": "judge-1.md" },
+    "judge-2": { "sub_agent": "wf-code-reviewer", "model": "gpt-5.6-sol", "answer": "judge-2.md" },
+    "judge-3": { "sub_agent": "wf-code-reviewer", "model": "claude-opus-5", "answer": "judge-3.md" }
+  },
+  "options": {
+    "gpt-image-2": { "provider": "openai", "model": "gpt-image-2", "letters": ["B", "C", "F", "I"] },
+    "gemini-nano-banana-2.1": { "provider": "google", "model": "gemini-nano-banana-2.1", "letters": ["D", "J", "K", "L"] },
+    "recraft/recraft-v4.1": { "provider": "openrouter", "model": "recraft/recraft-v4.1", "letters": ["A", "E", "G", "H"] }
+  },
+  "groups": [
+    {
+      "group": "R02 Title, desktop 640x360",
+      "candidates": { "C": "gpt-image-2", "D": "gemini-nano-banana-2.1", "G": "recraft/recraft-v4.1" },
+      "picks": { "judge-1": "C", "judge-2": "C", "judge-3": "C" },
+      "judge_1_ranking": ["C", "D", "G"],
+      "winner": "C",
+      "winner_model": "gpt-image-2",
+      "votes_for_winner": 3
+    },
+    {
+      "group": "R02 Title, phone 794x360",
+      "candidates": { "E": "recraft/recraft-v4.1", "F": "gpt-image-2", "L": "gemini-nano-banana-2.1" },
+      "picks": { "judge-1": "F", "judge-2": "F", "judge-3": "F" },
+      "judge_1_ranking": ["F", "L", "E"],
+      "winner": "F",
+      "winner_model": "gpt-image-2",
+      "votes_for_winner": 3
+    },
+    {
+      "group": "R05 Gameplay (early), desktop 640x360",
+      "candidates": { "H": "recraft/recraft-v4.1", "I": "gpt-image-2", "J": "gemini-nano-banana-2.1" },
+      "picks": { "judge-1": "I", "judge-2": "I", "judge-3": "I" },
+      "judge_1_ranking": ["I", "J", "H"],
+      "winner": "I",
+      "winner_model": "gpt-image-2",
+      "votes_for_winner": 3
+    },
+    {
+      "group": "R05 Gameplay (early), phone 794x360",
+      "candidates": { "A": "recraft/recraft-v4.1", "B": "gpt-image-2", "K": "gemini-nano-banana-2.1" },
+      "picks": { "judge-1": "B", "judge-2": "B", "judge-3": "B" },
+      "judge_1_ranking": ["B", "K", "A"],
+      "winner": "B",
+      "winner_model": "gpt-image-2",
+      "votes_for_winner": 3
+    }
+  ],
+  "overall_picks": {
+    "judge-1": { "letter": "C", "model": "gpt-image-2" },
+    "judge-2": { "letter": "B", "model": "gpt-image-2" },
+    "judge-3": { "letter": "I", "model": "gpt-image-2" }
+  },
+  "tally": {
+    "gpt-image-2": { "screen_picks": 12, "overall_picks": 3 },
+    "gemini-nano-banana-2.1": { "screen_picks": 0, "overall_picks": 0 },
+    "recraft/recraft-v4.1": { "screen_picks": 0, "overall_picks": 0 }
+  },
+  "winner": {
+    "provider": "openai",
+    "model": "gpt-image-2",
+    "judges_preferring": 3,
+    "parameters": { "quality": "high", "n": 1, "size_desktop": "1536x864", "size_phone": "1760x800", "seed": null },
+    "prompt_records": [
+      "assets/prompts/task-20261129-04/style-R02-title.desktop.gpt-image-2.json",
+      "assets/prompts/task-20261129-04/style-R02-title.phone.gpt-image-2.json",
+      "assets/prompts/task-20261129-04/style-R05-gameplay-early.desktop.gpt-image-2.json",
+      "assets/prompts/task-20261129-04/style-R05-gameplay-early.phone.take2.gpt-image-2.json"
+    ],
+    "snap": "scripts/assets/snap-reference.py with default settings (fit auto, max stretch 6%, 4x4 sub-samples, OKLab nearest master-palette colour, centre-weighted vote)"
+  },
+  "integrity": {
+    "files_checked": 24,
+    "sha256_mismatches": 0,
+    "against": "style-key.json",
+    "key_copy_identical_to_sealed_key": true
+  }
+}
