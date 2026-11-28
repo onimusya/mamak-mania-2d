@@ -1,0 +1,23 @@
+--- with src/sim/bad-import.ts importing phaser ---
+$ npm run lint
+
+> mamak-mania-2d@0.1.0 lint
+> eslint .
+
+
+C:\Projects\Web\mamak-mania-2d\src\sim\bad-import.ts
+  1:1  error  'phaser' import is restricted from being used by a pattern. src/sim must stay pure TypeScript: no Phaser imports (AGENTS.md section 8)  no-restricted-imports
+
+Γ£û 1 problem (1 error, 0 warnings)
+
+
+exit code: 1
+
+--- after removing the file ---
+$ npm run lint
+
+> mamak-mania-2d@0.1.0 lint
+> eslint .
+
+
+exit code: 0

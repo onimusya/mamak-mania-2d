@@ -71,7 +71,7 @@ pending/ --builder starts--> in-progress/ --builder done--> testing/ --critic PA
 - Commit after every finished task (and when a builder hands off to testing). Conventional messages, for example `feat(task-20261129-13): gameplay scene with HUD` or `docs: ...`.
 - Before committing, run `git status` and check the staged list. Never stage secrets, `.env*` files, `.research/`, raw generations or test output.
 - No force pushes, no history rewrites on `master`, no `git reset --hard` unless the user asks.
-- Push to `origin master` after commits once the remote exists (task 02), so Pages and CI stay current.
+- Pushing to GitHub is paused by the user (2026-11-29). Commit locally only. Do not push until the lead starts task-20261129-28 with the user's go-ahead.
 
 ## 7. HANDOFFS.md and the progress page
 - When a task reaches `done/` (or `failed/`), append an entry to `docs/HANDOFFS.md`: date, task id and title, status, sub-agents and models (builder, critic, judges), what was done, evidence links, commits, next steps.

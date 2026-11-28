@@ -1,0 +1,127 @@
+[
+  {
+    "viewport": "desktop-720",
+    "size": {
+      "width": 1280,
+      "height": 720
+    },
+    "snap": {
+      "commit": "8faa224e51844761c0762a983c87bc07e653558a",
+      "seed": 7,
+      "scene": "Boot",
+      "logical": {
+        "width": 640,
+        "height": 360
+      },
+      "canvas": {
+        "width": 640,
+        "height": 360,
+        "cssWidth": 1280,
+        "cssHeight": 720
+      }
+    },
+    "scaleX": 2,
+    "scaleY": 2,
+    "imageRendering": "pixelated"
+  },
+  {
+    "viewport": "desktop-1080",
+    "size": {
+      "width": 1920,
+      "height": 1080
+    },
+    "snap": {
+      "commit": "8faa224e51844761c0762a983c87bc07e653558a",
+      "seed": 7,
+      "scene": "Boot",
+      "logical": {
+        "width": 640,
+        "height": 360
+      },
+      "canvas": {
+        "width": 640,
+        "height": 360,
+        "cssWidth": 1920,
+        "cssHeight": 1080
+      }
+    },
+    "scaleX": 3,
+    "scaleY": 3,
+    "imageRendering": "pixelated"
+  },
+  {
+    "viewport": "desktop-1366x768",
+    "size": {
+      "width": 1366,
+      "height": 768
+    },
+    "snap": {
+      "commit": "8faa224e51844761c0762a983c87bc07e653558a",
+      "seed": 7,
+      "scene": "Boot",
+      "logical": {
+        "width": 640,
+        "height": 360
+      },
+      "canvas": {
+        "width": 640,
+        "height": 360,
+        "cssWidth": 1365.328125,
+        "cssHeight": 768
+      }
+    },
+    "scaleX": 2.1333251953125,
+    "scaleY": 2.1333333333333333,
+    "imageRendering": "pixelated"
+  },
+  {
+    "viewport": "pixel-7-landscape",
+    "size": {
+      "width": 863,
+      "height": 360
+    },
+    "snap": {
+      "commit": "8faa224e51844761c0762a983c87bc07e653558a",
+      "seed": 7,
+      "scene": "Boot",
+      "logical": {
+        "width": 863,
+        "height": 360
+      },
+      "canvas": {
+        "width": 863,
+        "height": 360,
+        "cssWidth": 863,
+        "cssHeight": 360
+      }
+    },
+    "scaleX": 1,
+    "scaleY": 1,
+    "imageRendering": "pixelated"
+  },
+  {
+    "viewport": "iphone-14-landscape-750x340",
+    "size": {
+      "width": 750,
+      "height": 340
+    },
+    "snap": {
+      "commit": "8faa224e51844761c0762a983c87bc07e653558a",
+      "seed": 7,
+      "scene": "Boot",
+      "logical": {
+        "width": 794,
+        "height": 360
+      },
+      "canvas": {
+        "width": 794,
+        "height": 360,
+        "cssWidth": 749.875,
+        "cssHeight": 340
+      }
+    },
+    "scaleX": 0.944426952141058,
+    "scaleY": 0.9444444444444444,
+    "imageRendering": "pixelated"
+  }
+]

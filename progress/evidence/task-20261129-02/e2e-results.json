@@ -1,0 +1,826 @@
+{
+  "config": {
+    "argv": [
+      "C:\\nvm4w\\nodejs\\node.exe",
+      "C:\\Projects\\Web\\mamak-mania-2d\\node_modules\\@playwright\\test\\cli.js",
+      "test"
+    ],
+    "configFile": "C:\\Projects\\Web\\mamak-mania-2d\\playwright.config.ts",
+    "rootDir": "C:/Projects/Web/mamak-mania-2d/tests/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 8
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Projects/Web/mamak-mania-2d/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 8
+        },
+        "id": "desktop-1080",
+        "name": "desktop-1080",
+        "testDir": "C:/Projects/Web/mamak-mania-2d/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Projects/Web/mamak-mania-2d/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 8
+        },
+        "id": "desktop-720-chromium",
+        "name": "desktop-720-chromium",
+        "testDir": "C:/Projects/Web/mamak-mania-2d/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Projects/Web/mamak-mania-2d/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 8
+        },
+        "id": "desktop-720-firefox",
+        "name": "desktop-720-firefox",
+        "testDir": "C:/Projects/Web/mamak-mania-2d/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Projects/Web/mamak-mania-2d/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 8
+        },
+        "id": "desktop-720-webkit",
+        "name": "desktop-720-webkit",
+        "testDir": "C:/Projects/Web/mamak-mania-2d/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Projects/Web/mamak-mania-2d/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 8
+        },
+        "id": "iphone-14-landscape",
+        "name": "iphone-14-landscape",
+        "testDir": "C:/Projects/Web/mamak-mania-2d/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Projects/Web/mamak-mania-2d/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 8
+        },
+        "id": "pixel-7-landscape",
+        "name": "pixel-7-landscape",
+        "testDir": "C:/Projects/Web/mamak-mania-2d/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Projects/Web/mamak-mania-2d/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 8
+        },
+        "id": "iphone-14-portrait",
+        "name": "iphone-14-portrait",
+        "testDir": "C:/Projects/Web/mamak-mania-2d/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Projects\\Web\\mamak-mania-2d\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 8
+        },
+        "name": "desktop-1080",
+        "testDir": "C:\\Projects\\Web\\mamak-mania-2d\\tests\\e2e",
+        "snapshotDir": "C:\\Projects\\Web\\mamak-mania-2d\\tests\\e2e",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://127.0.0.1:4173/mamak-mania-2d/",
+          "trace": "retain-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36",
+          "viewport": {
+            "width": 1920,
+            "height": 1080
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "desktop-1080"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Projects\\Web\\mamak-mania-2d\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 8
+        },
+        "name": "desktop-720-chromium",
+        "testDir": "C:\\Projects\\Web\\mamak-mania-2d\\tests\\e2e",
+        "snapshotDir": "C:\\Projects\\Web\\mamak-mania-2d\\tests\\e2e",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://127.0.0.1:4173/mamak-mania-2d/",
+          "trace": "retain-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "desktop-720-chromium"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Projects\\Web\\mamak-mania-2d\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 8
+        },
+        "name": "desktop-720-firefox",
+        "testDir": "C:\\Projects\\Web\\mamak-mania-2d\\tests\\e2e",
+        "snapshotDir": "C:\\Projects\\Web\\mamak-mania-2d\\tests\\e2e",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://127.0.0.1:4173/mamak-mania-2d/",
+          "trace": "retain-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:159.0) Gecko/20100101 Firefox/159.0",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "firefox"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "desktop-720-firefox"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Projects\\Web\\mamak-mania-2d\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 8
+        },
+        "name": "desktop-720-webkit",
+        "testDir": "C:\\Projects\\Web\\mamak-mania-2d\\tests\\e2e",
+        "snapshotDir": "C:\\Projects\\Web\\mamak-mania-2d\\tests\\e2e",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://127.0.0.1:4173/mamak-mania-2d/",
+          "trace": "retain-on-failure",
+          "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "screen": {
+            "width": 1792,
+            "height": 1120
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "webkit"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "desktop-720-webkit"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Projects\\Web\\mamak-mania-2d\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 8
+        },
+        "name": "iphone-14-landscape",
+        "testDir": "C:\\Projects\\Web\\mamak-mania-2d\\tests\\e2e",
+        "snapshotDir": "C:\\Projects\\Web\\mamak-mania-2d\\tests\\e2e",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://127.0.0.1:4173/mamak-mania-2d/",
+          "trace": "retain-on-failure",
+          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 16_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+          "viewport": {
+            "width": 750,
+            "height": 340
+          },
+          "screen": {
+            "width": 390,
+            "height": 844
+          },
+          "deviceScaleFactor": 3,
+          "isMobile": true,
+          "hasTouch": true,
+          "defaultBrowserType": "webkit"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "iphone-14-landscape"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Projects\\Web\\mamak-mania-2d\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 8
+        },
+        "name": "pixel-7-landscape",
+        "testDir": "C:\\Projects\\Web\\mamak-mania-2d\\tests\\e2e",
+        "snapshotDir": "C:\\Projects\\Web\\mamak-mania-2d\\tests\\e2e",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://127.0.0.1:4173/mamak-mania-2d/",
+          "trace": "retain-on-failure",
+          "userAgent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Mobile Safari/537.36",
+          "viewport": {
+            "width": 863,
+            "height": 360
+          },
+          "screen": {
+            "width": 915,
+            "height": 412
+          },
+          "deviceScaleFactor": 2.625,
+          "isMobile": true,
+          "hasTouch": true,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "pixel-7-landscape"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Projects\\Web\\mamak-mania-2d\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 8
+        },
+        "name": "iphone-14-portrait",
+        "testDir": "C:\\Projects\\Web\\mamak-mania-2d\\tests\\e2e",
+        "snapshotDir": "C:\\Projects\\Web\\mamak-mania-2d\\tests\\e2e",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://127.0.0.1:4173/mamak-mania-2d/",
+          "trace": "retain-on-failure",
+          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 16_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+          "viewport": {
+            "width": 390,
+            "height": 664
+          },
+          "screen": {
+            "width": 390,
+            "height": 844
+          },
+          "deviceScaleFactor": 3,
+          "isMobile": true,
+          "hasTouch": true,
+          "defaultBrowserType": "webkit"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "iphone-14-portrait"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 8,
+    "webServer": {
+      "command": "npm run build && npm run preview -- --host 127.0.0.1",
+      "url": "http://127.0.0.1:4173/mamak-mania-2d/",
+      "reuseExistingServer": true,
+      "timeout": 180000
+    }
+  },
+  "suites": [
+    {
+      "title": "smoke.spec.ts",
+      "file": "smoke.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "boots, shows a canvas at the right logical size, and logs no errors or warnings",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop-1080",
+              "projectName": "desktop-1080",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2961,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T17:00:19.273Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "snapshot",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb21taXQiOiAiOGZhYTIyNGU1MTg0NDc2MWMwNzYyYTk4M2M4N2JjMDdlNjUzNTU4YSIsCiAgInNlZWQiOiA0MiwKICAic2NlbmUiOiAiQm9vdCIsCiAgImxvZ2ljYWwiOiB7CiAgICAid2lkdGgiOiA2NDAsCiAgICAiaGVpZ2h0IjogMzYwCiAgfSwKICAiY2FudmFzIjogewogICAgIndpZHRoIjogNjQwLAogICAgImhlaWdodCI6IDM2MCwKICAgICJjc3NXaWR0aCI6IDE5MjAsCiAgICAiY3NzSGVpZ2h0IjogMTA4MAogIH0KfQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop-720-chromium",
+              "projectName": "desktop-720-chromium",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 3019,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T17:00:19.273Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "snapshot",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb21taXQiOiAiOGZhYTIyNGU1MTg0NDc2MWMwNzYyYTk4M2M4N2JjMDdlNjUzNTU4YSIsCiAgInNlZWQiOiA0MiwKICAic2NlbmUiOiAiQm9vdCIsCiAgImxvZ2ljYWwiOiB7CiAgICAid2lkdGgiOiA2NDAsCiAgICAiaGVpZ2h0IjogMzYwCiAgfSwKICAiY2FudmFzIjogewogICAgIndpZHRoIjogNjQwLAogICAgImhlaWdodCI6IDM2MCwKICAgICJjc3NXaWR0aCI6IDEyODAsCiAgICAiY3NzSGVpZ2h0IjogNzIwCiAgfQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop-720-firefox",
+              "projectName": "desktop-720-firefox",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 4,
+                  "status": "passed",
+                  "duration": 5919,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T17:00:19.304Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "snapshot",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb21taXQiOiAiOGZhYTIyNGU1MTg0NDc2MWMwNzYyYTk4M2M4N2JjMDdlNjUzNTU4YSIsCiAgInNlZWQiOiA0MiwKICAic2NlbmUiOiAiQm9vdCIsCiAgImxvZ2ljYWwiOiB7CiAgICAid2lkdGgiOiA2NDAsCiAgICAiaGVpZ2h0IjogMzYwCiAgfSwKICAiY2FudmFzIjogewogICAgIndpZHRoIjogNjQwLAogICAgImhlaWdodCI6IDM2MCwKICAgICJjc3NXaWR0aCI6IDEyODAsCiAgICAiY3NzSGVpZ2h0IjogNzIwCiAgfQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop-720-webkit",
+              "projectName": "desktop-720-webkit",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 6,
+                  "status": "passed",
+                  "duration": 2875,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T17:00:19.319Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "snapshot",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb21taXQiOiAiOGZhYTIyNGU1MTg0NDc2MWMwNzYyYTk4M2M4N2JjMDdlNjUzNTU4YSIsCiAgInNlZWQiOiA0MiwKICAic2NlbmUiOiAiQm9vdCIsCiAgImxvZ2ljYWwiOiB7CiAgICAid2lkdGgiOiA2NDAsCiAgICAiaGVpZ2h0IjogMzYwCiAgfSwKICAiY2FudmFzIjogewogICAgIndpZHRoIjogNjQwLAogICAgImhlaWdodCI6IDM2MCwKICAgICJjc3NXaWR0aCI6IDEyODAsCiAgICAiY3NzSGVpZ2h0IjogNzIwCiAgfQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "iphone-14-landscape",
+              "projectName": "iphone-14-landscape",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 7,
+                  "status": "passed",
+                  "duration": 2431,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T17:00:23.398Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "snapshot",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb21taXQiOiAiOGZhYTIyNGU1MTg0NDc2MWMwNzYyYTk4M2M4N2JjMDdlNjUzNTU4YSIsCiAgInNlZWQiOiA0MiwKICAic2NlbmUiOiAiQm9vdCIsCiAgImxvZ2ljYWwiOiB7CiAgICAid2lkdGgiOiA3OTQsCiAgICAiaGVpZ2h0IjogMzYwCiAgfSwKICAiY2FudmFzIjogewogICAgIndpZHRoIjogNzk0LAogICAgImhlaWdodCI6IDM2MCwKICAgICJjc3NXaWR0aCI6IDc0OS44NzUsCiAgICAiY3NzSGVpZ2h0IjogMzQwCiAgfQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "pixel-7-landscape",
+              "projectName": "pixel-7-landscape",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 6,
+                  "status": "passed",
+                  "duration": 1380,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T17:00:23.476Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "snapshot",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb21taXQiOiAiOGZhYTIyNGU1MTg0NDc2MWMwNzYyYTk4M2M4N2JjMDdlNjUzNTU4YSIsCiAgInNlZWQiOiA0MiwKICAic2NlbmUiOiAiQm9vdCIsCiAgImxvZ2ljYWwiOiB7CiAgICAid2lkdGgiOiA4NjMsCiAgICAiaGVpZ2h0IjogMzYwCiAgfSwKICAiY2FudmFzIjogewogICAgIndpZHRoIjogODYzLAogICAgImhlaWdodCI6IDM2MCwKICAgICJjc3NXaWR0aCI6IDg2MywKICAgICJjc3NIZWlnaHQiOiAzNjAKICB9Cn0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "iphone-14-portrait",
+              "projectName": "iphone-14-portrait",
+              "results": [
+                {
+                  "workerIndex": 10,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 2275,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T17:00:23.646Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "snapshot",
+                      "contentType": "application/json",
+                      "body": "ewogICJjb21taXQiOiAiOGZhYTIyNGU1MTg0NDc2MWMwNzYyYTk4M2M4N2JjMDdlNjUzNTU4YSIsCiAgInNlZWQiOiA0MiwKICAic2NlbmUiOiAiQm9vdCIsCiAgImxvZ2ljYWwiOiB7CiAgICAid2lkdGgiOiA2NDAsCiAgICAiaGVpZ2h0IjogMzYwCiAgfSwKICAiY2FudmFzIjogewogICAgIndpZHRoIjogNjQwLAogICAgImhlaWdodCI6IDM2MCwKICAgICJjc3NXaWR0aCI6IDM5MCwKICAgICJjc3NIZWlnaHQiOiAyMTkuMzc1CiAgfQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4219922fea2e2bd3c691-164b39f5190d20801f8c",
+          "file": "smoke.spec.ts",
+          "line": 36,
+          "column": 1
+        },
+        {
+          "title": "debug hook is absent without ?debug=1",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop-1080",
+              "projectName": "desktop-1080",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 2775,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T17:00:19.304Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop-720-chromium",
+              "projectName": "desktop-720-chromium",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 2998,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T17:00:19.273Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop-720-firefox",
+              "projectName": "desktop-720-firefox",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 5,
+                  "status": "passed",
+                  "duration": 4557,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T17:00:19.304Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop-720-webkit",
+              "projectName": "desktop-720-webkit",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 7,
+                  "status": "passed",
+                  "duration": 2617,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T17:00:19.306Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "iphone-14-landscape",
+              "projectName": "iphone-14-landscape",
+              "results": [
+                {
+                  "workerIndex": 11,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 2422,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T17:00:23.682Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "pixel-7-landscape",
+              "projectName": "pixel-7-landscape",
+              "results": [
+                {
+                  "workerIndex": 12,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1362,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T17:00:23.739Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "iphone-14-portrait",
+              "projectName": "iphone-14-portrait",
+              "results": [
+                {
+                  "workerIndex": 13,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 2446,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T17:00:23.772Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4219922fea2e2bd3c691-fd4d3da112d243c42297",
+          "file": "smoke.spec.ts",
+          "line": 72,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-28T17:00:13.428Z",
+    "duration": 14886.84,
+    "expected": 14,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

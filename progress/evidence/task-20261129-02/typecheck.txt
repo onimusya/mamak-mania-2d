@@ -1,0 +1,7 @@
+$ npm run typecheck
+
+> mamak-mania-2d@0.1.0 typecheck
+> tsc --noEmit
+
+
+exit code: 0

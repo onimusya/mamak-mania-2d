@@ -1,0 +1,64 @@
+$ npm run test:e2e
+
+> mamak-mania-2d@0.1.0 test:e2e
+> playwright test
+
+node.exe : [WebServer] (node:17328) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+At line:1 char:1
++ & "C:\nvm4w\nodejs/node.exe" "C:\nvm4w\nodejs/node_modules/npm/bin/np ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([WebServer] (no... env being set.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:14764) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 14 tests using 8 workers
+
+(node:25332) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:17404) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:24580) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:38000) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:27516) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:44544) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:24964) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:20704) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  7 [desktop-720-webkit] ΓÇ║ tests\e2e\smoke.spec.ts:72:1 ΓÇ║ debug hook is absent without ?debug=1 (2.6s)
+  ok  4 [desktop-1080] ΓÇ║ tests\e2e\smoke.spec.ts:72:1 ΓÇ║ debug hook is absent without ?debug=1 (2.8s)
+  ok  8 [desktop-720-webkit] ΓÇ║ tests\e2e\smoke.spec.ts:36:1 ΓÇ║ boots, shows a canvas at the right logical size, and logs no errors or warnings (2.9s)
+  ok  3 [desktop-1080] ΓÇ║ tests\e2e\smoke.spec.ts:36:1 ΓÇ║ boots, shows a canvas at the right logical size, and logs no errors or warnings (3.0s)
+  ok  1 [desktop-720-chromium] ΓÇ║ tests\e2e\smoke.spec.ts:72:1 ΓÇ║ debug hook is absent without ?debug=1 (3.0s)
+  ok  2 [desktop-720-chromium] ΓÇ║ tests\e2e\smoke.spec.ts:36:1 ΓÇ║ boots, shows a canvas at the right logical size, and logs no errors or warnings (3.0s)
+(node:17932) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:33736) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:7688) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:29276) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:38072) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:7808) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 10 [pixel-7-landscape] ΓÇ║ tests\e2e\smoke.spec.ts:36:1 ΓÇ║ boots, shows a canvas at the right logical size, and logs no errors or warnings (1.4s)
+  ok 13 [pixel-7-landscape] ΓÇ║ tests\e2e\smoke.spec.ts:72:1 ΓÇ║ debug hook is absent without ?debug=1 (1.4s)
+  ok  9 [iphone-14-landscape] ΓÇ║ tests\e2e\smoke.spec.ts:36:1 ΓÇ║ boots, shows a canvas at the right logical size, and logs no errors or warnings (2.4s)
+  ok 11 [iphone-14-portrait] ΓÇ║ tests\e2e\smoke.spec.ts:36:1 ΓÇ║ boots, shows a canvas at the right logical size, and logs no errors or warnings (2.3s)
+  ok 12 [iphone-14-landscape] ΓÇ║ tests\e2e\smoke.spec.ts:72:1 ΓÇ║ debug hook is absent without ?debug=1 (2.4s)
+  ok 14 [iphone-14-portrait] ΓÇ║ tests\e2e\smoke.spec.ts:72:1 ΓÇ║ debug hook is absent without ?debug=1 (2.4s)
+  ok  6 [desktop-720-firefox] ΓÇ║ tests\e2e\smoke.spec.ts:36:1 ΓÇ║ boots, shows a canvas at the right logical size, and logs no errors or warnings (5.9s)
+  ok  5 [desktop-720-firefox] ΓÇ║ tests\e2e\smoke.spec.ts:72:1 ΓÇ║ debug hook is absent without ?debug=1 (4.6s)
+
+  14 passed (14.9s)
+
+exit code: 0
