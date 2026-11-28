@@ -101,4 +101,21 @@ pending/ --builder starts--> in-progress/ --builder done--> testing/ --critic PA
 - `.research/` holds third-party captures for local study only and stays git-ignored.
 
 ## 11. Commands
-Filled in by task 02. Expected: `npm install`, `npm run dev`, `npm run build`, `npm run preview`, `npm run lint`, `npm run typecheck`, `npm test`, `npm run test:e2e`.
+Node 24. Run from the repo root.
+
+| Command | What it does |
+|---|---|
+| `npm ci` | Clean install from the lockfile (CI and fresh clones). `npm install` when adding packages. |
+| `npm run dev` | Vite dev server at `http://localhost:5173/mamak-mania-2d/` |
+| `npm run build` | Typecheck, then production build to `dist/` |
+| `npm run preview` | Serve `dist/` at `http://127.0.0.1:4173/mamak-mania-2d/` (run `npm run build` first) |
+| `npm run lint` | ESLint (flat config). Fails on a Phaser import inside `src/sim/` |
+| `npm run typecheck` | `tsc --noEmit`, strict |
+| `npm test` | Vitest unit tests in `tests/unit/`, single run |
+| `npm run test:e2e` | Builds, starts preview, runs Playwright on every project in SPEC 16.2 (needs `npx playwright install chromium firefox webkit` once) |
+
+Debug hook: open the page with `?debug=1` (optionally `&seed=<number>`) to get `window.__MAMAK__` (`ready`, `commit`, `seed`, `snapshot()`, `frameStats()`). The build's commit SHA is also in `<meta name="commit">` in the page source.
+
+CI and deploy: `.github/workflows/ci-deploy.yml` runs on every push to `master`: `npm ci`, lint, typecheck, unit tests, build, Playwright smoke on the Chromium projects, then publishes `dist/` to GitHub Pages at `https://onimusya.github.io/mamak-mania-2d/`. The deployed `dist/` is the one the smoke test ran against.
+
+Asset loading (decision in `docs/research/asset-loading.md`): game-ready files stay in `assets/` and are imported with `import.meta.glob(..., { query: '?url', import: 'default', eager: true })`, limited to `sprites`, `backgrounds`, `ui`, `fonts` and `audio`. Vite hashes the file names and adds the `/mamak-mania-2d/` base, and `assetsInlineLimit` is `0` so Phaser always gets a real file URL. Load atlases with explicit image and JSON URLs. Nothing is copied into `public/`.
