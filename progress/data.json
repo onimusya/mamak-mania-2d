@@ -273,8 +273,8 @@
       "id": "task-20261129-06",
       "number": 6,
       "title": "Ali sprite sheets",
-      "folder": "pending",
-      "statusField": "pending",
+      "folder": "in-progress",
+      "statusField": "in-progress",
       "statusMatchesFolder": true,
       "phase": "1 Foundation",
       "builder": "wf-coder (loads the `media-generation` skill)",
@@ -283,9 +283,9 @@
       "dependsOn": "task-20261129-04 (user approved the style), task-20261129-05",
       "budget": "$14",
       "created": "2026-11-29",
-      "started": "",
+      "started": "2026-11-29",
       "finished": "",
-      "file": "docs/tasks/pending/task-20261129-06.md"
+      "file": "docs/tasks/in-progress/task-20261129-06.md"
     },
     {
       "id": "task-20261129-07",
@@ -667,8 +667,8 @@
     }
   ],
   "taskCounts": {
-    "pending": 22,
-    "in-progress": 0,
+    "pending": 21,
+    "in-progress": 1,
     "testing": 0,
     "done": 5,
     "failed": 0
