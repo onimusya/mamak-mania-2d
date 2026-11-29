@@ -21,7 +21,7 @@
           "status": "pass",
           "problems": [],
           "detail": {
-            "coloursUsed": 8,
+            "coloursUsed": 9,
             "outside": 0
           }
         },
@@ -52,8 +52,8 @@
           "problems": [],
           "detail": {
             "heights": [
-              20,
               19,
+              20,
               19,
               18
             ],
@@ -78,10 +78,10 @@
           "detail": {
             "limit": 16,
             "perFrame": [
-              8,
-              8,
-              8,
-              8
+              9,
+              9,
+              9,
+              9
             ]
           }
         },
@@ -92,10 +92,10 @@
           "problems": [],
           "detail": {
             "sharePerFrame": [
-              1.0,
-              1.0,
-              1.0,
-              1.0
+              0.9388,
+              0.9516,
+              0.9783,
+              0.9773
             ],
             "required": 0.9
           }
@@ -1918,19 +1918,19 @@
           "detail": {
             "heights": [
               16,
+              18,
               20,
-              20,
-              20,
+              18,
               16,
+              18,
               20,
-              20,
-              20
+              18
             ],
             "squashFrames": [
               0,
               4
             ],
-            "spread": 0
+            "spread": 2
           }
         },
         {
@@ -2041,12 +2041,12 @@
           "problems": [],
           "detail": {
             "heights": [
-              18,
-              19,
-              19,
-              18,
-              19,
-              19
+              20,
+              20,
+              20,
+              20,
+              21,
+              21
             ],
             "squashFrames": [],
             "spread": 1
@@ -2069,10 +2069,10 @@
           "detail": {
             "limit": 16,
             "perFrame": [
-              15,
               16,
               16,
-              15,
+              16,
+              16,
               16,
               16
             ]
@@ -3103,7 +3103,7 @@
           "status": "pass",
           "problems": [],
           "detail": {
-            "coloursUsed": 16,
+            "coloursUsed": 17,
             "outside": 0
           }
         },
@@ -3135,11 +3135,11 @@
           "detail": {
             "heights": [
               20,
-              21,
-              21,
               20,
               20,
-              20
+              20,
+              21,
+              21
             ],
             "squashFrames": [],
             "spread": 1

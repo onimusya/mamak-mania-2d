@@ -1,0 +1,18 @@
+Builder's own blind silhouette test, attempt 3 (not independent: the critic must repeat it with a fresh shuffle).
+Sheet: silhouette-blind-23.png (python scripts/assets/item_blind.py --seed 23). Guesses written from the picture before opening silhouette-blind-23-key.json:
+1. item_golden_roti
+2. item_roti_canai
+3. item_cendol
+4. item_roti_john
+5. hazard_durian
+6. item_keropok_lekor
+7. item_apam_balik
+8. item_golden_apam_balik
+9. item_satay
+10. item_nasi_lemak
+11. hazard_bomb
+12. hazard_cili_padi
+13. item_burger_special
+14. item_roti_telur
+15. item_teh_tarik
+Result against the key: 15/15 named correctly.

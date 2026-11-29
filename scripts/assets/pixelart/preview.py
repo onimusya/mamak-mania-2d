@@ -70,9 +70,9 @@ def compose_frame(frame: np.ndarray, scale: int, bg: tuple[int, int, int] | None
 def write_gif(png: Path, out_dir: Path, scale: int = 4, bg: tuple[int, int, int] | None = DEFAULT_BG) -> Path:
     """Write `<out_dir>/<name>.gif` for a multi-frame sheet, playing at the JSON's fps.
 
-    The cycle is repeated inside the GIF (see `unroll_count`) so GIF's 10 ms delay steps leave no speed error:
-    a looping sheet repeats forever, a one-shot sheet (`loop` false) plays those repeats once and stops, so the
-    JSON never has to claim a loop it does not have. The sheet's frames, fps and the repeat count go in the
+    A looping sheet repeats the cycle inside the GIF (see `unroll_count`) so GIF's 10 ms delay steps leave no
+    speed error, then loops forever. A one-shot sheet (`loop` false) holds exactly one cycle and plays it once;
+    its length may differ from the JSON by the 10 ms timing step (see `verify_gif`). The sheet's frames, fps and the repeat count go in the
     GIF comment so `verify_gif` can tell a stale preview from a current one."""
     meta = metamod.read_meta(png)
     if meta is None:
@@ -86,7 +86,7 @@ def write_gif(png: Path, out_dir: Path, scale: int = 4, bg: tuple[int, int, int]
         rgba = np.asarray(image.convert("RGBA"))
     cycle = [compose_frame(f, scale, bg) for f in split_frames(rgba, meta)]
     fps = float(meta["fps"])
-    repeats = unroll_count(len(cycle), fps)
+    repeats = unroll_count(len(cycle), fps) if meta["loop"] else 1  # a one-shot sheet keeps exactly one cycle
     frames = cycle * repeats
     durations = frame_durations_ms(len(frames), fps)
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -120,7 +120,8 @@ def verify_gif(png: Path, gif: Path) -> tuple[bool, str]:
     """Does the GIF play at the sheet JSON's fps?
 
     Checks that the preview was written for the current frames and fps, that its total length equals
-    cycles * frames * 1000 / fps (within 0.5%), and that its loop flag matches the JSON."""
+    cycles * frames * 1000 / fps (within 0.5% for a loop; within one 10 ms GIF step for a one-shot sheet, which
+    must hold exactly one cycle), and that its loop flag matches the JSON."""
     meta = metamod.read_meta(png)
     if meta is None or metamod.validate_meta(meta):
         return False, f"{png.name}: sheet JSON missing or invalid"
@@ -140,6 +141,14 @@ def verify_gif(png: Path, gif: Path) -> tuple[bool, str]:
     one_shot_rounding = (not meta["loop"]) and abs(timing["totalMs"] - exact_ms) <= GIF_UNIT_MS / 2
     if abs(played_fps - float(meta["fps"])) / float(meta["fps"]) > FPS_TOLERANCE and not one_shot_rounding:
         problems.append(f"plays at {played_fps:.2f} fps, JSON says {meta['fps']} (tolerance {FPS_TOLERANCE:.1%})")
+    if meta["loop"]:
+        if abs(played_fps - float(meta["fps"])) / float(meta["fps"]) > FPS_TOLERANCE:
+            problems.append(f"plays at {played_fps:.2f} fps, JSON says {meta['fps']} (tolerance {FPS_TOLERANCE:.1%})")
+    else:  # one cycle only: the 10 ms GIF timing step is a share of the length, so compare milliseconds
+        if cycles != 1:
+            problems.append(f"one-shot sheet (loop false) holds {cycles} cycles, expected exactly 1")
+        if abs(timing["totalMs"] - exact_ms) > GIF_UNIT_MS:
+            problems.append(f"one-shot plays {timing['totalMs']} ms, JSON says {exact_ms:.0f} ms (tolerance {GIF_UNIT_MS} ms)")
     if timing["loopForever"] != bool(meta["loop"]):
         problems.append(f"GIF loops forever = {timing['loopForever']}, JSON loop = {meta['loop']}")
     text = (f"{png.name}: JSON {meta['fps']} fps, GIF {cycles} cycle(s) of {meta['frames']} frames in "

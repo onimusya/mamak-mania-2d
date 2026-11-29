@@ -55,20 +55,21 @@ class Spec:
     pink_to: str = "steel-2"  # key-colour fringe that survives palette lock lands on neon-pink; no item uses neon-pink
     tilt: float = 1.0  # spin: screen-space vertical scale of the whole disc (a frisbee seen from slightly above)
     tilt_amp: float = 0.0  # spin: the tilt breathes by this much over the loop
+    shape: str = ""  # name of a silhouette edit in SHAPES, applied to the cleaned hero (attempt 3, blind-test fixes)
 SPECS: dict[str, Spec] = {
     "item_roti_canai": Spec("spin", 8, 16, (22, 22), tilt=0.8, tilt_amp=0.05),
     "item_roti_telur": Spec("flip", 8, 16, (20, 20), amp=8),
     "item_nasi_lemak": Spec("rotate", 6, 12, (20, 19)),
     "item_satay": Spec("rotate", 8, 20, (22, 22), pink_to="skewer"),
-    "item_teh_tarik": Spec("wobble", 6, 12, (15, 22), amp=14),
+    "item_teh_tarik": Spec("wobble", 6, 12, (15, 22), amp=14, shape="mug"),
     "item_golden_roti": Spec("spin", 8, 16, (18, 18), tilt=0.8, tilt_amp=0.05, golden=True),  # smaller: the sparkle stars sit outside the disc
     "item_apam_balik": Spec("flip", 8, 16, (22, 15), amp=8),
     "item_keropok_lekor": Spec("rotate", 8, 18, (22, 22)),
     "item_roti_john": Spec("rotate", 8, 14, (30, 13), frame=(32, 24), icon_box=(14, 8)),
-    "item_burger_special": Spec("rotate", 8, 20, (20, 19)),
-    "item_cendol": Spec("wobble", 6, 12, (16, 22), amp=12),
+    "item_burger_special": Spec("rotate", 8, 20, (20, 19), shape="wrapped_burger"),
+    "item_cendol": Spec("wobble", 6, 12, (16, 22), amp=12, shape="straw_cup"),
     "item_golden_apam_balik": Spec("flip", 8, 16, (18, 12), amp=8, golden=True),
-    "hazard_bomb": Spec("sway", 4, 16, (17, 19), amp=22, pivot="body", kind="hazard", rim_light=True,
+    "hazard_bomb": Spec("sway", 4, 16, (17, 19), amp=22, shape="round_bomb", pivot="body", kind="hazard", rim_light=True,
                         remap={"bomb-2": "bomb-1", "night-3": "steel-3"}),  # lifted one step: the ball must stay visible on the dark Pasar crowd
     "hazard_durian": Spec("rotate", 4, 10, (21, 21), kind="hazard"),
     "hazard_cili_padi": Spec("rotate", 4, 16, (21, 21), kind="hazard"),
@@ -125,6 +126,8 @@ def clean_hero(crop: np.ndarray, name: str, spec: Spec) -> np.ndarray:
         old = hero.copy()
         for src, dst in spec.remap.items():
             hero[old == NAME_ID[src]] = NAME_ID[dst]
+    if spec.shape:
+        SHAPES[spec.shape](hero)
     if spec.rim_light:
         add_rim_light(hero, spec)
     return hero
@@ -145,6 +148,63 @@ def add_rim_light(hero: np.ndarray, spec: Spec) -> None:
                 hero[y, x] = NAME_ID["steel-3"]
     gx, gy = int(px - r * 0.42), int(py - r * 0.42)
     hero[gy : gy + 2, gx : gx + 2] = NAME_ID["steel-1"]
+# --- silhouette edits (attempt 3) -------------------------------------------------------------
+# The blind silhouette test (critic attempt 2) mixed up Teh Tarik, Bomb and Cendol, and Burger and Roti Canai. Each edit
+# changes only the outline of a cleaned hero (cells are removed or added in palette colours); the generated art inside
+# is kept. Edge pixels turn into ink in `finish`, so a removed cell never leaves a bare edge.
+def _ink_halo(idx: np.ndarray, cells: dict) -> None:
+    h, w = idx.shape
+    halo = {(x + dx, y + dy) for (x, y) in cells for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1))} - set(cells)
+    for (x, y) in halo:
+        if 0 <= x < w and 0 <= y < h and idx[y, x] < 0:
+            idx[y, x] = NAME_ID["ink-warm"]
+    for (x, y), col in cells.items():
+        if 0 <= x < w and 0 <= y < h:
+            idx[y, x] = col
+def _bbox(idx: np.ndarray) -> tuple[int, int, int, int]:
+    ys, xs = np.nonzero(idx >= 0)
+    return int(xs.min()), int(xs.max()), int(ys.min()), int(ys.max())
+def shape_round_bomb(hero: np.ndarray) -> None:
+    """Bomb: a plain ball with a long, bent wick. Everything above the ball is replaced; the spark is drawn at bake time."""
+    x0, x1, y0, y1 = _bbox(hero)
+    counts = (hero >= 0).sum(axis=1)
+    top = next(y for y in range(y0, y1 + 1) if counts[y] >= 6)  # first row that belongs to the ball
+    hero[:top, :] = -1
+    cx = (x0 + x1) // 2 + 1
+    path = [(0, -1), (0, -2), (1, -3), (2, -4), (3, -4), (4, -5)]
+    _ink_halo(hero, {(cx + dx, top + dy): NAME_ID["fuse"] for dx, dy in path})
+def shape_mug(hero: np.ndarray) -> None:
+    """Teh Tarik: the grey handle blob becomes an open ring (a hole you can see through), so the glass reads as a mug."""
+    hero[:, 15:] = -1  # the glass body ends at x 14
+    steel = NAME_ID["steel-2"]
+    hero[9:18, 15:21] = steel  # ring: x 15..20, y 9..17, 3 px thick bars, a 3x3 hole
+    hero[12:15, 15:18] = -1
+def shape_straw_cup(hero: np.ndarray) -> None:
+    """Cendol: taper the cup towards the base and add a bent straw, so it never reads as a lidded round thing."""
+    x0, x1, y0, y1 = _bbox(hero)
+    hero[: y0 + 2, :] = -1  # flatten the red topping peak
+    for k, y in enumerate(range(y1 - 5, y1 + 1)):
+        cut = k // 2 + (1 if k >= 3 else 0)
+        hero[y, x0 : x0 + cut] = -1
+        hero[y, x1 + 1 - cut : x1 + 1] = -1
+    top = _bbox(hero)[2]
+    cx = x0 + 11
+    cells = {}
+    for k, (dx, dy) in enumerate([(0, -1), (1, -2), (2, -3), (3, -4), (4, -5), (5, -6), (6, -6)]):
+        col = NAME_ID["red-2"] if k % 2 == 0 else NAME_ID["cream-2"]
+        cells[(cx + dx, top + dy)] = col
+        cells[(cx + dx + 1, top + dy)] = col
+    _ink_halo(hero, cells)
+def shape_wrapped_burger(hero: np.ndarray) -> None:
+    """Burger: a narrow bun dome on a wide paper-wrapped base (hat shape), so it is never an ellipse like the roti."""
+    x0, x1, y0, y1 = _bbox(hero)
+    cx = (x0 + x1 + 1) // 2  # first column of the right half
+    half = [3, 5, 6, 7, 7, 7, 7, 7, 7, 10, 10, 10, 10, 10, 9, 8, 6]
+    for k, y in enumerate(range(y0, y1 + 1)):
+        w = half[min(k, len(half) - 1)]
+        hero[y, : cx - w] = -1
+        hero[y, cx + w :] = -1
+SHAPES = {"round_bomb": shape_round_bomb, "mug": shape_mug, "straw_cup": shape_straw_cup, "wrapped_burger": shape_wrapped_burger}
 def clean_icon(crop: np.ndarray, name: str, spec: Spec) -> tuple[np.ndarray, dict]:
     opts = Options(name=name, kind="icon", frame_size=(16, 16), frames=1, key="magenta", margin=1,
                    content_size=spec.icon_box, align="centre", outline=True)
