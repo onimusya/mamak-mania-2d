@@ -72,13 +72,22 @@
       "commit": "",
       "evidence": "evidence/task-20261129-11/ui-kit-sheet.png",
       "source": "manual"
+    },
+    {
+      "task": "task-20261129-11",
+      "critic": "wf-code-reviewer (gpt-5.6-terra)",
+      "result": "PASS",
+      "gap": "Screen assembly and live touch input use are deferred to tasks 13-14; no task-11 blocker remains.",
+      "commit": "",
+      "evidence": "evidence/task-20261129-11/critic-r2-report.md",
+      "source": "manual"
     }
   ],
   "blockers": [],
   "nextGaps": [
     {
       "task": "task-20261129-11",
-      "text": "Add the missing steam curls to the large and small logo variants.",
+      "text": "Screen assembly and live touch input use are deferred to tasks 13-14; no task-11 blocker remains.",
       "source": "manual"
     }
   ]
