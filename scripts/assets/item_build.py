@@ -4,7 +4,8 @@ Usage: python scripts/assets/item_build.py [--raw DIR] [--only NAME ...] [--debu
 Steps (research and choice in docs/research/item-animation.md):
   1. cut each raw 3x2 sheet into one crop per sprite (connected components on the magenta key)
   2. clean one hero frame per item with the task 05 pipeline (grid snap, palette lock, outline, 16 colours)
-  3. bake every animation frame from the hero in code: flip (vertical foreshortening), in-plane rotation, wobble
+  3. bake every animation frame from the hero in code: flip (vertical foreshortening), spin (in-plane rotation under a
+     fixed shallow tilt, so a roti stays a flat disc in every frame), in-plane rotation, wobble
      and sway all use RotSprite (Scale2x three times, rotate by nearest sample, take the majority colour of each
      8x8 block), so no frame invents a colour or blurs; sparks and glints are drawn on top with palette colours
   4. a 16x16 icon per item and hazard is cleaned from the same crop
@@ -52,20 +53,22 @@ class Spec:
     remap: dict = field(default_factory=dict)  # palette name -> palette name, applied to the hero and icon at once
     rim_light: bool = False  # bomb: a steel rim light on the upper-left edge so the dark ball reads on the dark crowd
     pink_to: str = "steel-2"  # key-colour fringe that survives palette lock lands on neon-pink; no item uses neon-pink
+    tilt: float = 1.0  # spin: screen-space vertical scale of the whole disc (a frisbee seen from slightly above)
+    tilt_amp: float = 0.0  # spin: the tilt breathes by this much over the loop
 SPECS: dict[str, Spec] = {
-    "item_roti_canai": Spec("flip", 8, 16, (22, 22), amp=8),
+    "item_roti_canai": Spec("spin", 8, 16, (22, 22), tilt=0.8, tilt_amp=0.05),
     "item_roti_telur": Spec("flip", 8, 16, (20, 20), amp=8),
     "item_nasi_lemak": Spec("rotate", 6, 12, (20, 19)),
     "item_satay": Spec("rotate", 8, 20, (22, 22), pink_to="skewer"),
     "item_teh_tarik": Spec("wobble", 6, 12, (15, 22), amp=14),
-    "item_golden_roti": Spec("flip", 8, 16, (22, 22), amp=8, golden=True),
+    "item_golden_roti": Spec("spin", 8, 16, (18, 18), tilt=0.8, tilt_amp=0.05, golden=True),  # smaller: the sparkle stars sit outside the disc
     "item_apam_balik": Spec("flip", 8, 16, (22, 15), amp=8),
     "item_keropok_lekor": Spec("rotate", 8, 18, (22, 22)),
     "item_roti_john": Spec("rotate", 8, 14, (30, 13), frame=(32, 24), icon_box=(14, 8)),
     "item_burger_special": Spec("rotate", 8, 20, (20, 19)),
     "item_cendol": Spec("wobble", 6, 12, (16, 22), amp=12),
-    "item_golden_apam_balik": Spec("flip", 8, 16, (22, 15), amp=8, golden=True),
-    "hazard_bomb": Spec("sway", 8, 16, (17, 19), amp=22, pivot="body", kind="hazard", rim_light=True,
+    "item_golden_apam_balik": Spec("flip", 8, 16, (18, 12), amp=8, golden=True),
+    "hazard_bomb": Spec("sway", 4, 16, (17, 19), amp=22, pivot="body", kind="hazard", rim_light=True,
                         remap={"bomb-2": "bomb-1", "night-3": "steel-3"}),  # lifted one step: the ball must stay visible on the dark Pasar crowd
     "hazard_durian": Spec("rotate", 4, 10, (21, 21), kind="hazard"),
     "hazard_cili_padi": Spec("rotate", 4, 16, (21, 21), kind="hazard"),
@@ -180,14 +183,14 @@ def majority(hi: np.ndarray, fh: int, fw: int) -> np.ndarray:
     transparent = (blocks < 0).sum(axis=2)
     return np.where(transparent >= S * S / 2, -1, best).astype(np.int16)
 def affine(hi: np.ndarray, pivot: tuple[float, float], size: tuple[int, int], theta: float, sx: float, sy: float,
-           centre: tuple[float, float] | None = None) -> np.ndarray:
+           centre: tuple[float, float] | None = None, post_sy: float = 1.0) -> np.ndarray:
     """Render the 8x hero with the pivot at `centre` (default: frame centre), rotated by theta degrees clockwise
     after scaling by (sx, sy). Nearest sample from the 8x image, then the majority colour per output pixel."""
     fw, fh = size
     cx, cy = centre if centre is not None else (fw / 2, fh / 2)
     ys, xs = np.mgrid[0 : fh * S, 0 : fw * S]
     u = (xs + 0.5) / S - cx
-    v = (ys + 0.5) / S - cy
+    v = ((ys + 0.5) / S - cy) / post_sy  # post_sy squashes the finished frame vertically (spin tilt)
     c, s = math.cos(math.radians(theta)), math.sin(math.radians(theta))
     ru, rv = c * u + s * v, -s * u + c * v
     su, sv = ru / sx + pivot[0], rv / sy + pivot[1]
@@ -221,7 +224,7 @@ def frame_params(spec: Spec, k: int) -> tuple[float, float]:
     if spec.anim == "flip":  # one full flip per loop: the face turns edge-on at frame n/2
         phase = math.pi * k / n
         return spec.amp * math.sin(2 * math.pi * k / n), max(abs(math.cos(phase)), 0.3)
-    if spec.anim == "rotate":
+    if spec.anim in ("rotate", "spin"):
         return 360.0 * k / n, 1.0
     if spec.anim in ("wobble", "sway"):
         return spec.amp * math.sin(2 * math.pi * k / n), 1.0
@@ -254,6 +257,28 @@ def draw_spark(idx: np.ndarray, centre: tuple[float, float], phase: int) -> None
     for (x, y), col in cells.items():
         if 0 <= x < w and 0 <= y < h:
             idx[y, x] = col
+STAR_SIZES = ([2, 2, 2, 1, 1, 1, 1, 2], [1, 1, 1, 2, 2, 2, 2, 1])  # upper-right and lower-left star: the two always add up to 3, so the silhouette height stays constant
+STAR_AT = ((20, 4), (4, 20))
+def draw_stars(idx: np.ndarray, k: int) -> None:
+    """Golden sparkle: two four-point stars outside the item, drawn only on empty pixels (behind the body) with an ink
+    halo, so the silhouette itself changes (a plain gold item never has these)."""
+    h, w = idx.shape
+    cells: dict[tuple[int, int], int] = {}
+    for (cx, cy), sizes in zip(STAR_AT, STAR_SIZES):
+        size = sizes[k % 8]
+        cells[(cx, cy)] = NAME_ID["bulb-core"]
+        for d in range(1, size + 1):
+            col = NAME_ID["gold-1"] if d == 1 else NAME_ID["gold-2"]
+            for dx, dy in ((d, 0), (-d, 0), (0, d), (0, -d)):
+                cells[(cx + dx, cy + dy)] = col
+    cells = {p: c for p, c in cells.items() if 0 <= p[0] < w and 0 <= p[1] < h and idx[p[1], p[0]] < 0}
+    ink = NAME_ID["ink-warm"]
+    halo = {(x + dx, y + dy) for (x, y) in cells for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1))} - set(cells)
+    for (x, y) in halo:
+        if 0 <= x < w and 0 <= y < h and idx[y, x] < 0:
+            idx[y, x] = ink
+    for (x, y), col in cells.items():
+        idx[y, x] = col
 GLINT = [None, "px", "plus", "px2"]
 def draw_glint(idx: np.ndarray, at: tuple[float, float], phase: int) -> None:
     """A twinkle inside the gold body (never on the silhouette edge)."""
@@ -295,15 +320,20 @@ def bake(name: str, hero: np.ndarray, spec: Spec) -> tuple[np.ndarray, dict]:
     for k in range(spec.frames):
         theta, sy = frame_params(spec, k)
         s = fit_scale(hero, pivot, spec.frame, theta, sy)
-        out = affine(hi, pivot, spec.frame, theta, s, s * sy)
+        post = spec.tilt + spec.tilt_amp * math.sin(2 * math.pi * k / spec.frames) if spec.anim == "spin" else 1.0
+        out = affine(hi, pivot, spec.frame, theta, s, s * sy, post_sy=post)
         out = finish(out)
         if tip is not None:
             sx_, sy_ = forward(tip, pivot, spec.frame, theta, s, s * sy)
             ang = math.atan2(sy_ - fh / 2, sx_ - fw / 2)
             draw_spark(out, (sx_ + 1.5 * math.cos(ang), sy_ + 1.5 * math.sin(ang)), k % 4)
         if spec.golden:
-            gx, gy = forward(glint_at, pivot, spec.frame, theta, s, s * sy)
+            if spec.anim == "spin":  # a reflection stays put on screen while the disc turns under it
+                gx, gy = fw / 2 - 3.0, fh / 2 - 3.0 * post
+            else:
+                gx, gy = forward(glint_at, pivot, spec.frame, theta, s, s * sy)
             draw_glint(out, (gx, gy), k % 4)
+            draw_stars(out, k)
         frames.append(out)
         rows = np.nonzero((out >= 0).any(axis=1))[0]
         heights.append(int(rows[-1] - rows[0] + 1))

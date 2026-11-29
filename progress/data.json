@@ -327,8 +327,8 @@
       "id": "task-20261129-09",
       "number": 9,
       "title": "Items, hazards, VFX and item icons",
-      "folder": "failed",
-      "statusField": "failed",
+      "folder": "testing",
+      "statusField": "testing",
       "statusMatchesFolder": true,
       "phase": "1 Foundation (includes Pasar Malam items)",
       "builder": "wf-coder (loads the `media-generation` skill)",
@@ -339,7 +339,7 @@
       "created": "2026-11-29",
       "started": "2026-11-29",
       "finished": "",
-      "file": "docs/tasks/failed/task-20261129-09.md"
+      "file": "docs/tasks/testing/task-20261129-09.md"
     },
     {
       "id": "task-20261129-10",
@@ -669,9 +669,9 @@
   "taskCounts": {
     "pending": 20,
     "in-progress": 0,
-    "testing": 0,
+    "testing": 1,
     "done": 6,
-    "failed": 1
+    "failed": 0
   },
   "screenshots": [
     {
@@ -2627,13 +2627,7 @@
       "source": "evidence"
     }
   ],
-  "blockers": [
-    {
-      "task": "task-20261129-09",
-      "text": "task-20261129-09 failed critic review. Attempt 1 failed critic review. Correct the four blockers in the Critic verdict section, regenerate affected sheets/JSON/previews/readability evidence, and return the task to testing for a fresh review.",
-      "source": "failed folder"
-    }
-  ],
+  "blockers": [],
   "nextGaps": [
     {
       "task": "task-20261129-09",
@@ -4539,11 +4533,11 @@
     "task-20261129-09": [
       {
         "name": "check-report.json",
-        "bytes": 121096
+        "bytes": 120634
       },
       {
         "name": "check-report.txt",
-        "bytes": 65120
+        "bytes": 32068
       },
       {
         "name": "critic-attempt1-check.json",
@@ -4595,7 +4589,7 @@
       },
       {
         "name": "gif-contact-sheet.png",
-        "bytes": 218346
+        "bytes": 219441
       },
       {
         "name": "icons-contact-sheet.png",
@@ -4603,63 +4597,63 @@
       },
       {
         "name": "items-contact-sheet.png",
-        "bytes": 59214
+        "bytes": 60665
       },
       {
         "name": "motion-grey.png",
-        "bytes": 54462
+        "bytes": 55759
       },
       {
         "name": "preview-report.txt",
-        "bytes": 6254
+        "bytes": 3149
       },
       {
         "name": "readability-mamak-1x-grey.png",
-        "bytes": 86858
+        "bytes": 87087
       },
       {
         "name": "readability-mamak-1x-silhouette.png",
-        "bytes": 1880
+        "bytes": 1951
       },
       {
         "name": "readability-mamak-1x.png",
-        "bytes": 99503
+        "bytes": 99719
       },
       {
         "name": "readability-mamak-iphone14-grey.png",
-        "bytes": 150882
+        "bytes": 151039
       },
       {
         "name": "readability-mamak-iphone14-silhouette.png",
-        "bytes": 9474
+        "bytes": 9591
       },
       {
         "name": "readability-mamak-iphone14.png",
-        "bytes": 177344
+        "bytes": 177463
       },
       {
         "name": "readability-pasar-1x-grey.png",
-        "bytes": 75425
+        "bytes": 75495
       },
       {
         "name": "readability-pasar-1x-silhouette.png",
-        "bytes": 2026
+        "bytes": 2124
       },
       {
         "name": "readability-pasar-1x.png",
-        "bytes": 85856
+        "bytes": 86061
       },
       {
         "name": "readability-pasar-iphone14-grey.png",
-        "bytes": 126750
+        "bytes": 127068
       },
       {
         "name": "readability-pasar-iphone14-silhouette.png",
-        "bytes": 9609
+        "bytes": 9699
       },
       {
         "name": "readability-pasar-iphone14.png",
-        "bytes": 147137
+        "bytes": 147393
       },
       {
         "name": "silhouette-key.txt",
@@ -4667,19 +4661,19 @@
       },
       {
         "name": "sprite-probe-mamak.png",
-        "bytes": 155324
+        "bytes": 156448
       },
       {
         "name": "sprite-probe-pasar.png",
-        "bytes": 135591
+        "bytes": 136450
       },
       {
         "name": "sprite-probe-pasar_rain.png",
-        "bytes": 138825
+        "bytes": 139433
       },
       {
         "name": "sprite-probe.json",
-        "bytes": 8431
+        "bytes": 8421
       },
       {
         "name": "vfx-contact-sheet.png",

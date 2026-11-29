@@ -70,15 +70,12 @@ def clean(frames: list[Cv], strays: bool = True, limit: int = 16) -> None:
         if strays:
             f.a, _ = remove_strays(f.a)
         f.a, _ = limit_colours(f.a, PAL, limit)
-def write(name: str, frames: list[Cv], fps: float, anchor: tuple[float, float], loop: bool = True, out: Path = OUT,
-          one_shot: bool = False) -> None:
+def write(name: str, frames: list[Cv], fps: float, anchor: tuple[float, float], loop: bool = True, out: Path = OUT) -> None:
     out.mkdir(parents=True, exist_ok=True)
     idx = sheet(frames)
     rgba = to_rgba(idx)
     Image.fromarray(rgba, "RGBA").save(out / f"{name}.png", optimize=True)
     meta = metamod.build_meta(frames[0].w, frames[0].h, len(frames), fps, loop, anchor, [])
-    if one_shot:
-        meta["oneShot"] = True  # play once (repeat 0); `loop` stays true where the preview GIF needs the cycle repeated to hit the fps
     (out / f"{name}.json").write_text(json.dumps(meta, indent=2) + "\n", encoding="utf-8", newline="\n")
     print(f"wrote {name}: {frames[0].w}x{frames[0].h} x {len(frames)} @ {fps}")
 # --- catch puff 24x16, 4 frames @ 20 ------------------------------------------------------------
@@ -460,8 +457,6 @@ SHEETS = {
 }
 ONE_SHOT = {"vfx_catch_puff", "vfx_perfect_burst", "vfx_splat_dough", "vfx_splat_rice", "vfx_splat_glass", "vfx_splat_generic",
             "vfx_explosion", "vfx_rain_splash", "vfx_puddle_teh_spread", "vfx_puddle_cendol_spread"}
-# 20 fps clips have whole-hundredth frame delays, so their GIF is exact with loop false; the others keep loop true.
-NO_LOOP = {"vfx_catch_puff", "vfx_perfect_burst", "vfx_explosion"}
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--only", nargs="*")
@@ -470,7 +465,7 @@ def main() -> int:
     for name, (builder, fps, anchor) in SHEETS.items():
         if args.only and name not in args.only:
             continue
-        write(name, builder(), fps, anchor, loop=name not in NO_LOOP, out=args.out, one_shot=name in ONE_SHOT)
+        write(name, builder(), fps, anchor, loop=name not in ONE_SHOT, out=args.out)  # one-shot sheets: loop false in the JSON
     return 0
 if __name__ == "__main__":
     sys.exit(main())

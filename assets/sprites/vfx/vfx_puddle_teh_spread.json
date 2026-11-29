@@ -3,11 +3,10 @@
   "frameHeight": 8,
   "frames": 4,
   "fps": 12,
-  "loop": true,
+  "loop": false,
   "anchor": {
     "x": 20,
     "y": 4
   },
-  "squashFrames": [],
-  "oneShot": true
+  "squashFrames": []
 }

@@ -70,8 +70,9 @@ def compose_frame(frame: np.ndarray, scale: int, bg: tuple[int, int, int] | None
 def write_gif(png: Path, out_dir: Path, scale: int = 4, bg: tuple[int, int, int] | None = DEFAULT_BG) -> Path:
     """Write `<out_dir>/<name>.gif` for a multi-frame sheet, playing at the JSON's fps.
 
-    A looping cycle is repeated inside the GIF (see `unroll_count`) so GIF's 10 ms delay steps leave no
-    speed error; a one-shot animation is written once. The sheet's frames, fps and the repeat count go in the
+    The cycle is repeated inside the GIF (see `unroll_count`) so GIF's 10 ms delay steps leave no speed error:
+    a looping sheet repeats forever, a one-shot sheet (`loop` false) plays those repeats once and stops, so the
+    JSON never has to claim a loop it does not have. The sheet's frames, fps and the repeat count go in the
     GIF comment so `verify_gif` can tell a stale preview from a current one."""
     meta = metamod.read_meta(png)
     if meta is None:
@@ -85,7 +86,7 @@ def write_gif(png: Path, out_dir: Path, scale: int = 4, bg: tuple[int, int, int]
         rgba = np.asarray(image.convert("RGBA"))
     cycle = [compose_frame(f, scale, bg) for f in split_frames(rgba, meta)]
     fps = float(meta["fps"])
-    repeats = unroll_count(len(cycle), fps) if meta["loop"] else 1
+    repeats = unroll_count(len(cycle), fps)
     frames = cycle * repeats
     durations = frame_durations_ms(len(frames), fps)
     out_dir.mkdir(parents=True, exist_ok=True)
