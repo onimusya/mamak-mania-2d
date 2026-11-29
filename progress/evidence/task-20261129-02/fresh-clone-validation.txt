@@ -1,0 +1,56 @@
+
+>>> npm ci
+
+added 137 packages, and audited 138 packages in 14s
+
+41 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+<<< EXIT 0
+
+>>> npm run lint
+
+> mamak-mania-2d@0.1.0 lint
+> eslint .
+
+<<< EXIT 0
+
+>>> npm run typecheck
+
+> mamak-mania-2d@0.1.0 typecheck
+> tsc --noEmit
+
+<<< EXIT 0
+
+>>> npm test
+
+> mamak-mania-2d@0.1.0 test
+> vitest run
+
+
+ RUN  v5.1.2 C:/Users/franc/AppData/Local/Temp/mamak-review-task-20261129-02-58b8b7ce372f4ed0a80e3ef9f23d9bab
+
+
+ Test Files  2 passed (2)
+      Tests  8 passed (8)
+   Start at  08:44:53
+   Duration  393ms (transform 48%, import 31%, worker 11%, tests 9%)
+
+<<< EXIT 0
+
+>>> npm run build
+
+> mamak-mania-2d@0.1.0 build
+> tsc --noEmit && vite build
+
+[36mvite v8.4.0 [32mbuilding client environment for production...[36m[39m
+transforming...
+✓ 11 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                    0.72 kB │ gzip:   0.44 kB
+dist/assets/index-DqWZVsfA.js  1,369.83 kB │ gzip: 358.24 kB
+
+[32m✓ built in 528ms[39m
+<<< EXIT 0

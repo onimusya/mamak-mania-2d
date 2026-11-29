@@ -1,0 +1,148 @@
+[
+    {
+        "id":  141172628938,
+        "name":  "verify",
+        "status":  "completed",
+        "conclusion":  "success",
+        "html_url":  "https://github.com/onimusya/mamak-mania-2d/actions/runs/46207236896/job/141172628938",
+        "started_at":  "2026-11-29T00:37:04Z",
+        "completed_at":  "2026-11-29T00:37:56Z",
+        "steps":  {
+                      "value":  [
+                                    {
+                                        "number":  1,
+                                        "name":  "Set up job",
+                                        "status":  "completed",
+                                        "conclusion":  "success",
+                                        "started_at":  "2026-11-29T00:37:05Z",
+                                        "completed_at":  "2026-11-29T00:37:06Z"
+                                    },
+                                    {
+                                        "number":  2,
+                                        "name":  "Run actions/checkout@v7",
+                                        "status":  "completed",
+                                        "conclusion":  "success",
+                                        "started_at":  "2026-11-29T00:37:06Z",
+                                        "completed_at":  "2026-11-29T00:37:08Z"
+                                    },
+                                    {
+                                        "number":  3,
+                                        "name":  "Run actions/setup-node@v7",
+                                        "status":  "completed",
+                                        "conclusion":  "success",
+                                        "started_at":  "2026-11-29T00:37:08Z",
+                                        "completed_at":  "2026-11-29T00:37:10Z"
+                                    },
+                                    {
+                                        "number":  4,
+                                        "name":  "Run npm ci",
+                                        "status":  "completed",
+                                        "conclusion":  "success",
+                                        "started_at":  "2026-11-29T00:37:10Z",
+                                        "completed_at":  "2026-11-29T00:37:15Z"
+                                    },
+                                    {
+                                        "number":  5,
+                                        "name":  "Run npm run lint",
+                                        "status":  "completed",
+                                        "conclusion":  "success",
+                                        "started_at":  "2026-11-29T00:37:15Z",
+                                        "completed_at":  "2026-11-29T00:37:16Z"
+                                    },
+                                    {
+                                        "number":  6,
+                                        "name":  "Run npm run typecheck",
+                                        "status":  "completed",
+                                        "conclusion":  "success",
+                                        "started_at":  "2026-11-29T00:37:16Z",
+                                        "completed_at":  "2026-11-29T00:37:18Z"
+                                    },
+                                    {
+                                        "number":  7,
+                                        "name":  "Run npm test",
+                                        "status":  "completed",
+                                        "conclusion":  "success",
+                                        "started_at":  "2026-11-29T00:37:18Z",
+                                        "completed_at":  "2026-11-29T00:37:18Z"
+                                    },
+                                    {
+                                        "number":  8,
+                                        "name":  "Run npm run build",
+                                        "status":  "completed",
+                                        "conclusion":  "success",
+                                        "started_at":  "2026-11-29T00:37:18Z",
+                                        "completed_at":  "2026-11-29T00:37:21Z"
+                                    },
+                                    {
+                                        "number":  9,
+                                        "name":  "Run npx playwright install --with-deps chromium",
+                                        "status":  "completed",
+                                        "conclusion":  "success",
+                                        "started_at":  "2026-11-29T00:37:21Z",
+                                        "completed_at":  "2026-11-29T00:37:42Z"
+                                    },
+                                    {
+                                        "number":  10,
+                                        "name":  "Run npx playwright test --project=desktop-720-chromium --project=desktop-1080 --project=pixel-7-landscape",
+                                        "status":  "completed",
+                                        "conclusion":  "success",
+                                        "started_at":  "2026-11-29T00:37:42Z",
+                                        "completed_at":  "2026-11-29T00:37:48Z"
+                                    },
+                                    {
+                                        "number":  11,
+                                        "name":  "Run actions/upload-artifact@v7",
+                                        "status":  "completed",
+                                        "conclusion":  "success",
+                                        "started_at":  "2026-11-29T00:37:48Z",
+                                        "completed_at":  "2026-11-29T00:37:50Z"
+                                    },
+                                    {
+                                        "number":  12,
+                                        "name":  "Run actions/upload-pages-artifact@v5",
+                                        "status":  "completed",
+                                        "conclusion":  "success",
+                                        "started_at":  "2026-11-29T00:37:50Z",
+                                        "completed_at":  "2026-11-29T00:37:52Z"
+                                    },
+                                    {
+                                        "number":  23,
+                                        "name":  "Post Run actions/setup-node@v7",
+                                        "status":  "completed",
+                                        "conclusion":  "success",
+                                        "started_at":  "2026-11-29T00:37:52Z",
+                                        "completed_at":  "2026-11-29T00:37:53Z"
+                                    },
+                                    {
+                                        "number":  24,
+                                        "name":  "Post Run actions/checkout@v7",
+                                        "status":  "completed",
+                                        "conclusion":  "success",
+                                        "started_at":  "2026-11-29T00:37:53Z",
+                                        "completed_at":  "2026-11-29T00:37:54Z"
+                                    },
+                                    {
+                                        "number":  25,
+                                        "name":  "Complete job",
+                                        "status":  "completed",
+                                        "conclusion":  "success",
+                                        "started_at":  "2026-11-29T00:37:54Z",
+                                        "completed_at":  "2026-11-29T00:37:54Z"
+                                    }
+                                ],
+                      "Count":  15
+                  }
+    },
+    {
+        "id":  141172860153,
+        "name":  "deploy",
+        "status":  "completed",
+        "conclusion":  "failure",
+        "html_url":  "https://github.com/onimusya/mamak-mania-2d/actions/runs/46207236896/job/141172860153",
+        "started_at":  "2026-11-29T00:37:56Z",
+        "completed_at":  "2026-11-29T00:37:58Z",
+        "steps":  {
+
+                  }
+    }
+]

@@ -1,0 +1,10 @@
+{
+    "id":  46207236896,
+    "name":  "CI and deploy",
+    "status":  "completed",
+    "conclusion":  "failure",
+    "head_sha":  "d8123228c86c2c9ef22ef53cdefe402c981b2cd8",
+    "html_url":  "https://github.com/onimusya/mamak-mania-2d/actions/runs/46207236896",
+    "created_at":  "2026-11-29T00:37:01Z",
+    "updated_at":  "2026-11-29T00:37:58Z"
+}

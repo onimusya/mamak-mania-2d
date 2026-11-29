@@ -1,0 +1,12 @@
+
+> mamak-mania-2d@0.1.0 lint
+> eslint .
+
+
+C:\Users\franc\AppData\Local\Temp\mamak-review-task-20261129-02-58b8b7ce372f4ed0a80e3ef9f23d9bab\src\sim\reviewer-temporary-phaser-import.ts
+  1:1  error  'phaser' import is restricted from being used by a pattern. src/sim must stay pure TypeScript: no Phaser imports (AGENTS.md section 8)  no-restricted-imports
+
+✖ 1 problem (1 error, 0 warnings)
+
+
+<<< EXIT 1

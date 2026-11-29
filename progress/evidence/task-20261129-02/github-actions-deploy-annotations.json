@@ -1,0 +1,26 @@
+[
+    {
+        "path":  ".github",
+        "blob_href":  "https://github.com/onimusya/mamak-mania-2d/blob/d8123228c86c2c9ef22ef53cdefe402c981b2cd8/.github",
+        "start_line":  1,
+        "start_column":  null,
+        "end_line":  1,
+        "end_column":  null,
+        "annotation_level":  "failure",
+        "title":  ".github#L1",
+        "message":  "Branch \"master\" is not allowed to deploy to github-pages due to environment protection rules.",
+        "raw_details":  null
+    },
+    {
+        "path":  ".github",
+        "blob_href":  "https://github.com/onimusya/mamak-mania-2d/blob/d8123228c86c2c9ef22ef53cdefe402c981b2cd8/.github",
+        "start_line":  1,
+        "start_column":  null,
+        "end_line":  1,
+        "end_column":  null,
+        "annotation_level":  "failure",
+        "title":  "",
+        "message":  "The deployment was rejected or didn\u0027t satisfy other protection rules.",
+        "raw_details":  ""
+    }
+]
