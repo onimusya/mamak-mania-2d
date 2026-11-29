@@ -1,0 +1,330 @@
+{
+  "animations": [
+    {
+      "sheet": "ali_idle",
+      "image": [
+        192,
+        64
+      ],
+      "frameSize": [
+        48,
+        64
+      ],
+      "frames": 4,
+      "fps": 6,
+      "loop": true,
+      "anchor": {
+        "x": 24.0,
+        "y": 63
+      },
+      "squashFrames": [],
+      "matchesDesign6_1": true
+    },
+    {
+      "sheet": "ali_run",
+      "image": [
+        384,
+        64
+      ],
+      "frameSize": [
+        48,
+        64
+      ],
+      "frames": 8,
+      "fps": 14,
+      "loop": true,
+      "anchor": {
+        "x": 24.0,
+        "y": 63
+      },
+      "squashFrames": [],
+      "matchesDesign6_1": true
+    },
+    {
+      "sheet": "ali_jump_up",
+      "image": [
+        96,
+        64
+      ],
+      "frameSize": [
+        48,
+        64
+      ],
+      "frames": 2,
+      "fps": 12,
+      "loop": false,
+      "anchor": {
+        "x": 24.0,
+        "y": 63
+      },
+      "squashFrames": [
+        0,
+        1
+      ],
+      "matchesDesign6_1": true
+    },
+    {
+      "sheet": "ali_fall",
+      "image": [
+        96,
+        64
+      ],
+      "frameSize": [
+        48,
+        64
+      ],
+      "frames": 2,
+      "fps": 10,
+      "loop": true,
+      "anchor": {
+        "x": 24.0,
+        "y": 63
+      },
+      "squashFrames": [],
+      "matchesDesign6_1": true
+    },
+    {
+      "sheet": "ali_land",
+      "image": [
+        96,
+        64
+      ],
+      "frameSize": [
+        48,
+        64
+      ],
+      "frames": 2,
+      "fps": 16,
+      "loop": false,
+      "anchor": {
+        "x": 24.0,
+        "y": 63
+      },
+      "squashFrames": [
+        0,
+        1
+      ],
+      "matchesDesign6_1": true
+    },
+    {
+      "sheet": "ali_dive",
+      "image": [
+        144,
+        64
+      ],
+      "frameSize": [
+        48,
+        64
+      ],
+      "frames": 3,
+      "fps": 16,
+      "loop": false,
+      "anchor": {
+        "x": 24.0,
+        "y": 63
+      },
+      "squashFrames": [
+        2
+      ],
+      "matchesDesign6_1": true
+    },
+    {
+      "sheet": "ali_slide",
+      "image": [
+        192,
+        64
+      ],
+      "frameSize": [
+        48,
+        64
+      ],
+      "frames": 4,
+      "fps": 12,
+      "loop": true,
+      "anchor": {
+        "x": 24.0,
+        "y": 63
+      },
+      "squashFrames": [
+        1,
+        3
+      ],
+      "matchesDesign6_1": true
+    },
+    {
+      "sheet": "ali_getup",
+      "image": [
+        144,
+        64
+      ],
+      "frameSize": [
+        48,
+        64
+      ],
+      "frames": 3,
+      "fps": 14,
+      "loop": false,
+      "anchor": {
+        "x": 24.0,
+        "y": 63
+      },
+      "squashFrames": [
+        0,
+        1
+      ],
+      "matchesDesign6_1": true
+    },
+    {
+      "sheet": "ali_hurt",
+      "image": [
+        240,
+        64
+      ],
+      "frameSize": [
+        48,
+        64
+      ],
+      "frames": 5,
+      "fps": 12,
+      "loop": false,
+      "anchor": {
+        "x": 24.0,
+        "y": 63
+      },
+      "squashFrames": [],
+      "matchesDesign6_1": true
+    },
+    {
+      "sheet": "ali_slip",
+      "image": [
+        288,
+        64
+      ],
+      "frameSize": [
+        48,
+        64
+      ],
+      "frames": 6,
+      "fps": 12,
+      "loop": false,
+      "anchor": {
+        "x": 24.0,
+        "y": 63
+      },
+      "squashFrames": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "matchesDesign6_1": true
+    },
+    {
+      "sheet": "ali_stumble",
+      "image": [
+        192,
+        64
+      ],
+      "frameSize": [
+        48,
+        64
+      ],
+      "frames": 4,
+      "fps": 14,
+      "loop": false,
+      "anchor": {
+        "x": 24.0,
+        "y": 63
+      },
+      "squashFrames": [
+        2
+      ],
+      "matchesDesign6_1": true
+    },
+    {
+      "sheet": "ali_stun",
+      "image": [
+        192,
+        64
+      ],
+      "frameSize": [
+        48,
+        64
+      ],
+      "frames": 4,
+      "fps": 10,
+      "loop": true,
+      "anchor": {
+        "x": 24.0,
+        "y": 63
+      },
+      "squashFrames": [],
+      "matchesDesign6_1": true
+    },
+    {
+      "sheet": "ali_faint",
+      "image": [
+        288,
+        64
+      ],
+      "frameSize": [
+        48,
+        64
+      ],
+      "frames": 6,
+      "fps": 10,
+      "loop": false,
+      "anchor": {
+        "x": 24.0,
+        "y": 63
+      },
+      "squashFrames": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "matchesDesign6_1": true
+    },
+    {
+      "sheet": "ali_celebrate",
+      "image": [
+        288,
+        64
+      ],
+      "frameSize": [
+        48,
+        64
+      ],
+      "frames": 6,
+      "fps": 10,
+      "loop": true,
+      "anchor": {
+        "x": 24.0,
+        "y": 63
+      },
+      "squashFrames": [
+        0,
+        3,
+        4,
+        5
+      ],
+      "matchesDesign6_1": true
+    }
+  ],
+  "portrait": {
+    "image": [
+      32,
+      32
+    ],
+    "frameSize": [
+      32,
+      32
+    ],
+    "frames": 1,
+    "matchesTask32x32": true
+  },
+  "allMatch": true
+}
