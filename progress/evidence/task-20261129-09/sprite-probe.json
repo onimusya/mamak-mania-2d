@@ -36,10 +36,10 @@
       "cases": 528
     },
     "item_keropok_lekor": {
-      "minMeanDeltaE": 0.051,
-      "meanDeltaE": 0.177,
-      "shareOfCasesUnder0.08": 0.053,
-      "worstPixelShareUnder0.06": 0.27,
+      "minMeanDeltaE": 0.028,
+      "meanDeltaE": 0.145,
+      "shareOfCasesUnder0.08": 0.197,
+      "worstPixelShareUnder0.06": 0.382,
       "cases": 528
     },
     "item_nasi_lemak": {
@@ -50,24 +50,24 @@
       "cases": 396
     },
     "item_roti_canai": {
-      "minMeanDeltaE": 0.113,
-      "meanDeltaE": 0.226,
+      "minMeanDeltaE": 0.125,
+      "meanDeltaE": 0.234,
       "shareOfCasesUnder0.08": 0.0,
-      "worstPixelShareUnder0.06": 0.104,
+      "worstPixelShareUnder0.06": 0.114,
       "cases": 528
     },
     "item_roti_john": {
-      "minMeanDeltaE": 0.042,
-      "meanDeltaE": 0.16,
-      "shareOfCasesUnder0.08": 0.119,
-      "worstPixelShareUnder0.06": 0.261,
+      "minMeanDeltaE": 0.045,
+      "meanDeltaE": 0.164,
+      "shareOfCasesUnder0.08": 0.095,
+      "worstPixelShareUnder0.06": 0.32,
       "cases": 528
     },
     "item_roti_telur": {
       "minMeanDeltaE": 0.059,
-      "meanDeltaE": 0.223,
+      "meanDeltaE": 0.224,
       "shareOfCasesUnder0.08": 0.008,
-      "worstPixelShareUnder0.06": 0.229,
+      "worstPixelShareUnder0.06": 0.237,
       "cases": 528
     },
     "item_satay": {
@@ -143,10 +143,10 @@
       "cases": 528
     },
     "item_keropok_lekor": {
-      "minMeanDeltaE": 0.064,
-      "meanDeltaE": 0.284,
-      "shareOfCasesUnder0.08": 0.015,
-      "worstPixelShareUnder0.06": 0.336,
+      "minMeanDeltaE": 0.048,
+      "meanDeltaE": 0.211,
+      "shareOfCasesUnder0.08": 0.076,
+      "worstPixelShareUnder0.06": 0.493,
       "cases": 528
     },
     "item_nasi_lemak": {
@@ -157,24 +157,24 @@
       "cases": 396
     },
     "item_roti_canai": {
-      "minMeanDeltaE": 0.108,
-      "meanDeltaE": 0.355,
+      "minMeanDeltaE": 0.125,
+      "meanDeltaE": 0.368,
       "shareOfCasesUnder0.08": 0.0,
-      "worstPixelShareUnder0.06": 0.213,
+      "worstPixelShareUnder0.06": 0.178,
       "cases": 528
     },
     "item_roti_john": {
-      "minMeanDeltaE": 0.051,
-      "meanDeltaE": 0.23,
-      "shareOfCasesUnder0.08": 0.061,
-      "worstPixelShareUnder0.06": 0.333,
+      "minMeanDeltaE": 0.048,
+      "meanDeltaE": 0.239,
+      "shareOfCasesUnder0.08": 0.053,
+      "worstPixelShareUnder0.06": 0.4,
       "cases": 528
     },
     "item_roti_telur": {
-      "minMeanDeltaE": 0.069,
-      "meanDeltaE": 0.353,
+      "minMeanDeltaE": 0.07,
+      "meanDeltaE": 0.355,
       "shareOfCasesUnder0.08": 0.002,
-      "worstPixelShareUnder0.06": 0.4,
+      "worstPixelShareUnder0.06": 0.395,
       "cases": 528
     },
     "item_satay": {
@@ -250,10 +250,10 @@
       "cases": 528
     },
     "item_keropok_lekor": {
-      "minMeanDeltaE": 0.064,
-      "meanDeltaE": 0.283,
-      "shareOfCasesUnder0.08": 0.015,
-      "worstPixelShareUnder0.06": 0.336,
+      "minMeanDeltaE": 0.048,
+      "meanDeltaE": 0.209,
+      "shareOfCasesUnder0.08": 0.076,
+      "worstPixelShareUnder0.06": 0.493,
       "cases": 528
     },
     "item_nasi_lemak": {
@@ -264,24 +264,24 @@
       "cases": 396
     },
     "item_roti_canai": {
-      "minMeanDeltaE": 0.108,
-      "meanDeltaE": 0.354,
+      "minMeanDeltaE": 0.125,
+      "meanDeltaE": 0.366,
       "shareOfCasesUnder0.08": 0.0,
-      "worstPixelShareUnder0.06": 0.213,
+      "worstPixelShareUnder0.06": 0.178,
       "cases": 528
     },
     "item_roti_john": {
-      "minMeanDeltaE": 0.051,
-      "meanDeltaE": 0.229,
-      "shareOfCasesUnder0.08": 0.061,
-      "worstPixelShareUnder0.06": 0.333,
+      "minMeanDeltaE": 0.048,
+      "meanDeltaE": 0.238,
+      "shareOfCasesUnder0.08": 0.053,
+      "worstPixelShareUnder0.06": 0.4,
       "cases": 528
     },
     "item_roti_telur": {
-      "minMeanDeltaE": 0.069,
-      "meanDeltaE": 0.351,
+      "minMeanDeltaE": 0.07,
+      "meanDeltaE": 0.354,
       "shareOfCasesUnder0.08": 0.002,
-      "worstPixelShareUnder0.06": 0.4,
+      "worstPixelShareUnder0.06": 0.386,
       "cases": 528
     },
     "item_satay": {

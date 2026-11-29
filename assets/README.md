@@ -118,11 +118,11 @@ python scripts/assets/review_strip.py assets/sprites/characters/ali_run.png --ou
 All in `assets/sprites/items/` (`item_*`, `hazard_*`, `icon_*`) and `assets/sprites/vfx/` (`vfx_*`), each PNG strip with its JSON, GIF previews in `assets/sprites/_preview/`. Why the animation is baked from one hero sprite and the VFX are drawn in code: `docs/research/item-animation.md`.
 | Sheet | Frame | Frames @ fps | Motion |
 |---|---|---|---|
-| `item_roti_canai`, `item_golden_roti` | 24x24 | 8 @ 16 | flat frisbee spin: 45 degrees per frame in the plane of the disc under a fixed tilt (vertical scale 0.8), never edge-on. Golden Roti is drawn smaller and adds a glint plus two four-point stars outside the disc |
+| `item_roti_canai`, `item_golden_roti` | 24x24 | 8 @ 16 | flat frisbee spin: 45 degrees per frame in the plane of the disc, never edge-on. Roti Canai is a true circle; Golden Roti is seen under a fixed tilt (vertical scale 0.8). Golden Roti is drawn smaller and adds a glint plus two four-point stars outside the disc |
 | `item_roti_telur`, `item_apam_balik`, `item_golden_apam_balik` | 24x24 | 8 @ 16 | one flip per loop (edge-on at frame 4) with a small sway; Golden Apam Balik is drawn smaller and adds a glint plus two stars outside the body |
 | `item_nasi_lemak` | 24x24 | 6 @ 12 | tumble, 60 degrees per frame |
-| `item_satay`, `item_keropok_lekor`, `item_burger_special` | 24x24 | 8 @ 20, 18, 20 | spin in the plane, 45 degrees per frame. The burger is a bun dome on a wider wrapper base (hat shape) |
-| `item_roti_john` | 32x24 | 8 @ 14 | end-over-end tumble; the rotated sandwich is scaled down to stay inside the frame |
+| `item_satay`, `item_keropok_lekor`, `item_burger_special` | 24x24 | 8 @ 20, 18, 20 | spin in the plane, 45 degrees per frame. Keropok Lekor is a tied bundle with forked ends; Roti Telur is a square with a folded corner cut off; The burger is a bun dome on a wider wrapper base (hat shape) |
+| `item_roti_john` | 32x24 | 8 @ 14 | end-over-end tumble: the long axis turns through a plane tilted towards the camera, so the length shrinks to about a third at frames 2 and 6 (end-on) and tilts through about 27 degrees on the odd frames |
 | `item_teh_tarik`, `item_cendol` | 24x24 | 6 @ 12 | wobble, +-14 and +-12 degrees. Silhouette: Teh Tarik has a ring handle with a hole, Cendol has a straw and a tapered foot |
 | `hazard_bomb` | 24x24 | 4 @ 16 | sway 0, +22, 0, -22 degrees with one of four fuse spark phases per frame. Plain ball with a long bent wick and a spark; never flips, never turns upside down |
 | `hazard_durian` | 24x24 | 4 @ 10 | roll, 90 degrees per frame |

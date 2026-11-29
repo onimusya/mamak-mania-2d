@@ -57,15 +57,15 @@ class Spec:
     tilt_amp: float = 0.0  # spin: the tilt breathes by this much over the loop
     shape: str = ""  # name of a silhouette edit in SHAPES, applied to the cleaned hero (attempt 3, blind-test fixes)
 SPECS: dict[str, Spec] = {
-    "item_roti_canai": Spec("spin", 8, 16, (22, 22), tilt=0.8, tilt_amp=0.05),
-    "item_roti_telur": Spec("flip", 8, 16, (20, 20), amp=8),
+    "item_roti_canai": Spec("spin", 8, 16, (22, 22)),  # a true circle in every frame: never an egg-shaped ellipse next to Roti Telur
+    "item_roti_telur": Spec("flip", 8, 16, (20, 20), amp=8, shape="folded_square"),
     "item_nasi_lemak": Spec("rotate", 6, 12, (20, 19)),
     "item_satay": Spec("rotate", 8, 20, (22, 22), pink_to="skewer"),
     "item_teh_tarik": Spec("wobble", 6, 12, (15, 22), amp=14, shape="mug"),
     "item_golden_roti": Spec("spin", 8, 16, (18, 18), tilt=0.8, tilt_amp=0.05, golden=True),  # smaller: the sparkle stars sit outside the disc
     "item_apam_balik": Spec("flip", 8, 16, (22, 15), amp=8),
-    "item_keropok_lekor": Spec("rotate", 8, 18, (22, 22)),
-    "item_roti_john": Spec("rotate", 8, 14, (30, 13), frame=(32, 24), icon_box=(14, 8)),
+    "item_keropok_lekor": Spec("rotate", 8, 18, (22, 22), shape="bundle"),
+    "item_roti_john": Spec("tumble", 8, 14, (30, 13), frame=(32, 24), icon_box=(14, 8)),
     "item_burger_special": Spec("rotate", 8, 20, (20, 19), shape="wrapped_burger"),
     "item_cendol": Spec("wobble", 6, 12, (16, 22), amp=12, shape="straw_cup"),
     "item_golden_apam_balik": Spec("flip", 8, 16, (18, 12), amp=8, golden=True),
@@ -204,7 +204,36 @@ def shape_wrapped_burger(hero: np.ndarray) -> None:
         w = half[min(k, len(half) - 1)]
         hero[y, : cx - w] = -1
         hero[y, cx + w :] = -1
-SHAPES = {"round_bomb": shape_round_bomb, "mug": shape_mug, "straw_cup": shape_straw_cup, "wrapped_burger": shape_wrapped_burger}
+def shape_folded_square(hero: np.ndarray) -> None:
+    """Roti Telur: a square with one folded-over corner cut off (upper right), so it is never a round roti."""
+    x0, x1, y0, y1 = _bbox(hero)
+    for y in range(y0, y1 + 1):
+        for x in range(x0, x1 + 1):
+            if (x1 - x) + (y - y0) < 5:
+                hero[y, x] = -1
+def shape_bundle(hero: np.ndarray) -> None:
+    """Keropok Lekor: sticks tied together. A 2 px slit along the long axis (lower left to upper right) splits both ends into
+    a fork and the two forks are cut to different lengths, so the outline is not a smooth bar like Roti John."""
+    ys, xs = np.nonzero(hero >= 0)
+    c, d = xs + ys, xs - ys
+    cmin, cmax = int(c.min()), int(c.max())
+    mid = (cmin + cmax) / 2.0
+    dmid, dmin, dmax = (d.min() + d.max()) / 2.0, int(d.min()), int(d.max())
+    out = hero.copy()
+    h, w = hero.shape
+    for y in range(h):
+        for x in range(w):
+            if hero[y, x] < 0:
+                continue
+            dd = x - y
+            if mid - 1 <= x + y <= mid and abs(dd - dmid) > 4.5:
+                out[y, x] = -1
+            if x + y < mid - 1 and dd >= dmax - 2:  # the lower-right stick stops short at the upper-right end
+                out[y, x] = -1
+            if x + y > mid and dd <= dmin + 2:  # the upper-left stick stops short at the lower-left end
+                out[y, x] = -1
+    hero[:] = out
+SHAPES = {"folded_square": shape_folded_square, "bundle": shape_bundle, "round_bomb": shape_round_bomb, "mug": shape_mug, "straw_cup": shape_straw_cup, "wrapped_burger": shape_wrapped_burger}
 def clean_icon(crop: np.ndarray, name: str, spec: Spec) -> tuple[np.ndarray, dict]:
     opts = Options(name=name, kind="icon", frame_size=(16, 16), frames=1, key="magenta", margin=1,
                    content_size=spec.icon_box, align="centre", outline=True)
@@ -270,13 +299,13 @@ def hero_pivot(hero: np.ndarray, spec: Spec) -> tuple[float, float]:
         solid = np.isin(hero, [NAME_ID[n] for n in names])
     ys, xs = np.nonzero(solid)
     return (xs.min() + xs.max() + 1) / 2, (ys.min() + ys.max() + 1) / 2
-def fit_scale(hero: np.ndarray, pivot: tuple[float, float], size: tuple[int, int], theta: float, sy: float) -> float:
+def fit_scale(hero: np.ndarray, pivot: tuple[float, float], size: tuple[int, int], theta: float, sy: float, sx: float = 1.0) -> float:
     """Largest scale (at most 1) that keeps the rotated hero inside the frame with a 1 px margin."""
     ys, xs = np.nonzero(hero >= 0)
     pts = np.stack([np.concatenate([xs, xs + 1, xs, xs + 1]), np.concatenate([ys, ys, ys + 1, ys + 1])], axis=1) - np.array(pivot)
     c, s = math.cos(math.radians(theta)), math.sin(math.radians(theta))
-    px = c * pts[:, 0] - s * pts[:, 1] * sy
-    py = s * pts[:, 0] + c * pts[:, 1] * sy
+    px = c * pts[:, 0] * sx - s * pts[:, 1] * sy
+    py = s * pts[:, 0] * sx + c * pts[:, 1] * sy
     return float(min(1.0, (size[0] / 2 - 1) / max(np.abs(px).max(), 1e-6), (size[1] / 2 - 1) / max(np.abs(py).max(), 1e-6)))
 def frame_params(spec: Spec, k: int) -> tuple[float, float]:
     """(theta degrees, vertical scale) of frame k."""
@@ -288,7 +317,17 @@ def frame_params(spec: Spec, k: int) -> tuple[float, float]:
         return 360.0 * k / n, 1.0
     if spec.anim in ("wobble", "sway"):
         return spec.amp * math.sin(2 * math.pi * k / n), 1.0
+    if spec.anim == "tumble":
+        return tumble_params(k, n)[0], 1.0
     raise ValueError(spec.anim)
+TUMBLE_DEPTH = 0.3  # cos of the tilt of the tumble axis towards the camera: how far the long side shortens end-on
+def tumble_params(k: int, n: int) -> tuple[float, float]:
+    """(screen angle in degrees, length scale) of an end-over-end tumble: the long axis of the sandwich turns through a plane
+    tilted towards the camera, so it sweeps a full turn, is full length when sideways and shortest (TUMBLE_DEPTH) when it
+    points up or down the screen, and the turn is quicker through those end-on frames than through the sideways ones."""
+    t = 2 * math.pi * k / n
+    x, y = math.cos(t), math.sin(t) * TUMBLE_DEPTH
+    return math.degrees(math.atan2(y, x)) % 360.0, math.hypot(x, y)
 SPARK = [
     ["..2..", ".212.", "21112", ".212.", "..2.."],
     ["2...2", ".212.", "..1..", ".212.", "2...2"],
@@ -379,9 +418,10 @@ def bake(name: str, hero: np.ndarray, spec: Spec) -> tuple[np.ndarray, dict]:
     frames, heights = [], []
     for k in range(spec.frames):
         theta, sy = frame_params(spec, k)
-        s = fit_scale(hero, pivot, spec.frame, theta, sy)
+        lon = tumble_params(k, spec.frames)[1] if spec.anim == "tumble" else 1.0  # length scale along the long axis
+        s = fit_scale(hero, pivot, spec.frame, theta, sy, lon)
         post = spec.tilt + spec.tilt_amp * math.sin(2 * math.pi * k / spec.frames) if spec.anim == "spin" else 1.0
-        out = affine(hi, pivot, spec.frame, theta, s, s * sy, post_sy=post)
+        out = affine(hi, pivot, spec.frame, theta, s * lon, s * sy, post_sy=post)
         out = finish(out)
         if tip is not None:
             sx_, sy_ = forward(tip, pivot, spec.frame, theta, s, s * sy)

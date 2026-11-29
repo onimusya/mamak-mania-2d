@@ -327,8 +327,8 @@
       "id": "task-20261129-09",
       "number": 9,
       "title": "Items, hazards, VFX and item icons",
-      "folder": "failed",
-      "statusField": "failed",
+      "folder": "testing",
+      "statusField": "testing",
       "statusMatchesFolder": true,
       "phase": "1 Foundation (includes Pasar Malam items)",
       "builder": "wf-coder (loads the `media-generation` skill)",
@@ -339,7 +339,7 @@
       "created": "2026-11-29",
       "started": "2026-11-29",
       "finished": "",
-      "file": "docs/tasks/failed/task-20261129-09.md"
+      "file": "docs/tasks/testing/task-20261129-09.md"
     },
     {
       "id": "task-20261129-10",
@@ -669,9 +669,9 @@
   "taskCounts": {
     "pending": 20,
     "in-progress": 0,
-    "testing": 0,
+    "testing": 1,
     "done": 6,
-    "failed": 1
+    "failed": 0
   },
   "screenshots": [
     {
@@ -1297,6 +1297,14 @@
       "viewport": "unknown",
       "caption": "",
       "alt": "Screenshot of silhouette-blind-23 from task-20261129-09"
+    },
+    {
+      "file": "evidence/task-20261129-09/silhouette-blind-41.png",
+      "task": "task-20261129-09",
+      "screen": "silhouette-blind-41",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of silhouette-blind-41 from task-20261129-09"
     },
     {
       "file": "evidence/task-20261129-09/sprite-probe-mamak.png",
@@ -2835,13 +2843,7 @@
       "source": "evidence"
     }
   ],
-  "blockers": [
-    {
-      "task": "task-20261129-09",
-      "text": "task-20261129-09 failed critic review. Attempt 3 failed critic review. Correct the two swapped silhouette pairs and replace Roti John's flat screen-plane rotation with its approved end-over-end tumble, regenerate affected sheets/previews/readability evidence, and return the task to testing for a fresh review.",
-      "source": "failed folder"
-    }
-  ],
+  "blockers": [],
   "nextGaps": [
     {
       "task": "task-20261129-09",
@@ -4747,7 +4749,7 @@
     "task-20261129-09": [
       {
         "name": "check-report.json",
-        "bytes": 120646
+        "bytes": 120695
       },
       {
         "name": "check-report.txt",
@@ -4951,11 +4953,11 @@
       },
       {
         "name": "items-contact-sheet.png",
-        "bytes": 60142
+        "bytes": 59245
       },
       {
         "name": "motion-grey.png",
-        "bytes": 55415
+        "bytes": 54619
       },
       {
         "name": "preview-report.txt",
@@ -4963,51 +4965,51 @@
       },
       {
         "name": "readability-mamak-1x-grey.png",
-        "bytes": 87125
+        "bytes": 87179
       },
       {
         "name": "readability-mamak-1x-silhouette.png",
-        "bytes": 1999
+        "bytes": 2024
       },
       {
         "name": "readability-mamak-1x.png",
-        "bytes": 99725
+        "bytes": 99827
       },
       {
         "name": "readability-mamak-iphone14-grey.png",
-        "bytes": 151035
+        "bytes": 151049
       },
       {
         "name": "readability-mamak-iphone14-silhouette.png",
-        "bytes": 9597
+        "bytes": 9622
       },
       {
         "name": "readability-mamak-iphone14.png",
-        "bytes": 177429
+        "bytes": 177450
       },
       {
         "name": "readability-pasar-1x-grey.png",
-        "bytes": 75364
+        "bytes": 75160
       },
       {
         "name": "readability-pasar-1x-silhouette.png",
-        "bytes": 2171
+        "bytes": 2203
       },
       {
         "name": "readability-pasar-1x.png",
-        "bytes": 86167
+        "bytes": 85897
       },
       {
         "name": "readability-pasar-iphone14-grey.png",
-        "bytes": 126899
+        "bytes": 126507
       },
       {
         "name": "readability-pasar-iphone14-silhouette.png",
-        "bytes": 9752
+        "bytes": 9760
       },
       {
         "name": "readability-pasar-iphone14.png",
-        "bytes": 147310
+        "bytes": 146660
       },
       {
         "name": "silhouette-blind-23-guesses.txt",
@@ -5022,20 +5024,32 @@
         "bytes": 9430
       },
       {
+        "name": "silhouette-blind-41-guesses.txt",
+        "bytes": 298
+      },
+      {
+        "name": "silhouette-blind-41-key.json",
+        "bytes": 398
+      },
+      {
+        "name": "silhouette-blind-41.png",
+        "bytes": 9539
+      },
+      {
         "name": "silhouette-key.txt",
         "bytes": 519
       },
       {
         "name": "sprite-probe-mamak.png",
-        "bytes": 156599
+        "bytes": 155759
       },
       {
         "name": "sprite-probe-pasar.png",
-        "bytes": 136193
+        "bytes": 135298
       },
       {
         "name": "sprite-probe-pasar_rain.png",
-        "bytes": 139206
+        "bytes": 138648
       },
       {
         "name": "sprite-probe.json",
