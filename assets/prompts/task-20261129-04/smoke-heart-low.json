@@ -16,7 +16,7 @@
     "est_cost_usd":  0.01,
     "price_source":  "https://developers.openai.com/api/docs/guides/image-generation (gpt-image-2 low 1024x1024, about $0.006)",
     "raw_output":  "assets/_raw/task-20261129-04/tools/smoke/heart-low.png",
-    "notes":  "Added in review round 1 (finding CONNECTIVITY_PROMPT_NOT_SAVED). The prompt text is unrecoverable; this record states that instead of inventing one.",
+    "notes":  "Added in review round 1 (finding CONNECTIVITY_PROMPT_NOT_SAVED). The prompt text is unrecoverable; this record states that instead of inventing one. Waiver granted by the lead on 2026-11-29: the call was a connectivity smoke test and its output is not used in any asset.",
     "result":  {
                    "ok":  true
                }
