@@ -1,4 +1,4 @@
-﻿import json, sys
+import json, sys
 raw = sys.argv[1]
 character = ("The character is Ali, a young trainee waiter of about 18, drawn exactly like the reference tiles: messy spiky black hair, "
  "warm tan skin, big expressive dark eyes with small white highlights, white short-sleeve shirt with rolled cuffs, a red apron slightly "
@@ -47,10 +47,10 @@ chunks = {
  "slip_b": ["SLIP 4 of 6: flat in the air, horizontal, back to the ground, the puddle below, tray spinning above him.",
             "SLIP 5 of 6: lands flat on his back on the puddle, a splash of water, legs up, tray rolling away on the floor, dazed face.",
             "SLIP 6 of 6: sitting up dazed in the puddle, stars of dizziness, tray beside him, rubbing his head, wet apron."],
- "stun": ["STUN 1 of 4: dizzy swirl-spiral eyes, a small lump on top of the head, three small gold stars circling his head (one in front left), swaying to the left, tray held up wobbling.",
-          "STUN 2 of 4: same dizzy face, three gold stars circling the head now at different positions, swaying to the centre.",
-          "STUN 3 of 4: same dizzy face, three gold stars at new positions, swaying to the right.",
-          "STUN 4 of 4: same dizzy face, three gold stars at new positions, swaying back to the centre, tongue slightly out."],
+ "stun": ["STUN 1 of 4: a big spiky green-yellow durian fruit (round, covered in sharp pointed thorns, pale yellow-green with darker olive shading) has landed on top of his head and is stuck there, tilted to the left; dizzy swirl-spiral eyes, three small gold stars circling around the durian (one in front left), body swaying to the left, the tray hanging low in his hand at his side.",
+          "STUN 2 of 4: the same spiky durian stuck on top of his head, now upright; same dizzy swirl eyes, the three gold stars circling at new positions, body swaying to the centre, tray hanging at his side.",
+          "STUN 3 of 4: the same spiky durian stuck on top of his head, tilted to the right; same dizzy swirl eyes, three gold stars at new positions, body swaying to the right.",
+          "STUN 4 of 4: the same spiky durian stuck on top of his head, upright, bobbing a little lower; same dizzy swirl eyes, three gold stars at new positions, swaying back to the centre, tongue slightly out."],
  "faint_a": ["FAINT 1 of 6: swirl eyes, staggering, tray drooping to one side, knees starting to wobble.",
              "FAINT 2 of 6: knees buckling, body sagging, eyes rolled up, tray slipping from the hand.",
              "FAINT 3 of 6: tipping backwards, arms flopping, tray flying away, mouth open."],

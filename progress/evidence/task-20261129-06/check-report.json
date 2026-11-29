@@ -1634,7 +1634,7 @@
           "status": "pass",
           "problems": [],
           "detail": {
-            "coloursUsed": 30,
+            "coloursUsed": 28,
             "outside": 0
           }
         },
@@ -1672,15 +1672,12 @@
           "problems": [],
           "detail": {
             "heights": [
-              60,
-              60,
-              59,
-              59
+              62,
+              62,
+              62,
+              62
             ],
-            "squashFrames": [
-              2,
-              3
-            ],
+            "squashFrames": [],
             "spread": 0
           }
         },

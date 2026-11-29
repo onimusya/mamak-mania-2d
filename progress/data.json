@@ -859,6 +859,126 @@
       "alt": "Screenshot of contact-sheet from task-20261129-06"
     },
     {
+      "file": "evidence/task-20261129-06/critic/ali_celebrate.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-celebrate",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-celebrate from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_dive.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-dive",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-dive from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_faint.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-faint",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-faint from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_fall.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-fall",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-fall from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_getup.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-getup",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-getup from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_hurt.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-hurt",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-hurt from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_idle.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-idle",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-idle from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_jump_up.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-jump-up",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-jump-up from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_land.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-land",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-land from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_portrait.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-portrait",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-portrait from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_run.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-run",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-run from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_slide.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-slide",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-slide from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_slip.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-slip",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-slip from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_stumble.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-stumble",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-stumble from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_stun.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-stun",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-stun from task-20261129-06"
+    },
+    {
       "file": "evidence/task-20261129-05/critic/current/nonfinite/item_nonfinite.png",
       "task": "task-20261129-05",
       "screen": "critic-current-nonfinite-item-nonfinite",
@@ -4204,7 +4324,7 @@
       },
       {
         "name": "check-report.json",
-        "bytes": 41134
+        "bytes": 41088
       },
       {
         "name": "compare/celebrate-vs-R10.webp",
@@ -4228,7 +4348,83 @@
       },
       {
         "name": "contact-sheet.png",
-        "bytes": 188717
+        "bytes": 191969
+      },
+      {
+        "name": "critic/ali_celebrate.webp",
+        "bytes": 110150
+      },
+      {
+        "name": "critic/ali_dive.webp",
+        "bytes": 37700
+      },
+      {
+        "name": "critic/ali_faint.webp",
+        "bytes": 93892
+      },
+      {
+        "name": "critic/ali_fall.webp",
+        "bytes": 37348
+      },
+      {
+        "name": "critic/ali_getup.webp",
+        "bytes": 50928
+      },
+      {
+        "name": "critic/ali_hurt.webp",
+        "bytes": 98562
+      },
+      {
+        "name": "critic/ali_idle.webp",
+        "bytes": 63462
+      },
+      {
+        "name": "critic/ali_jump_up.webp",
+        "bytes": 31836
+      },
+      {
+        "name": "critic/ali_land.webp",
+        "bytes": 36606
+      },
+      {
+        "name": "critic/ali_portrait.webp",
+        "bytes": 10512
+      },
+      {
+        "name": "critic/ali_run.webp",
+        "bytes": 127388
+      },
+      {
+        "name": "critic/ali_slide.webp",
+        "bytes": 40918
+      },
+      {
+        "name": "critic/ali_slip.webp",
+        "bytes": 98086
+      },
+      {
+        "name": "critic/ali_stumble.webp",
+        "bytes": 65898
+      },
+      {
+        "name": "critic/ali_stun.webp",
+        "bytes": 79514
+      },
+      {
+        "name": "critic/check-report.json",
+        "bytes": 41134
+      },
+      {
+        "name": "critic/check.txt",
+        "bytes": 20118
+      },
+      {
+        "name": "critic/metadata.txt",
+        "bytes": 2262
+      },
+      {
+        "name": "critic-notes-attempt-1.md",
+        "bytes": 3066
       },
       {
         "name": "ledger-total.json",
@@ -4292,7 +4488,7 @@
       },
       {
         "name": "reports/ali_stun.process.json",
-        "bytes": 1452
+        "bytes": 1454
       },
       {
         "name": "review/ali_celebrate.webp",
@@ -4352,7 +4548,7 @@
       },
       {
         "name": "review/ali_stun.webp",
-        "bytes": 79514
+        "bytes": 81156
       }
     ]
   }
