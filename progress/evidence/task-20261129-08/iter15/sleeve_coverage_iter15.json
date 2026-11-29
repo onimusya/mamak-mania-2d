@@ -1,0 +1,51 @@
+{
+  "ateh_throw_F0": {
+    "total": 567,
+    "cream": 233,
+    "ink": 194,
+    "skin": 140,
+    "cream_pct": 41.1
+  },
+  "ateh_throw_F1": {
+    "total": 557,
+    "cream": 215,
+    "ink": 180,
+    "skin": 162,
+    "cream_pct": 38.6
+  },
+  "ateh_throw_F2": {
+    "total": 480,
+    "cream": 223,
+    "ink": 154,
+    "skin": 103,
+    "cream_pct": 46.5
+  },
+  "ateh_cheer_F1": {
+    "total": 551,
+    "cream": 201,
+    "ink": 183,
+    "skin": 167,
+    "cream_pct": 36.5
+  },
+  "ateh_cheer_F2": {
+    "total": 546,
+    "cream": 197,
+    "ink": 180,
+    "skin": 169,
+    "cream_pct": 36.1
+  },
+  "ateh_idle_pull_F1": {
+    "total": 308,
+    "cream": 130,
+    "ink": 126,
+    "skin": 52,
+    "cream_pct": 42.2
+  },
+  "ateh_idle_pull_F3": {
+    "total": 351,
+    "cream": 163,
+    "ink": 137,
+    "skin": 51,
+    "cream_pct": 46.4
+  }
+}
