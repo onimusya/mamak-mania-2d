@@ -1,6 +1,5 @@
 {
-  "passed": 44,
-  "total": 44,
-  "result": "44/44 sheets passed",
-  "iteration": 5
+  "summary": "44/44 sheets passed",
+  "exit_code": 0,
+  "iteration": 6
 }
