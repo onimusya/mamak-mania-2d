@@ -273,8 +273,8 @@
       "id": "task-20261129-06",
       "number": 6,
       "title": "Ali sprite sheets",
-      "folder": "pending",
-      "statusField": "pending",
+      "folder": "done",
+      "statusField": "done",
       "statusMatchesFolder": true,
       "phase": "1 Foundation",
       "builder": "wf-coder (loads the `media-generation` skill)",
@@ -283,9 +283,9 @@
       "dependsOn": "task-20261129-04 (user approved the style), task-20261129-05",
       "budget": "$14",
       "created": "2026-11-29",
-      "started": "",
-      "finished": "",
-      "file": "docs/tasks/pending/task-20261129-06.md"
+      "started": "2026-11-29",
+      "finished": "2026-11-29",
+      "file": "docs/tasks/done/task-20261129-06.md"
     },
     {
       "id": "task-20261129-07",
@@ -667,10 +667,10 @@
     }
   ],
   "taskCounts": {
-    "pending": 19,
+    "pending": 18,
     "in-progress": 0,
     "testing": 0,
-    "done": 8,
+    "done": 9,
     "failed": 0
   },
   "screenshots": [
@@ -1553,6 +1553,566 @@
       "viewport": "unknown",
       "caption": "",
       "alt": "Screenshot of vfx-contact-sheet from task-20261129-09"
+    },
+    {
+      "file": "evidence/task-20261129-06/review/ali_celebrate.webp",
+      "task": "task-20261129-06",
+      "screen": "ali-celebrate",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of ali-celebrate from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/review/ali_dive.webp",
+      "task": "task-20261129-06",
+      "screen": "ali-dive",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of ali-dive from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/review/ali_faint.webp",
+      "task": "task-20261129-06",
+      "screen": "ali-faint",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of ali-faint from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/review/ali_fall.webp",
+      "task": "task-20261129-06",
+      "screen": "ali-fall",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of ali-fall from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/review/ali_getup.webp",
+      "task": "task-20261129-06",
+      "screen": "ali-getup",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of ali-getup from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/review/ali_hurt.webp",
+      "task": "task-20261129-06",
+      "screen": "ali-hurt",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of ali-hurt from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/review/ali_idle.webp",
+      "task": "task-20261129-06",
+      "screen": "ali-idle",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of ali-idle from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/review/ali_jump_up.webp",
+      "task": "task-20261129-06",
+      "screen": "ali-jump-up",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of ali-jump-up from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/review/ali_land.webp",
+      "task": "task-20261129-06",
+      "screen": "ali-land",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of ali-land from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/review/ali_portrait.webp",
+      "task": "task-20261129-06",
+      "screen": "ali-portrait",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of ali-portrait from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/review/ali_run.webp",
+      "task": "task-20261129-06",
+      "screen": "ali-run",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of ali-run from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/review/ali_slide.webp",
+      "task": "task-20261129-06",
+      "screen": "ali-slide",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of ali-slide from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/review/ali_slip.webp",
+      "task": "task-20261129-06",
+      "screen": "ali-slip",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of ali-slip from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/review/ali_stumble.webp",
+      "task": "task-20261129-06",
+      "screen": "ali-stumble",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of ali-stumble from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/review/ali_stun.webp",
+      "task": "task-20261129-06",
+      "screen": "ali-stun",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of ali-stun from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/anchor/ali-anchor.webp",
+      "task": "task-20261129-06",
+      "screen": "anchor-ali-anchor",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of anchor-ali-anchor from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/anchor/reference-board.webp",
+      "task": "task-20261129-06",
+      "screen": "anchor-reference-board",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of anchor-reference-board from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/compare/celebrate-vs-R10.webp",
+      "task": "task-20261129-06",
+      "screen": "compare-celebrate-vs-r10",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of compare-celebrate-vs-r10 from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/compare/dive-vs-R06.webp",
+      "task": "task-20261129-06",
+      "screen": "compare-dive-vs-r06",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of compare-dive-vs-r06 from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/compare/hurt-vs-R08.webp",
+      "task": "task-20261129-06",
+      "screen": "compare-hurt-vs-r08",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of compare-hurt-vs-r08 from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/compare/idle-vs-R02.webp",
+      "task": "task-20261129-06",
+      "screen": "compare-idle-vs-r02",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of compare-idle-vs-r02 from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/compare/run-vs-R05.webp",
+      "task": "task-20261129-06",
+      "screen": "compare-run-vs-r05",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of compare-run-vs-r05 from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/contact-sheet.png",
+      "task": "task-20261129-06",
+      "screen": "contact-sheet",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of contact-sheet from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_celebrate-final-review.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-celebrate",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-celebrate from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_celebrate.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-celebrate",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-celebrate from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_celebrate-frames.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-celebrate-frames",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-celebrate-frames from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_dive-final-review.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-dive",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-dive from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_dive.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-dive",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-dive from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_dive-frames.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-dive-frames",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-dive-frames from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_faint-final-review.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-faint",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-faint from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_faint.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-faint",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-faint from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_faint-frames.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-faint-frames",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-faint-frames from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_fall-final-review.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-fall",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-fall from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_fall.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-fall",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-fall from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_fall-frames.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-fall-frames",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-fall-frames from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_getup-final-review.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-getup",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-getup from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_getup.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-getup",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-getup from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_getup-frames.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-getup-frames",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-getup-frames from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_hurt-final-review.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-hurt",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-hurt from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_hurt.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-hurt",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-hurt from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_hurt-frames.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-hurt-frames",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-hurt-frames from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_idle-final-review.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-idle",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-idle from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_idle.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-idle",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-idle from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_idle-frames.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-idle-frames",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-idle-frames from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_jump_up-final-review.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-jump-up",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-jump-up from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_jump_up.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-jump-up",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-jump-up from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_jump_up-frames.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-jump-up-frames",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-jump-up-frames from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_land-final-review.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-land",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-land from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_land.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-land",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-land from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_land-frames.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-land-frames",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-land-frames from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_portrait-final-review.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-portrait",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-portrait from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_portrait.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-portrait",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-portrait from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_portrait-frames.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-portrait-frames",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-portrait-frames from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_run-final-review.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-run",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-run from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_run.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-run",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-run from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_run-frames.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-run-frames",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-run-frames from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_slide-final-review.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-slide",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-slide from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_slide.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-slide",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-slide from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_slide-frames.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-slide-frames",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-slide-frames from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_slip-final-review.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-slip",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-slip from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_slip.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-slip",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-slip from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_slip-frames.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-slip-frames",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-slip-frames from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_stumble-final-review.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-stumble",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-stumble from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_stumble.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-stumble",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-stumble from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_stumble-frames.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-stumble-frames",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-stumble-frames from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_stun-final-review.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-stun",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-stun from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_stun.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-stun",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-stun from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/ali_stun-frames.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-ali-stun-frames",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-ali-stun-frames from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/idle-consecutive-diff.png",
+      "task": "task-20261129-06",
+      "screen": "critic-idle-consecutive-diff",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-idle-consecutive-diff from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/critic/reference-comparison.webp",
+      "task": "task-20261129-06",
+      "screen": "critic-reference-comparison",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-reference-comparison from task-20261129-06"
     },
     {
       "file": "evidence/task-20261129-05/critic/current/nonfinite/item_nonfinite.png",
@@ -2897,6 +3457,26 @@
       "attempt": 1
     },
     {
+      "task": "task-20261129-06",
+      "critic": "wf-code-reviewer",
+      "result": "PASS",
+      "gap": "No blocker remains for task 06. Runtime scene integration of these approved sheets is intentionally deferred to later tasks.",
+      "commit": "",
+      "evidence": "evidence/task-20261129-06/critic-notes.md",
+      "source": "manual",
+      "attempt": 2
+    },
+    {
+      "task": "task-20261129-06",
+      "critic": "wf-code-reviewer",
+      "result": "PASS",
+      "gap": "",
+      "commit": "0f1237e4376c80d19cc215eeb0c67400f003f101",
+      "evidence": "evidence/task-20261129-06/",
+      "source": "docs/tasks/task-20261129-06",
+      "attempt": 1
+    },
+    {
       "task": "task-20261129-05",
       "critic": "wf-code-reviewer, gpt-5.6-terra, fresh context",
       "result": "PASS",
@@ -3080,6 +3660,11 @@
       "source": "verdict PASS"
     },
     {
+      "task": "task-20261129-06",
+      "text": "No blocker remains for task 06. Runtime scene integration of these approved sheets is intentionally deferred to later tasks.",
+      "source": "verdict PASS"
+    },
+    {
       "task": "task-20261129-05",
       "text": "Fine, grid-free source art remains lossy when reduced to game resolution; later asset tasks should prompt for chunkier source pixels and judge their previews, as the research document already directs.",
       "source": "verdict PASS"
@@ -3092,6 +3677,11 @@
     {
       "task": "task-20261129-11",
       "text": "Screen assembly and live touch input use are deferred to tasks 13-14; no task-11 blocker remains.",
+      "source": "manual"
+    },
+    {
+      "task": "task-20261129-06",
+      "text": "Sheets are not yet in a running scene; runtime integration is deferred to later tasks.",
       "source": "manual"
     }
   ],
@@ -4978,6 +5568,420 @@
       {
         "name": "unit-tests.txt",
         "bytes": 1333
+      }
+    ],
+    "task-20261129-06": [
+      {
+        "name": "anchor/ali-anchor.webp",
+        "bytes": 110758
+      },
+      {
+        "name": "anchor/reference-board.webp",
+        "bytes": 236734
+      },
+      {
+        "name": "check-report.json",
+        "bytes": 41088
+      },
+      {
+        "name": "compare/celebrate-vs-R10.webp",
+        "bytes": 168034
+      },
+      {
+        "name": "compare/dive-vs-R06.webp",
+        "bytes": 58678
+      },
+      {
+        "name": "compare/hurt-vs-R08.webp",
+        "bytes": 152070
+      },
+      {
+        "name": "compare/idle-vs-R02.webp",
+        "bytes": 74556
+      },
+      {
+        "name": "compare/run-vs-R05.webp",
+        "bytes": 152724
+      },
+      {
+        "name": "contact-sheet.png",
+        "bytes": 187979
+      },
+      {
+        "name": "critic/ali_celebrate-final-review.webp",
+        "bytes": 110150
+      },
+      {
+        "name": "critic/ali_celebrate-frames.webp",
+        "bytes": 110150
+      },
+      {
+        "name": "critic/ali_celebrate.webp",
+        "bytes": 110150
+      },
+      {
+        "name": "critic/ali_dive-final-review.webp",
+        "bytes": 37700
+      },
+      {
+        "name": "critic/ali_dive-frames.webp",
+        "bytes": 37700
+      },
+      {
+        "name": "critic/ali_dive.webp",
+        "bytes": 37700
+      },
+      {
+        "name": "critic/ali_faint-final-review.webp",
+        "bytes": 93892
+      },
+      {
+        "name": "critic/ali_faint-frames.webp",
+        "bytes": 93892
+      },
+      {
+        "name": "critic/ali_faint.webp",
+        "bytes": 93892
+      },
+      {
+        "name": "critic/ali_fall-final-review.webp",
+        "bytes": 37348
+      },
+      {
+        "name": "critic/ali_fall-frames.webp",
+        "bytes": 37348
+      },
+      {
+        "name": "critic/ali_fall.webp",
+        "bytes": 37348
+      },
+      {
+        "name": "critic/ali_getup-final-review.webp",
+        "bytes": 50928
+      },
+      {
+        "name": "critic/ali_getup-frames.webp",
+        "bytes": 50928
+      },
+      {
+        "name": "critic/ali_getup.webp",
+        "bytes": 50928
+      },
+      {
+        "name": "critic/ali_hurt-final-review.webp",
+        "bytes": 98562
+      },
+      {
+        "name": "critic/ali_hurt-frames.webp",
+        "bytes": 98562
+      },
+      {
+        "name": "critic/ali_hurt.webp",
+        "bytes": 98562
+      },
+      {
+        "name": "critic/ali_idle-final-review.webp",
+        "bytes": 63512
+      },
+      {
+        "name": "critic/ali_idle-frames.webp",
+        "bytes": 63462
+      },
+      {
+        "name": "critic/ali_idle.webp",
+        "bytes": 63462
+      },
+      {
+        "name": "critic/ali_jump_up-final-review.webp",
+        "bytes": 31836
+      },
+      {
+        "name": "critic/ali_jump_up-frames.webp",
+        "bytes": 31836
+      },
+      {
+        "name": "critic/ali_jump_up.webp",
+        "bytes": 31836
+      },
+      {
+        "name": "critic/ali_land-final-review.webp",
+        "bytes": 36606
+      },
+      {
+        "name": "critic/ali_land-frames.webp",
+        "bytes": 36606
+      },
+      {
+        "name": "critic/ali_land.webp",
+        "bytes": 36606
+      },
+      {
+        "name": "critic/ali_portrait-final-review.webp",
+        "bytes": 10512
+      },
+      {
+        "name": "critic/ali_portrait-frames.webp",
+        "bytes": 10512
+      },
+      {
+        "name": "critic/ali_portrait.webp",
+        "bytes": 10512
+      },
+      {
+        "name": "critic/ali_run-final-review.webp",
+        "bytes": 127388
+      },
+      {
+        "name": "critic/ali_run-frames.webp",
+        "bytes": 127388
+      },
+      {
+        "name": "critic/ali_run.webp",
+        "bytes": 127388
+      },
+      {
+        "name": "critic/ali_slide-final-review.webp",
+        "bytes": 40918
+      },
+      {
+        "name": "critic/ali_slide-frames.webp",
+        "bytes": 40918
+      },
+      {
+        "name": "critic/ali_slide.webp",
+        "bytes": 40918
+      },
+      {
+        "name": "critic/ali_slip-final-review.webp",
+        "bytes": 98086
+      },
+      {
+        "name": "critic/ali_slip-frames.webp",
+        "bytes": 98086
+      },
+      {
+        "name": "critic/ali_slip.webp",
+        "bytes": 98086
+      },
+      {
+        "name": "critic/ali_stumble-final-review.webp",
+        "bytes": 65898
+      },
+      {
+        "name": "critic/ali_stumble-frames.webp",
+        "bytes": 65898
+      },
+      {
+        "name": "critic/ali_stumble.webp",
+        "bytes": 65898
+      },
+      {
+        "name": "critic/ali_stun-final-review.webp",
+        "bytes": 81156
+      },
+      {
+        "name": "critic/ali_stun-frames.webp",
+        "bytes": 81156
+      },
+      {
+        "name": "critic/ali_stun.webp",
+        "bytes": 79514
+      },
+      {
+        "name": "critic/check-report.json",
+        "bytes": 41134
+      },
+      {
+        "name": "critic/check-report.txt",
+        "bytes": 20118
+      },
+      {
+        "name": "critic/check-summary.json",
+        "bytes": 259
+      },
+      {
+        "name": "critic/check.txt",
+        "bytes": 20118
+      },
+      {
+        "name": "critic/final-review-idle-metrics.json",
+        "bytes": 231
+      },
+      {
+        "name": "critic/final-review-ledger.json",
+        "bytes": 107
+      },
+      {
+        "name": "critic/final-review-metadata.json",
+        "bytes": 4985
+      },
+      {
+        "name": "critic/idle-consecutive-diff.png",
+        "bytes": 21690
+      },
+      {
+        "name": "critic/idle-diff-metrics.json",
+        "bytes": 533
+      },
+      {
+        "name": "critic/metadata.txt",
+        "bytes": 1316
+      },
+      {
+        "name": "critic/pipeline-diff.txt",
+        "bytes": 18517
+      },
+      {
+        "name": "critic/reference-comparison.webp",
+        "bytes": 280792
+      },
+      {
+        "name": "critic/review-check-report.json",
+        "bytes": 41088
+      },
+      {
+        "name": "critic/review-check.txt",
+        "bytes": 20118
+      },
+      {
+        "name": "critic-notes-attempt-1.md",
+        "bytes": 3066
+      },
+      {
+        "name": "critic-notes-attempt-2.md",
+        "bytes": 4202
+      },
+      {
+        "name": "critic-notes.md",
+        "bytes": 3833
+      },
+      {
+        "name": "idle-loop-metrics.json",
+        "bytes": 369
+      },
+      {
+        "name": "ledger-total.json",
+        "bytes": 217
+      },
+      {
+        "name": "reports/ali_celebrate.process.json",
+        "bytes": 1857
+      },
+      {
+        "name": "reports/ali_dive.process.json",
+        "bytes": 1393
+      },
+      {
+        "name": "reports/ali_faint.process.json",
+        "bytes": 1916
+      },
+      {
+        "name": "reports/ali_fall.process.json",
+        "bytes": 1047
+      },
+      {
+        "name": "reports/ali_getup.process.json",
+        "bytes": 1258
+      },
+      {
+        "name": "reports/ali_hurt.process.json",
+        "bytes": 1831
+      },
+      {
+        "name": "reports/ali_idle.process.json",
+        "bytes": 1550
+      },
+      {
+        "name": "reports/ali_jump_up.process.json",
+        "bytes": 1059
+      },
+      {
+        "name": "reports/ali_land.process.json",
+        "bytes": 1221
+      },
+      {
+        "name": "reports/ali_portrait.process.json",
+        "bytes": 877
+      },
+      {
+        "name": "reports/ali_run.process.json",
+        "bytes": 2519
+      },
+      {
+        "name": "reports/ali_slide.process.json",
+        "bytes": 1452
+      },
+      {
+        "name": "reports/ali_slip.process.json",
+        "bytes": 1982
+      },
+      {
+        "name": "reports/ali_stumble.process.json",
+        "bytes": 1509
+      },
+      {
+        "name": "reports/ali_stun.process.json",
+        "bytes": 1454
+      },
+      {
+        "name": "review/ali_celebrate.webp",
+        "bytes": 110150
+      },
+      {
+        "name": "review/ali_dive.webp",
+        "bytes": 37700
+      },
+      {
+        "name": "review/ali_faint.webp",
+        "bytes": 93892
+      },
+      {
+        "name": "review/ali_fall.webp",
+        "bytes": 37348
+      },
+      {
+        "name": "review/ali_getup.webp",
+        "bytes": 50928
+      },
+      {
+        "name": "review/ali_hurt.webp",
+        "bytes": 98562
+      },
+      {
+        "name": "review/ali_idle.webp",
+        "bytes": 63512
+      },
+      {
+        "name": "review/ali_jump_up.webp",
+        "bytes": 31836
+      },
+      {
+        "name": "review/ali_land.webp",
+        "bytes": 36606
+      },
+      {
+        "name": "review/ali_portrait.webp",
+        "bytes": 12956
+      },
+      {
+        "name": "review/ali_run.webp",
+        "bytes": 127388
+      },
+      {
+        "name": "review/ali_slide.webp",
+        "bytes": 40918
+      },
+      {
+        "name": "review/ali_slip.webp",
+        "bytes": 98086
+      },
+      {
+        "name": "review/ali_stumble.webp",
+        "bytes": 65898
+      },
+      {
+        "name": "review/ali_stun.webp",
+        "bytes": 81156
       }
     ],
     "task-20261129-09": [
