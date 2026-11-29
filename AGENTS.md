@@ -77,6 +77,7 @@ pending/ --builder starts--> in-progress/ --builder done--> testing/ --critic PA
 - No force pushes, no history rewrites on `master`, no `git reset --hard` unless the user asks.
 - Push to `origin master` after commits, so CI and Pages stay current. `origin` is `git@francis_github:onimusya/mamak-mania-2d.git`, an SSH host alias that git's bundled ssh resolves (plain Windows `ssh` does not, so test with `git ls-remote origin`, not `ssh -T`).
 - Write commit messages with `git commit -m` (or a file written without a byte-order mark). PowerShell `Out-File` adds a BOM that ends up in the commit subject.
+- Windows PowerShell 5.1 reads BOM-less UTF-8 as ANSI and `Out-File` writes UTF-16. Read and write text with `-Encoding UTF8`, `[IO.File]` UTF-8 without BOM, or the file tools. JSON files must not start with a BOM.
 
 ## 7. HANDOFFS.md and the progress page
 - When a task reaches `done/` (or `failed/`), append an entry to `docs/HANDOFFS.md`: date, task id and title, status, sub-agents and models (builder, critic, judges), what was done, evidence links, commits, next steps.

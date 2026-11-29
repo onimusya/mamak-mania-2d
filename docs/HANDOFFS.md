@@ -63,3 +63,10 @@ pm run progress (scripts/progress/update.mjs, idempotent, --check); critic tools
 - Commits: bc88c25 style candidates and snap script; b52deb9 judging; e9ae059 R01-R16; e4778c2 round 1; 2178b19 round 2; 626b4e3 waiver; a4497df user approval; 8e17f34 round 3 (hashes after rebase onto ed1b66e); plus the finalize commit.
 - Biggest remaining gap: No blocker remains. Later implementation tasks still need to turn these references into live screens and run real-output blind A/B checks.
 - Next: tasks 05 onward (asset pipeline, sprite sheets 06-11) use these references as the bar.
+
+## 2026-11-29 · lead hotfix (no task file) · CI deploy ordering
+- Status: done
+- Builder: lead agent (Claude Opus 5.5), no sub-agents
+- What was done: task 04's finalize had to re-run CI because an older commit's deploy finished after a newer one and overwrote Pages. `.github/workflows/ci-deploy.yml` now gives the `verify` job a `verify-${{ github.ref }}` concurrency group with `cancel-in-progress: true`, so a newer push cancels an older verify and older commits can no longer reach deploy last. Deploys keep the `pages` group without cancellation. Also removed the merged task 04 worktree and branch, and added a PowerShell text-encoding rule to AGENTS.md section 6.
+- Evidence: the Actions run for this commit.
+- Next: task 05 is running; tasks 06-11 start when it is done.
