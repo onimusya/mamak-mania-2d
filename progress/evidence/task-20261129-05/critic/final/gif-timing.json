@@ -1,0 +1,31 @@
+{
+  "jsonFps": 14,
+  "gifFrames": 20,
+  "gifDurationsMs": [
+    70,
+    70,
+    70,
+    80,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    80,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    80,
+    70,
+    70
+  ],
+  "gifTotalMs": 1430,
+  "cycles": 5,
+  "measuredFps": 13.986013986013987,
+  "speedErrorFraction": 0.0009990009990009493,
+  "comment": "mamak-preview frames=4 fps=14 cycles=5"
+}

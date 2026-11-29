@@ -1,0 +1,23 @@
+﻿[pixelwright]
+commit=3dd847e
+licenseFiles=LICENSE
+licenseFirstLine=MIT License
+
+[proper-pixel-art]
+commit=acc40ed
+licenseFiles=LICENSE
+licenseFirstLine=MIT License
+
+[pixel-perfect]
+commit=46771d3
+licenseFiles=LICENSE
+licenseFirstLine=MIT License
+
+[perfectPixel]
+commit=72096de
+licenseFiles=none
+
+[pixel-art-lab]
+commit=61eade8
+licenseFiles=none
+

@@ -1,0 +1,7 @@
+﻿
+Name       Length
+----       ------
+files.txt       0
+result.txt   2242
+
+

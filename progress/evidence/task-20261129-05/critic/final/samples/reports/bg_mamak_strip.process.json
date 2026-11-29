@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "input": "C:\\Projects\\Web\\mamak-mania-2d\\assets\\_raw\\task-20261129-05\\sample-background-strip.png",
+  "png": "progress\\evidence\\task-20261129-05\\critic\\final\\samples\\backgrounds\\bg_mamak_strip.png",
+  "json": "progress\\evidence\\task-20261129-05\\critic\\final\\samples\\backgrounds\\bg_mamak_strip.json",
+  "name": "bg_mamak_strip",
+  "kind": "background",
+  "warnings": [
+    "no pixel grid detected; sampled directly from the source"
+  ],
+  "key": null,
+  "sourceOpaqueShare": 1.0,
+  "grid": {
+    "x": null,
+    "y": null
+  },
+  "nativeSize": [
+    1536,
+    640
+  ],
+  "region": [
+    0.0,
+    0.0,
+    1536.0,
+    640.0
+  ],
+  "stretch": 1.0,
+  "colours": 83,
+  "seconds": 1.45
+}

@@ -70,3 +70,12 @@ pm run progress (scripts/progress/update.mjs, idempotent, --check); critic tools
 - What was done: task 04's finalize had to re-run CI because an older commit's deploy finished after a newer one and overwrote Pages. `.github/workflows/ci-deploy.yml` now gives the `verify` job a `verify-${{ github.ref }}` concurrency group with `cancel-in-progress: true`, so a newer push cancels an older verify and older commits can no longer reach deploy last. Deploys keep the `pages` group without cancellation. Also removed the merged task 04 worktree and branch, and added a PowerShell text-encoding rule to AGENTS.md section 6.
 - Evidence: the Actions run for this commit.
 - Next: task 05 is running; tasks 06-11 start when it is done.
+## 2026-11-29 · task-20261129-05 · Pixel-art cleanup pipeline and sheet checker
+- Status: done
+- Builder: wf-coder (claude-sonnet-5.5), three rounds. Critic: wf-code-reviewer (gpt-5.6-terra, fresh context): Attempt 1 FAIL (`process` accepted `--fps 0`, byte counts in progress data depended on line endings), Attempt 2 FAIL (`check` passed a sheet with `fps: NaN` that `preview` could not render), Attempt 3 PASS on `ee3c02d`. Judges: n/a.
+- What was done: in-house Python pipeline under `scripts/assets/pixelart/` (process, nine-check `check`, `preview`) that turns AI-generated art into palette-locked, frame-aligned game sheets, with 51 asset unit tests (`npm run test:assets`). Research comparing five open-source candidates is in `docs/research/pixel-pipeline.md`. Four samples (character, item, background, UI panel) were generated with gpt-image-2 and pass every applicable check. The Ali preview GIF plays at 13.99 fps against 14 fps in the JSON.
+- Evidence: `progress/evidence/task-20261129-05/` (`critic/final/` holds the Attempt 3 run: run-samples, asset-tests, npm-test, gif-timing, ledger-total, licence verification, regressions for non-finite fps; `research/` holds the candidate comparison images).
+- Cost: four ledger rows, $0.856 total, within the $3 cap.
+- Commits: c0a9f21 feat: pipeline, checker, previews, research; 0706bd7, 54be247, f3aa468, ee3c02d fixes from the critic's failed rounds; plus the finalize commit.
+- Biggest remaining gap: fine, grid-free source art remains lossy when reduced to game resolution. Later asset tasks should prompt for chunkier source pixels and inspect the generated previews.
+- Next: asset tasks that need sprites (06 onward) run their sheets through `scripts/assets/pixelart` and request chunkier source pixels.
