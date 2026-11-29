@@ -1,0 +1,18 @@
+{
+    "id":  "sample-character-strip",
+    "task":  "task-20261129-05",
+    "purpose":  "pipeline sample (research comparison + acceptance run)",
+    "kind":  "character pose strip",
+    "logical_size":  "192x64 (4 frames of 48x64)",
+    "provider":  "openai",
+    "model":  "gpt-image-2",
+    "parameters":  {
+                       "size":  "1536x512",
+                       "n":  1,
+                       "quality":  "high"
+                   },
+    "seed":  null,
+    "cli":  "media-gen image generate --provider openai --model gpt-image-2 --size 1536x512 --quality high --prompt \u003cprompt\u003e --output assets/_raw/task-20261129-05/sample-character-strip.png --json",
+    "prompt":  "A horizontal sprite strip of one game character in exactly 4 equal cells side by side, left to right, each cell 3:4 portrait, showing a 4-frame run cycle seen from the side, facing right, with the feet of every frame on the same horizontal line and the character centred in its cell. The character is Ali, a young trainee waiter of about 18 with messy black hair, big expressive eyes, a white short-sleeve shirt, a red apron that is slightly too big, a chequered red-and-white towel over one shoulder, black trousers and sandals. He holds a round steel serving tray flat above his head with one hand, and the tray stays level in every frame. The four frames are: contact pose, passing pose, opposite contact pose, passing pose, with the apron and towel flapping. Characters fill about 85% of the cell height. The background is one perfectly flat solid magenta (#FF00FF) colour with nothing else on it: no ground line, no shadow, no gradient, no border.\nArt style: polished, cosy indie-game pixel art with a distinct Malaysian identity. The picture is a small game graphic enlarged with nearest-neighbour scaling, so every art pixel is a crisp square block of the same size. No anti-aliasing, no blur, no smooth gradients, no film grain or noise texture, no painterly texture, no 3D rendering, no photorealism. Warm saturated colours; 1-pixel outlines in dark brown or dark navy, never pure black; 3 to 4 shading tones per material with light from the top-left; chunky rounded shapes. Clean flat areas stay clean (no speckle). No text, no letters, no watermark, no signature.",
+    "date":  "2026-11-29"
+}

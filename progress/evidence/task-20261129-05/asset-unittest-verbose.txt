@@ -1,0 +1,53 @@
+test_soft_alpha_is_caught (test_checks.Check1AlphaBinary.test_soft_alpha_is_caught) ... ok
+test_colour_outside_the_master_palette_is_caught (test_checks.Check2Palette.test_colour_outside_the_master_palette_is_caught) ... ok
+test_one_step_off_a_palette_colour_is_still_caught (test_checks.Check2Palette.test_one_step_off_a_palette_colour_is_still_caught) ... ok
+test_json_without_a_required_key_is_caught (test_checks.Check3Size.test_json_without_a_required_key_is_caught) ... ok
+test_missing_json_is_caught_for_a_character (test_checks.Check3Size.test_missing_json_is_caught_for_a_character) ... ok
+test_size_that_disagrees_with_the_json_is_caught (test_checks.Check3Size.test_size_that_disagrees_with_the_json_is_caught) ... ok
+test_airborne_animations_are_exempt (test_checks.Check4Baseline.test_airborne_animations_are_exempt) ... ok
+test_feet_on_a_different_row_are_caught (test_checks.Check4Baseline.test_feet_on_a_different_row_are_caught) ... ok
+test_height_change_over_two_pixels_is_caught (test_checks.Check5Height.test_height_change_over_two_pixels_is_caught) ... ok
+test_squash_frames_are_excepted (test_checks.Check5Height.test_squash_frames_are_excepted) ... ok
+test_two_pixel_change_is_allowed (test_checks.Check5Height.test_two_pixel_change_is_allowed) ... ok
+test_single_pixel_island_is_caught (test_checks.Check6Strays.test_single_pixel_island_is_caught) ... ok
+test_sparkle_vfx_may_have_single_pixels (test_checks.Check6Strays.test_sparkle_vfx_may_have_single_pixels) ... ok
+test_items_have_a_lower_limit_than_characters (test_checks.Check7ColourCount.test_items_have_a_lower_limit_than_characters) ... ok
+test_too_many_colours_in_a_frame_are_caught (test_checks.Check7ColourCount.test_too_many_colours_in_a_frame_are_caught) ... ok
+test_darkest_shade_edge_counts_as_outline (test_checks.Check8Outline.test_darkest_shade_edge_counts_as_outline) ... ok
+test_edge_without_an_outline_or_darkest_shade_is_caught (test_checks.Check8Outline.test_edge_without_an_outline_or_darkest_shade_is_caught) ... ok
+test_ninety_percent_threshold (test_checks.Check8Outline.test_ninety_percent_threshold) ... ok
+test_enlarged_image_at_the_right_size_is_caught (test_checks.Check9Reference.test_enlarged_image_at_the_right_size_is_caught) ... ok
+test_true_pixel_art_at_the_logical_size_passes (test_checks.Check9Reference.test_true_pixel_art_at_the_logical_size_passes) ... ok
+test_unknown_logical_size_is_caught (test_checks.Check9Reference.test_unknown_logical_size_is_caught) ... ok
+test_wrong_size_is_caught (test_checks.Check9Reference.test_wrong_size_is_caught) ... ok
+test_exit_code_is_zero_for_a_good_sheet_and_non_zero_for_a_bad_one (test_checks.CommandLine.test_exit_code_is_zero_for_a_good_sheet_and_non_zero_for_a_bad_one) ... ok
+test_missing_path_exits_non_zero (test_checks.CommandLine.test_missing_path_exits_non_zero) ... ok
+test_unreadable_kind_is_reported_not_crashed (test_checks.CommandLine.test_unreadable_kind_is_reported_not_crashed) ... ok
+test_good_character_sheet_passes_every_applicable_check (test_checks.GoodSheet.test_good_character_sheet_passes_every_applicable_check) ... ok
+test_report_is_readable_and_names_the_problem (test_checks.GoodSheet.test_report_is_readable_and_names_the_problem) ... ok
+test_auto_key_uses_the_border_colour (test_pipeline.BackgroundRemoval.test_auto_key_uses_the_border_colour) ... ok
+test_only_border_connected_key_colour_is_removed (test_pipeline.BackgroundRemoval.test_only_border_connected_key_colour_is_removed) ... ok
+test_blank_input_is_a_clear_error (test_pipeline.EndToEnd.test_blank_input_is_a_clear_error) ... ok
+test_frames_are_aligned_on_one_baseline_even_when_the_source_is_not (test_pipeline.EndToEnd.test_frames_are_aligned_on_one_baseline_even_when_the_source_is_not) ... ok
+test_generated_strip_comes_out_aligned_palette_locked_and_passes_check (test_pipeline.EndToEnd.test_generated_strip_comes_out_aligned_palette_locked_and_passes_check) ... ok
+test_height_normalisation_levels_frames_within_two_pixels (test_pipeline.EndToEnd.test_height_normalisation_levels_frames_within_two_pixels) ... ok
+test_item_and_background_kinds (test_pipeline.EndToEnd.test_item_and_background_kinds) ... ok
+test_finds_the_block_size_of_blurred_noisy_pixel_art (test_pipeline.GridDetection.test_finds_the_block_size_of_blurred_noisy_pixel_art) ... ok
+test_flat_image_has_no_grid (test_pipeline.GridDetection.test_flat_image_has_no_grid) ... ok
+test_prefers_the_whole_block_over_its_half (test_pipeline.GridDetection.test_prefers_the_whole_block_over_its_half) ... ok
+test_snap_recovers_the_original_pixels (test_pipeline.GridDetection.test_snap_recovers_the_original_pixels) ... ok
+test_kind_comes_from_the_name_or_folder (test_pipeline.Naming.test_kind_comes_from_the_name_or_folder) ... ok
+test_palette_matches_design_section_4 (test_pipeline.Naming.test_palette_matches_design_section_4) ... ok
+test_gifs_cannot_play_faster_than_50_fps (test_preview.Durations.test_gifs_cannot_play_faster_than_50_fps) ... ok
+test_loop_length_matches_the_fps_even_when_a_frame_is_not_a_multiple_of_10_ms (test_preview.Durations.test_loop_length_matches_the_fps_even_when_a_frame_is_not_a_multiple_of_10_ms) ... ok
+test_unroll_brings_the_speed_error_under_a_fifth_of_a_percent (test_preview.Durations.test_unroll_brings_the_speed_error_under_a_fifth_of_a_percent) ... ok
+test_command_line_writes_gif_and_contact_sheet_and_verifies (test_preview.Gif.test_command_line_writes_gif_and_contact_sheet_and_verifies) ... ok
+test_each_sheet_plays_at_its_own_json_fps (test_preview.Gif.test_each_sheet_plays_at_its_own_json_fps) ... ok
+test_loop_flag_is_written (test_preview.Gif.test_loop_flag_is_written) ... ok
+test_single_frame_sheets_get_no_gif_but_are_in_the_contact_sheet (test_preview.Gif.test_single_frame_sheets_get_no_gif_but_are_in_the_contact_sheet) ... ok
+test_verify_catches_a_gif_that_no_longer_matches_the_json (test_preview.Gif.test_verify_catches_a_gif_that_no_longer_matches_the_json) ... ok
+
+----------------------------------------------------------------------
+Ran 48 tests in 9.667s
+
+OK

@@ -16,7 +16,11 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "test:e2e": "playwright test",
-    "progress": "node scripts/progress/update.mjs"
+    "progress": "node scripts/progress/update.mjs",
+    "assets:process": "python scripts/assets/process.py",
+    "assets:check": "python scripts/assets/check.py",
+    "assets:preview": "python scripts/assets/preview.py",
+    "test:assets": "python -m unittest discover -s tests/assets -p \"test_*.py\""
   },
   "dependencies": {
     "phaser": "4.2.1"

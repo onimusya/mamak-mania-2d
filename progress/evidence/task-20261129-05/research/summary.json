@@ -1,0 +1,425 @@
+{
+  "sample-character-strip": {
+    "source": [
+      1536,
+      512
+    ],
+    "proper-pixel-art": {
+      "output": [
+        534,
+        179
+      ],
+      "colours": 3633,
+      "fraction_on_master_palette": 0.0,
+      "alpha_values": [
+        0,
+        255
+      ],
+      "recon_error_oklab_x100": 8.374,
+      "seconds": 2.62,
+      "pixel_width_src": 3.0,
+      "own_bg": true
+    },
+    "pixel-perfect": {
+      "output": [
+        16,
+        172
+      ],
+      "colours": 101,
+      "fraction_on_master_palette": 0.0,
+      "alpha_values": [
+        0,
+        255
+      ],
+      "recon_error_oklab_x100": 27.218,
+      "seconds": 3.03,
+      "grid": [
+        16,
+        172
+      ],
+      "own_bg": false
+    },
+    "perfectPixel": {
+      "output": [
+        246,
+        83
+      ],
+      "colours": 4517,
+      "fraction_on_master_palette": 0.0,
+      "alpha_values": [
+        0,
+        255
+      ],
+      "recon_error_oklab_x100": 16.543,
+      "seconds": 0.81,
+      "grid": [
+        246,
+        83
+      ],
+      "own_bg": false
+    },
+    "pixelwright": {
+      "output": [
+        1536,
+        512
+      ],
+      "colours": 66,
+      "fraction_on_master_palette": 1.0,
+      "alpha_values": [
+        0,
+        255
+      ],
+      "recon_error_oklab_x100": 4.451,
+      "seconds": 5.19,
+      "own_bg": true,
+      "own_palette": true,
+      "make": {
+        "ok": true,
+        "id": "sample-character-strip",
+        "out": "C:/Users/franc/AppData/Local/Temp/pxw-d3mp4t9d/sample-character-strip.png",
+        "preview": "C:/Users/franc/AppData/Local/Temp/pxw-d3mp4t9d/sample-character-strip.x4.png"
+      }
+    },
+    "ours": {
+      "output": [
+        1536,
+        512
+      ],
+      "colours": 76,
+      "fraction_on_master_palette": 1.0,
+      "alpha_values": [
+        0,
+        255
+      ],
+      "recon_error_oklab_x100": 4.078,
+      "seconds": 0.78,
+      "grid": {
+        "x": null,
+        "y": null
+      },
+      "own_bg": true,
+      "own_palette": true
+    }
+  },
+  "sample-item": {
+    "source": [
+      1024,
+      1024
+    ],
+    "proper-pixel-art": {
+      "output": [
+        93,
+        92
+      ],
+      "colours": 102,
+      "fraction_on_master_palette": 0.0,
+      "alpha_values": [
+        0,
+        255
+      ],
+      "recon_error_oklab_x100": 1.043,
+      "seconds": 1.67,
+      "pixel_width_src": 11.0,
+      "own_bg": true
+    },
+    "pixel-perfect": {
+      "output": [
+        92,
+        91
+      ],
+      "colours": 16,
+      "fraction_on_master_palette": 0.0,
+      "alpha_values": [
+        0,
+        255
+      ],
+      "recon_error_oklab_x100": 7.465,
+      "seconds": 2.66,
+      "grid": [
+        92,
+        91
+      ],
+      "own_bg": false
+    },
+    "perfectPixel": {
+      "output": [
+        92,
+        92
+      ],
+      "colours": 2767,
+      "fraction_on_master_palette": 0.0,
+      "alpha_values": [
+        0,
+        255
+      ],
+      "recon_error_oklab_x100": 5.104,
+      "seconds": 0.6,
+      "grid": [
+        92,
+        92
+      ],
+      "own_bg": false
+    },
+    "pixelwright": {
+      "output": [
+        92,
+        92
+      ],
+      "colours": 18,
+      "fraction_on_master_palette": 1.0,
+      "alpha_values": [
+        0,
+        255
+      ],
+      "recon_error_oklab_x100": 7.01,
+      "seconds": 2.35,
+      "own_bg": true,
+      "own_palette": true,
+      "make": {
+        "ok": true,
+        "id": "sample-item",
+        "out": "C:/Users/franc/AppData/Local/Temp/pxw-0rqadac2/sample-item.png",
+        "preview": "C:/Users/franc/AppData/Local/Temp/pxw-0rqadac2/sample-item.x4.png"
+      }
+    },
+    "ours": {
+      "output": [
+        93,
+        92
+      ],
+      "colours": 20,
+      "fraction_on_master_palette": 1.0,
+      "alpha_values": [
+        0,
+        255
+      ],
+      "recon_error_oklab_x100": 3.356,
+      "seconds": 0.6,
+      "grid": {
+        "x": {
+          "scale": 11.033,
+          "offset": 9.539,
+          "coherence": 0.963,
+          "edges": 233
+        },
+        "y": {
+          "scale": 11.149,
+          "offset": 10.381,
+          "coherence": 0.959,
+          "edges": 227
+        }
+      },
+      "own_bg": true,
+      "own_palette": true
+    }
+  },
+  "sample-background-strip": {
+    "source": [
+      1536,
+      640
+    ],
+    "proper-pixel-art": {
+      "output": [
+        931,
+        377
+      ],
+      "colours": 47389,
+      "fraction_on_master_palette": 0.0,
+      "alpha_values": [
+        255
+      ],
+      "recon_error_oklab_x100": 8.138,
+      "seconds": 4.77,
+      "pixel_width_src": 2.0,
+      "own_bg": false
+    },
+    "pixel-perfect": {
+      "output": [
+        16,
+        16
+      ],
+      "colours": 38,
+      "fraction_on_master_palette": 0.0,
+      "alpha_values": [
+        255
+      ],
+      "recon_error_oklab_x100": 10.148,
+      "seconds": 1.22,
+      "grid": [
+        16,
+        16
+      ],
+      "own_bg": false
+    },
+    "perfectPixel": {
+      "output": [
+        308,
+        129
+      ],
+      "colours": 18693,
+      "fraction_on_master_palette": 0.0002,
+      "alpha_values": [
+        255
+      ],
+      "recon_error_oklab_x100": 6.039,
+      "seconds": 1.72,
+      "grid": [
+        308,
+        129
+      ],
+      "own_bg": false
+    },
+    "pixelwright": {
+      "output": [
+        1536,
+        640
+      ],
+      "colours": 84,
+      "fraction_on_master_palette": 1.0,
+      "alpha_values": [
+        255
+      ],
+      "recon_error_oklab_x100": 4.317,
+      "seconds": 11.16,
+      "own_bg": false,
+      "own_palette": true,
+      "make": {
+        "ok": true,
+        "id": "sample-background-strip",
+        "out": "C:/Users/franc/AppData/Local/Temp/pxw-utnx_mny/sample-background-strip.png",
+        "preview": "C:/Users/franc/AppData/Local/Temp/pxw-utnx_mny/sample-background-strip.x4.png"
+      }
+    },
+    "ours": {
+      "output": [
+        1536,
+        640
+      ],
+      "colours": 84,
+      "fraction_on_master_palette": 1.0,
+      "alpha_values": [
+        255
+      ],
+      "recon_error_oklab_x100": 4.191,
+      "seconds": 0.94,
+      "grid": {
+        "x": null,
+        "y": null
+      },
+      "own_bg": true,
+      "own_palette": true
+    }
+  },
+  "sample-ui-panel": {
+    "source": [
+      1024,
+      1024
+    ],
+    "proper-pixel-art": {
+      "output": [
+        207,
+        188
+      ],
+      "colours": 146,
+      "fraction_on_master_palette": 0.0,
+      "alpha_values": [
+        0,
+        255
+      ],
+      "recon_error_oklab_x100": 9.656,
+      "seconds": 2.28,
+      "pixel_width_src": 6.0,
+      "own_bg": true
+    },
+    "pixel-perfect": {
+      "output": [
+        213,
+        205
+      ],
+      "colours": 21,
+      "fraction_on_master_palette": 0.0,
+      "alpha_values": [
+        0,
+        255
+      ],
+      "recon_error_oklab_x100": 4.089,
+      "seconds": 3.64,
+      "grid": [
+        213,
+        205
+      ],
+      "own_bg": false
+    },
+    "perfectPixel": {
+      "output": [
+        215,
+        206
+      ],
+      "colours": 4945,
+      "fraction_on_master_palette": 0.0,
+      "alpha_values": [
+        0,
+        255
+      ],
+      "recon_error_oklab_x100": 6.608,
+      "seconds": 1.77,
+      "grid": [
+        215,
+        206
+      ],
+      "own_bg": false
+    },
+    "pixelwright": {
+      "output": [
+        229,
+        219
+      ],
+      "colours": 24,
+      "fraction_on_master_palette": 1.0,
+      "alpha_values": [
+        0,
+        255
+      ],
+      "recon_error_oklab_x100": 10.404,
+      "seconds": 6.17,
+      "own_bg": true,
+      "own_palette": true,
+      "make": {
+        "ok": true,
+        "id": "sample-ui-panel",
+        "out": "C:/Users/franc/AppData/Local/Temp/pxw-wici6pry/sample-ui-panel.png",
+        "preview": "C:/Users/franc/AppData/Local/Temp/pxw-wici6pry/sample-ui-panel.x4.png"
+      }
+    },
+    "ours": {
+      "output": [
+        204,
+        207
+      ],
+      "colours": 31,
+      "fraction_on_master_palette": 1.0,
+      "alpha_values": [
+        0,
+        255
+      ],
+      "recon_error_oklab_x100": 5.658,
+      "seconds": 0.73,
+      "grid": {
+        "x": {
+          "scale": 5.043,
+          "offset": 0.247,
+          "coherence": 0.501,
+          "edges": 685
+        },
+        "y": {
+          "scale": 4.981,
+          "offset": 0.93,
+          "coherence": 0.719,
+          "edges": 472
+        }
+      },
+      "own_bg": true,
+      "own_palette": true
+    }
+  }
+}

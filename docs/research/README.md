@@ -4,6 +4,6 @@ Before building any unfamiliar feature, search GitHub for open-source projects, 
 
 Planned notes:
 - `asset-loading.md` (task 02)
-- `pixel-pipeline.md` (task 05)
+- `pixel-pipeline.md` (task 05, written)
 - `audio.md` (task 20)
 - `difficulty-bots.md` (task 22)

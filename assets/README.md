@@ -14,4 +14,74 @@ Source of truth for all art and audio. Specs, folder layout, naming, sheet forma
 | `ledger.csv` | Every generation call with its estimated cost. Total must stay at or below $100 (audio included) |
 | `_raw/` | Raw generations, git-ignored |
 
-Pipeline usage (process, check, preview) is added here by task 05.
+## Cleanup pipeline (task 05)
+Turns a generated image into a palette-locked, frame-aligned sheet, checks it against DESIGN section 15.3 and writes preview GIFs for critics. Why it is built in-house and how it works: `docs/research/pixel-pipeline.md`.
+
+Setup once (Python 3.10+): `pip install -r scripts/assets/requirements.txt` (numpy, Pillow, scipy). The npm aliases `assets:process`, `assets:check`, `assets:preview` and `test:assets` call the scripts below.
+
+### 1. Generate on a flat key colour
+Ask for a perfectly flat magenta (`#FF00FF`) background with no ground line or shadow, in a horizontal strip of equal cells for animations (see `assets/prompts/task-20261129-05/*.json` for prompts that worked). Backgrounds are full-bleed and need no key. Keep raw files in `assets/_raw/<task-id>/` (git-ignored) and log the call in `ledger.csv`.
+
+### 2. Process
+```
+python scripts/assets/process.py assets/_raw/<task>/ali_run.png --name ali_run --kind character \
+    --frames 4 --frame-size 48x64 --content-size 48x56 --fps 14 --key magenta \
+    --out-dir assets/sprites/characters --report progress/evidence/<task>/ali_run.process.json
+python scripts/assets/process.py raw_item.png --name item_roti_canai --frame-size 24x24 --key magenta --out-dir assets/sprites/items
+python scripts/assets/process.py raw_wall.png --name bg_mamak_wall --kind background --frame-size 864x360 --out-dir assets/backgrounds
+python scripts/assets/process.py raw_panel.png --name ui_panel_songket --frame-size 96x64 --fit exact --margin 0 --key magenta --out-dir assets/ui
+```
+The kind comes from the name (`item_`, `hazard_`, `vfx_`, `icon_`, `ui_`, `logo_`, `bg_`, or a `characters` folder); pass `--kind` otherwise. Useful options:
+
+| Option | Meaning |
+|---|---|
+| `--frames N --frame-size WxH` | Strip of N frames, each WxH (DESIGN section 3.1 sizes) |
+| `--fps`, `--loop`, `--squash 2,3` | Written to the JSON. Squash frames may change height |
+| `--content-size WxH` | Box the content must fit in, for example 48x56 so Ali's tray top sits near y = 8 |
+| `--margin`, `--margin-x` | Transparent margin above and below, left and right (characters default to 0 left and right) |
+| `--scale S` | Fixed native pixels per output pixel instead of fit-to-box |
+| `--fit exact` | Fill the frame (9-slice panels) instead of keeping the aspect |
+| `--key` | `auto` (border colour), `magenta`, `#RRGGBB`, `R,G,B` |
+| `--normalize-height true/false` | Level silhouette heights across frames (on for ground characters; changes of more than 15% are refused and reported) |
+| `--ground true/false` | Writes `ground` into the JSON: check 4 applies. Default: characters except `jump_up`, `fall`, `dive`, `faint`, `celebrate` |
+| `--no-outline`, `--max-colours N` | Skip the outline pass; override the per-frame colour limit |
+| `--overwrite` | Replace existing outputs (otherwise it refuses) |
+
+Read the printed report: `grid` (detected block size per axis, or null when the art is not on a grid), `warnings` (height normalisation, content wider than the frame) and per-frame colour counts. An unexpected warning means the source needs a redraw or a different option, not a bigger tolerance.
+
+Outputs `<name>.png` (one RGBA strip, 0 px padding) and `<name>.json` with the DESIGN section 15.2 keys `frameWidth, frameHeight, frames, fps, loop, anchor {x, y}, squashFrames`. Multi-frame characters also get `ground` (true or false); Phaser ignores it, the checker reads it.
+
+### 3. Check
+```
+python scripts/assets/check.py                                 # every sheet in assets/sprites, backgrounds, ui, reference
+python scripts/assets/check.py assets/sprites/characters/ali_run.png --json report.json
+python scripts/assets/check.py assets/reference --quiet        # reference screens: checks 2 and 9
+```
+Prints one line per check with problems indented under it, exits 1 if any sheet fails or cannot be read. Checks that do not apply to a kind show `n/a` (for example baseline on an item). Kind limits, assumptions and what each check measures:
+
+| # | Check | Applies to | Pass rule |
+|---|---|---|---|
+| 1 | Alpha binary | all | every alpha is 0 or 255 |
+| 2 | Palette | all | every opaque colour is one of DESIGN section 4 |
+| 3 | Size | all but reference | image = frameWidth x frames by frameHeight, JSON has the 7 keys with valid values; a background without JSON must be 864x360 or a strip 360 px high |
+| 4 | Feet baseline | `ground` multi-frame sheets | lowest opaque row is the same in every frame |
+| 5 | Height | multi-frame character, item, hazard | silhouette heights differ by at most 2 px, `squashFrames` excepted |
+| 6 | Strays | sprites, vfx, icon, ui, logo | no 1 px opaque island (8-connected); sparkle VFX (`spark` in the name) exempt |
+| 7 | Colour count | not background | per frame: character 24, item and hazard 16 (DESIGN section 3); vfx 16, icon 16, ui 32, logo 32 are this pipeline's own limits |
+| 8 | Outline | character, item, hazard, icon, ui | at least 90% of silhouette edge pixels are `ink-warm`, `ink-cool`, `shadow`, or not lighter than the darkest opaque pixel within 5x5 plus 0.04 OKLab lightness and below L 0.55 |
+| 9 | Reference | `*.desktop/.phone/.portrait.png` | size equals the logical size (640x360, 794x360, 195x332, or `--logical WxH`) and the image is not a whole-number block enlargement (grid check at scale 1) |
+
+A sheet that passes still needs a critic verdict from its animated preview.
+
+### 4. Preview
+```
+python scripts/assets/preview.py assets/sprites --out-dir assets/sprites/_preview   # GIFs + _contact-sheet.png
+python scripts/assets/preview.py assets/sprites --out-dir assets/sprites/_preview --verify
+```
+Writes `<name>.gif` for every sheet with 2 or more frames (4x nearest-neighbour on night-3, `--bg checker` for a checkerboard) and `_contact-sheet.png` with every sheet's frames. GIF delays are whole hundredths of a second, so the delays alternate and a looping cycle is repeated inside the GIF until the speed is within 0.2% of the JSON `fps`; the repeat count, frames and fps are stored in the GIF comment. `--verify` re-reads each GIF and fails if it is missing, stale (made for other frames or fps), has the wrong loop flag or plays more than 0.5% off the JSON `fps`. Commit the previews with the sheet so critics can open them.
+
+### Tests
+`npm run test:assets` (or `npm test`, which includes it) runs `tests/assets/`: each of the 9 checks has a synthetic bad sheet that breaks exactly one rule and a good one, plus grid detection, background removal, an end-to-end run of a blurred and noisy fake generation, and GIF timing. CI installs the Python packages before `npm test`.
+
+### Sample run
+`python scripts/assets/research/run_samples.py --raw assets/_raw/task-20261129-05 --out progress/evidence/task-20261129-05/samples` runs the four task 05 samples (character strip, item, background strip, UI panel) through process, check and preview and writes before and after images. `research/compare_tools.py` reproduces the open-source tool comparison.

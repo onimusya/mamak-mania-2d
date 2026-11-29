@@ -1,0 +1,20 @@
+
+ RUN  v5.1.2 C:/Projects/Web/mamak-mania-2d/.worktrees/task-20261129-05
+
+ ✓ tests/unit/display.test.ts > logicalSizeFor > uses 640x360 at 16:9 3ms
+ ✓ tests/unit/display.test.ts > logicalSizeFor > extends the width on wide phone screens 1ms
+ ✓ tests/unit/display.test.ts > logicalSizeFor > clamps to 640 for narrow screens and 864 for ultra-wide screens 0ms
+ ✓ tests/unit/display.test.ts > logicalSizeFor > falls back to 640x360 for unusable viewports 0ms
+ ✓ tests/unit/params.test.ts > parseDebugParams > is off by default 2ms
+ ✓ tests/unit/params.test.ts > parseDebugParams > turns on with ?debug=1 or an E2E build 0ms
+ ✓ tests/unit/params.test.ts > parseDebugParams > honours ?seed= only when debug is on 0ms
+ ✓ tests/unit/params.test.ts > parseDebugParams > rejects malformed seeds 1ms
+ ✓ tests/unit/score-ab.test.ts > score-ab.mjs > scores the fixture: 2 of 3 judges preferring ours passes, anything less fails 123ms
+ ✓ tests/unit/score-ab.test.ts > score-ab.mjs > rejects an answers file that does not have exactly 3 judges 107ms
+ ✓ tests/unit/asset-pipeline.test.ts > asset pipeline (scripts/assets, 9 checks, process, preview) > passes the Python unit tests in tests/assets 10826ms
+
+ Test Files  4 passed (4)
+      Tests  11 passed (11)
+   Start at  11:14:12
+   Duration  11.76s (tests 94%, import 6%)
+

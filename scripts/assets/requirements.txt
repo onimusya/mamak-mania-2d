@@ -1,0 +1,5 @@
+# Python packages for scripts/assets (process, check, preview) and tests/assets.
+# Python 3.10 or newer. Install with: pip install -r scripts/assets/requirements.txt
+numpy>=2.0
+Pillow>=10.1
+scipy>=1.13

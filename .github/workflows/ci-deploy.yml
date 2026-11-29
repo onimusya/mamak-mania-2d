@@ -26,6 +26,13 @@ jobs:
         with:
           node-version: 24
           cache: npm
+      # The asset pipeline tests (tests/assets, run inside `npm test`) need Python with numpy, Pillow and scipy.
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: scripts/assets/requirements.txt
+      - run: pip install -r scripts/assets/requirements.txt
       - run: npm ci
       - run: npm run lint
       - run: npm run typecheck

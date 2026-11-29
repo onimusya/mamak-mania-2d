@@ -1,0 +1,18 @@
+{
+    "id":  "sample-ui-panel",
+    "task":  "task-20261129-05",
+    "purpose":  "pipeline sample (research comparison + acceptance run)",
+    "kind":  "UI panel",
+    "logical_size":  "96x64 (9-slice, 6 px corners)",
+    "provider":  "openai",
+    "model":  "gpt-image-2",
+    "parameters":  {
+                       "size":  "1024x1024",
+                       "n":  1,
+                       "quality":  "high"
+                   },
+    "seed":  null,
+    "cli":  "media-gen image generate --provider openai --model gpt-image-2 --size 1024x1024 --quality high --prompt \u003cprompt\u003e --output assets/_raw/task-20261129-05/sample-ui-panel.png --json",
+    "prompt":  "A single game UI panel, centred, a landscape rectangle with a 3:2 ratio filling about 80% of the image width: a maroon panel with a gold songket lattice border (pucuk rebung triangles) and small gold corner studs, a flat plain maroon centre with no text, and a 1-pixel dark outline. Flat front view. The background is one perfectly flat solid magenta (#FF00FF) colour with nothing else on it: no ground line, no shadow, no gradient, no border.\nArt style: polished, cosy indie-game pixel art with a distinct Malaysian identity. The picture is a small game graphic enlarged with nearest-neighbour scaling, so every art pixel is a crisp square block of the same size. No anti-aliasing, no blur, no smooth gradients, no film grain or noise texture, no painterly texture, no 3D rendering, no photorealism. Warm saturated colours; 1-pixel outlines in dark brown or dark navy, never pure black; 3 to 4 shading tones per material with light from the top-left; chunky rounded shapes. Clean flat areas stay clean (no speckle). No text, no letters, no watermark, no signature.",
+    "date":  "2026-11-29"
+}
