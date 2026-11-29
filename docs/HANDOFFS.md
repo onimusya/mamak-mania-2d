@@ -31,3 +31,14 @@ Entry format:
 - Commits: 331649b docs: project plan, spec, design guide, agent rules and task board; ec661f4 docs(task-20261129-02): add .gitattributes to scaffold scope; plus the budget update commit.
 - Biggest remaining gap: nothing is built yet; the art style is unproven until task 04's blind judging and the user's checkpoint.
 - Next: user approves the plan, then tasks 02 (scaffold, repo, CI, Pages) and 04 (style exploration and reference screens) start in parallel, followed by 03.
+
+---
+## 2026-11-29 · task-20261129-02 · Project scaffold, GitHub repo, CI and Pages deploy
+- Status: done
+- Builder: wf-coder (claude-sonnet-5.5), first run and the Pages fix (added a `master` deployment branch policy to the `github-pages` environment through the GitHub API, commit 1882f17)
+- Critic: wf-code-reviewer (gpt-5.6-terra) PASS on origin/master 1882f17. An earlier critic run stopped on a model usage limit and gave no verdict. An intermediate critic pass found the Pages deploy failing, which led to the fix. Judges: n/a
+- What was done: Phaser 4.2.1 + Vite 8 + TypeScript 6 strict scaffold, Boot scene with logical-size scaling, `?debug=1` hook, Vitest and Playwright (7 projects), lint rule forbidding Phaser in `src/sim/`, CI and Pages workflow with least-privilege permissions, public repo `onimusya/mamak-mania-2d`, asset-loading decision.
+- Evidence: progress/evidence/task-20261129-02/ (`final-*` files from the critic). Actions run https://github.com/onimusya/mamak-mania-2d/actions/runs/46208344788 (success). Pages: https://onimusya.github.io/mamak-mania-2d/
+- Commits: 8faa224 feat: project scaffold; d34a665 docs: builder report; d812322 docs: re-enable pushes; 1882f17 fix: allow master in github-pages environment
+- Biggest remaining gap: none for this task.
+- Next: task 03 (progress page and critic tooling).

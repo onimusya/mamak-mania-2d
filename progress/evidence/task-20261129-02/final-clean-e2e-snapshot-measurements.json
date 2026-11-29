@@ -1,0 +1,159 @@
+{
+  "stats": {
+    "startTime": "2026-11-29T00:53:30.607Z",
+    "duration": 14190.319,
+    "expected": 14,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "rows": [
+    {
+      "project": "desktop-1080",
+      "status": "passed",
+      "durationMs": 2146,
+      "snapshot": {
+        "commit": "1882f179ddcba868690e5665b874f979273a7436",
+        "seed": 42,
+        "scene": "Boot",
+        "logical": {
+          "width": 640,
+          "height": 360
+        },
+        "canvas": {
+          "width": 640,
+          "height": 360,
+          "cssWidth": 1920,
+          "cssHeight": 1080
+        }
+      },
+      "errors": []
+    },
+    {
+      "project": "desktop-720-chromium",
+      "status": "passed",
+      "durationMs": 2329,
+      "snapshot": {
+        "commit": "1882f179ddcba868690e5665b874f979273a7436",
+        "seed": 42,
+        "scene": "Boot",
+        "logical": {
+          "width": 640,
+          "height": 360
+        },
+        "canvas": {
+          "width": 640,
+          "height": 360,
+          "cssWidth": 1280,
+          "cssHeight": 720
+        }
+      },
+      "errors": []
+    },
+    {
+      "project": "desktop-720-firefox",
+      "status": "passed",
+      "durationMs": 5244,
+      "snapshot": {
+        "commit": "1882f179ddcba868690e5665b874f979273a7436",
+        "seed": 42,
+        "scene": "Boot",
+        "logical": {
+          "width": 640,
+          "height": 360
+        },
+        "canvas": {
+          "width": 640,
+          "height": 360,
+          "cssWidth": 1280,
+          "cssHeight": 720
+        }
+      },
+      "errors": []
+    },
+    {
+      "project": "desktop-720-webkit",
+      "status": "passed",
+      "durationMs": 2461,
+      "snapshot": {
+        "commit": "1882f179ddcba868690e5665b874f979273a7436",
+        "seed": 42,
+        "scene": "Boot",
+        "logical": {
+          "width": 640,
+          "height": 360
+        },
+        "canvas": {
+          "width": 640,
+          "height": 360,
+          "cssWidth": 1280,
+          "cssHeight": 720
+        }
+      },
+      "errors": []
+    },
+    {
+      "project": "iphone-14-landscape",
+      "status": "passed",
+      "durationMs": 2374,
+      "snapshot": {
+        "commit": "1882f179ddcba868690e5665b874f979273a7436",
+        "seed": 42,
+        "scene": "Boot",
+        "logical": {
+          "width": 794,
+          "height": 360
+        },
+        "canvas": {
+          "width": 794,
+          "height": 360,
+          "cssWidth": 749.875,
+          "cssHeight": 340
+        }
+      },
+      "errors": []
+    },
+    {
+      "project": "pixel-7-landscape",
+      "status": "passed",
+      "durationMs": 1319,
+      "snapshot": {
+        "commit": "1882f179ddcba868690e5665b874f979273a7436",
+        "seed": 42,
+        "scene": "Boot",
+        "logical": {
+          "width": 863,
+          "height": 360
+        },
+        "canvas": {
+          "width": 863,
+          "height": 360,
+          "cssWidth": 863,
+          "cssHeight": 360
+        }
+      },
+      "errors": []
+    },
+    {
+      "project": "iphone-14-portrait",
+      "status": "passed",
+      "durationMs": 2300,
+      "snapshot": {
+        "commit": "1882f179ddcba868690e5665b874f979273a7436",
+        "seed": 42,
+        "scene": "Boot",
+        "logical": {
+          "width": 640,
+          "height": 360
+        },
+        "canvas": {
+          "width": 640,
+          "height": 360,
+          "cssWidth": 390,
+          "cssHeight": 219.375
+        }
+      },
+      "errors": []
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "url": "https://onimusya.github.io/mamak-mania-2d/?debug=1&seed=20261129",
+  "expectedCommit": "1882f179ddcba868690e5665b874f979273a7436",
+  "results": [
+    {
+      "name": "desktop-720",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "deviceScaleFactor": 1
+      },
+      "responseStatus": 200,
+      "observation": {
+        "title": "Mamak Mania",
+        "metaCommit": "1882f179ddcba868690e5665b874f979273a7436",
+        "hook": {
+          "ready": true,
+          "commit": "1882f179ddcba868690e5665b874f979273a7436",
+          "seed": 20261129,
+          "snapshot": {
+            "commit": "1882f179ddcba868690e5665b874f979273a7436",
+            "seed": 20261129,
+            "scene": "Boot",
+            "logical": {
+              "width": 640,
+              "height": 360
+            },
+            "canvas": {
+              "width": 640,
+              "height": 360,
+              "cssWidth": 1280,
+              "cssHeight": 720
+            }
+          },
+          "frameStats": {
+            "frame": 20,
+            "fps": 60,
+            "delta": 16.640000000000008
+          }
+        },
+        "canvas": {
+          "width": 640,
+          "height": 360,
+          "cssWidth": 1280,
+          "cssHeight": 720,
+          "imageRendering": "pixelated"
+        }
+      },
+      "consoleProblems": [
+        {
+          "type": "warning",
+          "text": "[.WebGL-0xe0c00608800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+        },
+        {
+          "type": "warning",
+          "text": "[.WebGL-0xe0c00608800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+        },
+        {
+          "type": "warning",
+          "text": "[.WebGL-0xe0c00608800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+        },
+        {
+          "type": "warning",
+          "text": "[.WebGL-0xe0c00608800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "name": "desktop-1080",
+      "viewport": {
+        "width": 1920,
+        "height": 1080,
+        "deviceScaleFactor": 1
+      },
+      "responseStatus": 200,
+      "observation": {
+        "title": "Mamak Mania",
+        "metaCommit": "1882f179ddcba868690e5665b874f979273a7436",
+        "hook": {
+          "ready": true,
+          "commit": "1882f179ddcba868690e5665b874f979273a7436",
+          "seed": 20261129,
+          "snapshot": {
+            "commit": "1882f179ddcba868690e5665b874f979273a7436",
+            "seed": 20261129,
+            "scene": "Boot",
+            "logical": {
+              "width": 640,
+              "height": 360
+            },
+            "canvas": {
+              "width": 640,
+              "height": 360,
+              "cssWidth": 1920,
+              "cssHeight": 1080
+            }
+          },
+          "frameStats": {
+            "frame": 40,
+            "fps": 60,
+            "delta": 16.64666666666664
+          }
+        },
+        "canvas": {
+          "width": 640,
+          "height": 360,
+          "cssWidth": 1920,
+          "cssHeight": 1080,
+          "imageRendering": "pixelated"
+        }
+      },
+      "consoleProblems": [],
+      "pageErrors": []
+    },
+    {
+      "name": "iphone-14-landscape",
+      "viewport": {
+        "width": 750,
+        "height": 340,
+        "deviceScaleFactor": 3
+      },
+      "responseStatus": 200,
+      "observation": {
+        "title": "Mamak Mania",
+        "metaCommit": "1882f179ddcba868690e5665b874f979273a7436",
+        "hook": {
+          "ready": true,
+          "commit": "1882f179ddcba868690e5665b874f979273a7436",
+          "seed": 20261129,
+          "snapshot": {
+            "commit": "1882f179ddcba868690e5665b874f979273a7436",
+            "seed": 20261129,
+            "scene": "Boot",
+            "logical": {
+              "width": 794,
+              "height": 360
+            },
+            "canvas": {
+              "width": 794,
+              "height": 360,
+              "cssWidth": 749.875,
+              "cssHeight": 340
+            }
+          },
+          "frameStats": {
+            "frame": 41,
+            "fps": 60,
+            "delta": 16.639999999999997
+          }
+        },
+        "canvas": {
+          "width": 794,
+          "height": 360,
+          "cssWidth": 749.875,
+          "cssHeight": 340,
+          "imageRendering": "pixelated"
+        }
+      },
+      "consoleProblems": [],
+      "pageErrors": []
+    },
+    {
+      "name": "pixel-7-landscape",
+      "viewport": {
+        "width": 863,
+        "height": 360,
+        "deviceScaleFactor": 2.625
+      },
+      "responseStatus": 200,
+      "observation": {
+        "title": "Mamak Mania",
+        "metaCommit": "1882f179ddcba868690e5665b874f979273a7436",
+        "hook": {
+          "ready": true,
+          "commit": "1882f179ddcba868690e5665b874f979273a7436",
+          "seed": 20261129,
+          "snapshot": {
+            "commit": "1882f179ddcba868690e5665b874f979273a7436",
+            "seed": 20261129,
+            "scene": "Boot",
+            "logical": {
+              "width": 863,
+              "height": 360
+            },
+            "canvas": {
+              "width": 863,
+              "height": 360,
+              "cssWidth": 863,
+              "cssHeight": 360
+            }
+          },
+          "frameStats": {
+            "frame": 40,
+            "fps": 60,
+            "delta": 16.640000000000008
+          }
+        },
+        "canvas": {
+          "width": 863,
+          "height": 360,
+          "cssWidth": 863,
+          "cssHeight": 360,
+          "imageRendering": "pixelated"
+        }
+      },
+      "consoleProblems": [],
+      "pageErrors": []
+    }
+  ],
+  "noDebug": {
+    "responseStatus": 200,
+    "hookType": "undefined"
+  }
+}
