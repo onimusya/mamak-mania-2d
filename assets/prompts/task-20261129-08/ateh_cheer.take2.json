@@ -1,0 +1,17 @@
+{
+  "id": "ateh_cheer.take2",
+  "task": "task-20261129-08",
+  "kind": "image edit",
+  "provider": "openai",
+  "model": "gpt-image-2",
+  "parameters": {
+    "size": "1536x1024",
+    "n": 1
+  },
+  "seed": null,
+  "output": "assets\\_raw\\task-20261129-08\\ateh_cheer.take2.png",
+  "prompt": "",
+  "notes": "ateh_cheer chunk, take 2 (fix: rolled-sleeve shirt, was sleeveless), 4 frames",
+  "date": "2026-11-29",
+  "input_image": "assets\\_raw\\task-20261129-08\\boards\\ateh_cheer.take2.png"
+}
