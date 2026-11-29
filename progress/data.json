@@ -255,8 +255,8 @@
       "id": "task-20261129-05",
       "number": 5,
       "title": "Pixel-art cleanup pipeline and sheet checker",
-      "folder": "pending",
-      "statusField": "pending",
+      "folder": "done",
+      "statusField": "done",
       "statusMatchesFolder": true,
       "phase": "1 Foundation",
       "builder": "wf-coder",
@@ -265,9 +265,9 @@
       "dependsOn": "task-20261129-02, task-20261129-04 (style chosen)",
       "budget": "$3",
       "created": "2026-11-29",
-      "started": "",
-      "finished": "",
-      "file": "docs/tasks/pending/task-20261129-05.md"
+      "started": "2026-11-29",
+      "finished": "2026-11-29",
+      "file": "docs/tasks/done/task-20261129-05.md"
     },
     {
       "id": "task-20261129-06",
@@ -667,13 +667,917 @@
     }
   ],
   "taskCounts": {
-    "pending": 23,
+    "pending": 22,
     "in-progress": 0,
     "testing": 0,
-    "done": 4,
+    "done": 5,
     "failed": 0
   },
   "screenshots": [
+    {
+      "file": "evidence/task-20261129-05/critic/current/nonfinite/item_nonfinite.png",
+      "task": "task-20261129-05",
+      "screen": "critic-current-nonfinite-item-nonfinite",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-current-nonfinite-item-nonfinite from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/current/nonfinite/preview/_contact-sheet.png",
+      "task": "task-20261129-05",
+      "screen": "critic-current-nonfinite-preview-contact-sheet",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-current-nonfinite-preview-contact-sheet from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/current/nonfinite-two/item_nonfinite_two.png",
+      "task": "task-20261129-05",
+      "screen": "critic-current-nonfinite-two-item-nonfinite-two",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-current-nonfinite-two-item-nonfinite-two from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/current/nonfinite-two/preview/_contact-sheet.png",
+      "task": "task-20261129-05",
+      "screen": "critic-current-nonfinite-two-preview-contact-sheet",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-current-nonfinite-two-preview-contact-sheet from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/current/nonfinite-valid/item_nonfinite_valid.png",
+      "task": "task-20261129-05",
+      "screen": "critic-current-nonfinite-valid-item-nonfinite-valid",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-current-nonfinite-valid-item-nonfinite-valid from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/current/nonfinite-valid/preview/_contact-sheet.png",
+      "task": "task-20261129-05",
+      "screen": "critic-current-nonfinite-valid-preview-contact-sheet",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-current-nonfinite-valid-preview-contact-sheet from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/current/own-synthetic/characters/case1.png",
+      "task": "task-20261129-05",
+      "screen": "critic-current-own-synthetic-characters-case1",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-current-own-synthetic-characters-case1 from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/current/own-synthetic/characters/case2.png",
+      "task": "task-20261129-05",
+      "screen": "critic-current-own-synthetic-characters-case2",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-current-own-synthetic-characters-case2 from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/current/own-synthetic/characters/case3.png",
+      "task": "task-20261129-05",
+      "screen": "critic-current-own-synthetic-characters-case3",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-current-own-synthetic-characters-case3 from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/current/own-synthetic/characters/case4.png",
+      "task": "task-20261129-05",
+      "screen": "critic-current-own-synthetic-characters-case4",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-current-own-synthetic-characters-case4 from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/current/own-synthetic/characters/case5.png",
+      "task": "task-20261129-05",
+      "screen": "critic-current-own-synthetic-characters-case5",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-current-own-synthetic-characters-case5 from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/current/own-synthetic/characters/case6.png",
+      "task": "task-20261129-05",
+      "screen": "critic-current-own-synthetic-characters-case6",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-current-own-synthetic-characters-case6 from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/current/own-synthetic/characters/case7.png",
+      "task": "task-20261129-05",
+      "screen": "critic-current-own-synthetic-characters-case7",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-current-own-synthetic-characters-case7 from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/current/own-synthetic/characters/case8.png",
+      "task": "task-20261129-05",
+      "screen": "critic-current-own-synthetic-characters-case8",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-current-own-synthetic-characters-case8 from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/current/own-synthetic/characters/own_good.png",
+      "task": "task-20261129-05",
+      "screen": "critic-current-own-synthetic-characters-own-good",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-current-own-synthetic-characters-own-good from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/current/own-synthetic/reference/R99-own.desktop.png",
+      "task": "task-20261129-05",
+      "screen": "critic-current-own-synthetic-reference-r99-own-desktop",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-current-own-synthetic-reference-r99-own-desktop from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/current/samples/backgrounds/bg_mamak_strip.png",
+      "task": "task-20261129-05",
+      "screen": "critic-current-samples-backgrounds-bg-mamak-strip",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-current-samples-backgrounds-bg-mamak-strip from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/current/samples/before-after-ali_run.png",
+      "task": "task-20261129-05",
+      "screen": "critic-current-samples-before-after-ali-run",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-current-samples-before-after-ali-run from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/current/samples/before-after-bg_mamak_strip.png",
+      "task": "task-20261129-05",
+      "screen": "critic-current-samples-before-after-bg-mamak-strip",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-current-samples-before-after-bg-mamak-strip from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/current/samples/before-after-item_roti_canai.png",
+      "task": "task-20261129-05",
+      "screen": "critic-current-samples-before-after-item-roti-canai",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-current-samples-before-after-item-roti-canai from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/current/samples/before-after-ui_panel_songket.png",
+      "task": "task-20261129-05",
+      "screen": "critic-current-samples-before-after-ui-panel-songket",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-current-samples-before-after-ui-panel-songket from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/current/samples/sprites/characters/ali_run.png",
+      "task": "task-20261129-05",
+      "screen": "critic-current-samples-sprites-characters-ali-run",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-current-samples-sprites-characters-ali-run from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/current/samples/sprites/items/item_roti_canai.png",
+      "task": "task-20261129-05",
+      "screen": "critic-current-samples-sprites-items-item-roti-canai",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-current-samples-sprites-items-item-roti-canai from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/current/samples/sprites/_preview/ali_run.gif",
+      "task": "task-20261129-05",
+      "screen": "critic-current-samples-sprites-preview-ali-run",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-current-samples-sprites-preview-ali-run from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/current/samples/sprites/_preview/_contact-sheet.png",
+      "task": "task-20261129-05",
+      "screen": "critic-current-samples-sprites-preview-contact-sheet",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-current-samples-sprites-preview-contact-sheet from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/current/samples/ui/ui_panel_songket.png",
+      "task": "task-20261129-05",
+      "screen": "critic-current-samples-ui-ui-panel-songket",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-current-samples-ui-ui-panel-songket from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/invalid-fps/item_invalid_fps.png",
+      "task": "task-20261129-05",
+      "screen": "critic-invalid-fps-item-invalid-fps",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-invalid-fps-item-invalid-fps from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/final/regressions/check-nonfinite/item_nonfinite.png",
+      "task": "task-20261129-05",
+      "screen": "critic-regressions-check-nonfinite-item-nonfinite",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-regressions-check-nonfinite-item-nonfinite from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/final/samples/backgrounds/bg_mamak_strip.png",
+      "task": "task-20261129-05",
+      "screen": "critic-samples-backgrounds-bg-mamak-strip",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-samples-backgrounds-bg-mamak-strip from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/samples/backgrounds/bg_mamak_strip.png",
+      "task": "task-20261129-05",
+      "screen": "critic-samples-backgrounds-bg-mamak-strip",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-samples-backgrounds-bg-mamak-strip from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/final/samples/before-after-ali_run.png",
+      "task": "task-20261129-05",
+      "screen": "critic-samples-before-after-ali-run",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-samples-before-after-ali-run from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/samples/before-after-ali_run.png",
+      "task": "task-20261129-05",
+      "screen": "critic-samples-before-after-ali-run",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-samples-before-after-ali-run from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/final/samples/before-after-bg_mamak_strip.png",
+      "task": "task-20261129-05",
+      "screen": "critic-samples-before-after-bg-mamak-strip",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-samples-before-after-bg-mamak-strip from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/samples/before-after-bg_mamak_strip.png",
+      "task": "task-20261129-05",
+      "screen": "critic-samples-before-after-bg-mamak-strip",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-samples-before-after-bg-mamak-strip from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/final/samples/before-after-item_roti_canai.png",
+      "task": "task-20261129-05",
+      "screen": "critic-samples-before-after-item-roti-canai",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-samples-before-after-item-roti-canai from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/samples/before-after-item_roti_canai.png",
+      "task": "task-20261129-05",
+      "screen": "critic-samples-before-after-item-roti-canai",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-samples-before-after-item-roti-canai from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/final/samples/before-after-ui_panel_songket.png",
+      "task": "task-20261129-05",
+      "screen": "critic-samples-before-after-ui-panel-songket",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-samples-before-after-ui-panel-songket from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/samples/before-after-ui_panel_songket.png",
+      "task": "task-20261129-05",
+      "screen": "critic-samples-before-after-ui-panel-songket",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-samples-before-after-ui-panel-songket from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/final/samples/sprites/characters/ali_run.png",
+      "task": "task-20261129-05",
+      "screen": "critic-samples-sprites-characters-ali-run",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-samples-sprites-characters-ali-run from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/samples/sprites/characters/ali_run.png",
+      "task": "task-20261129-05",
+      "screen": "critic-samples-sprites-characters-ali-run",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-samples-sprites-characters-ali-run from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/final/samples/sprites/items/item_roti_canai.png",
+      "task": "task-20261129-05",
+      "screen": "critic-samples-sprites-items-item-roti-canai",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-samples-sprites-items-item-roti-canai from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/samples/sprites/items/item_roti_canai.png",
+      "task": "task-20261129-05",
+      "screen": "critic-samples-sprites-items-item-roti-canai",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-samples-sprites-items-item-roti-canai from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/final/samples/sprites/_preview/ali_run.gif",
+      "task": "task-20261129-05",
+      "screen": "critic-samples-sprites-preview-ali-run",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-samples-sprites-preview-ali-run from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/samples/sprites/_preview/ali_run.gif",
+      "task": "task-20261129-05",
+      "screen": "critic-samples-sprites-preview-ali-run",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-samples-sprites-preview-ali-run from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/final/samples/sprites/_preview/_contact-sheet.png",
+      "task": "task-20261129-05",
+      "screen": "critic-samples-sprites-preview-contact-sheet",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-samples-sprites-preview-contact-sheet from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/samples/sprites/_preview/_contact-sheet.png",
+      "task": "task-20261129-05",
+      "screen": "critic-samples-sprites-preview-contact-sheet",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-samples-sprites-preview-contact-sheet from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/final/samples/ui/ui_panel_songket.png",
+      "task": "task-20261129-05",
+      "screen": "critic-samples-ui-ui-panel-songket",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-samples-ui-ui-panel-songket from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/samples/ui/ui_panel_songket.png",
+      "task": "task-20261129-05",
+      "screen": "critic-samples-ui-ui-panel-songket",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-samples-ui-ui-panel-songket from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/final/synthetic/characters/critic_alpha_run.png",
+      "task": "task-20261129-05",
+      "screen": "critic-synthetic-characters-critic-alpha-run",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-synthetic-characters-critic-alpha-run from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/final/synthetic/characters/critic_baseline_run.png",
+      "task": "task-20261129-05",
+      "screen": "critic-synthetic-characters-critic-baseline-run",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-synthetic-characters-critic-baseline-run from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/final/synthetic/characters/critic_colours_run.png",
+      "task": "task-20261129-05",
+      "screen": "critic-synthetic-characters-critic-colours-run",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-synthetic-characters-critic-colours-run from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/final/synthetic/characters/critic_good_run.png",
+      "task": "task-20261129-05",
+      "screen": "critic-synthetic-characters-critic-good-run",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-synthetic-characters-critic-good-run from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/final/synthetic/characters/critic_height_run.png",
+      "task": "task-20261129-05",
+      "screen": "critic-synthetic-characters-critic-height-run",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-synthetic-characters-critic-height-run from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/final/synthetic/characters/critic_outline_run.png",
+      "task": "task-20261129-05",
+      "screen": "critic-synthetic-characters-critic-outline-run",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-synthetic-characters-critic-outline-run from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/final/synthetic/characters/critic_palette_run.png",
+      "task": "task-20261129-05",
+      "screen": "critic-synthetic-characters-critic-palette-run",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-synthetic-characters-critic-palette-run from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/final/synthetic/characters/critic_size_run.png",
+      "task": "task-20261129-05",
+      "screen": "critic-synthetic-characters-critic-size-run",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-synthetic-characters-critic-size-run from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/final/synthetic/characters/critic_stray_run.png",
+      "task": "task-20261129-05",
+      "screen": "critic-synthetic-characters-critic-stray-run",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-synthetic-characters-critic-stray-run from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/synthetic/critic_alpha_run.png",
+      "task": "task-20261129-05",
+      "screen": "critic-synthetic-critic-alpha-run",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-synthetic-critic-alpha-run from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/synthetic/critic_baseline_run.png",
+      "task": "task-20261129-05",
+      "screen": "critic-synthetic-critic-baseline-run",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-synthetic-critic-baseline-run from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/synthetic/critic_good_run.png",
+      "task": "task-20261129-05",
+      "screen": "critic-synthetic-critic-good-run",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-synthetic-critic-good-run from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/synthetic/critic_height_run.png",
+      "task": "task-20261129-05",
+      "screen": "critic-synthetic-critic-height-run",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-synthetic-critic-height-run from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/synthetic/critic_palette_run.png",
+      "task": "task-20261129-05",
+      "screen": "critic-synthetic-critic-palette-run",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-synthetic-critic-palette-run from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/synthetic/critic_size_run.png",
+      "task": "task-20261129-05",
+      "screen": "critic-synthetic-critic-size-run",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-synthetic-critic-size-run from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/synthetic/critic_stray_run.png",
+      "task": "task-20261129-05",
+      "screen": "critic-synthetic-critic-stray-run",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-synthetic-critic-stray-run from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/synthetic/item_critic_colours.png",
+      "task": "task-20261129-05",
+      "screen": "critic-synthetic-item-critic-colours",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-synthetic-item-critic-colours from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/synthetic/item_critic_outline.png",
+      "task": "task-20261129-05",
+      "screen": "critic-synthetic-item-critic-outline",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-synthetic-item-critic-outline from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/synthetic/R99-critic.desktop.png",
+      "task": "task-20261129-05",
+      "screen": "critic-synthetic-r99-critic-desktop",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-synthetic-r99-critic-desktop from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/final/synthetic/reference/R99-critic.desktop.png",
+      "task": "task-20261129-05",
+      "screen": "critic-synthetic-reference-r99-critic-desktop",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-synthetic-reference-r99-critic-desktop from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/synthetic2/characters/critic_alpha_run.png",
+      "task": "task-20261129-05",
+      "screen": "critic-synthetic2-characters-critic-alpha-run",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-synthetic2-characters-critic-alpha-run from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/synthetic2/characters/critic_baseline_run.png",
+      "task": "task-20261129-05",
+      "screen": "critic-synthetic2-characters-critic-baseline-run",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-synthetic2-characters-critic-baseline-run from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/synthetic2/characters/critic_good_run.png",
+      "task": "task-20261129-05",
+      "screen": "critic-synthetic2-characters-critic-good-run",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-synthetic2-characters-critic-good-run from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/synthetic2/characters/critic_height_run.png",
+      "task": "task-20261129-05",
+      "screen": "critic-synthetic2-characters-critic-height-run",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-synthetic2-characters-critic-height-run from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/synthetic2/characters/critic_palette_run.png",
+      "task": "task-20261129-05",
+      "screen": "critic-synthetic2-characters-critic-palette-run",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-synthetic2-characters-critic-palette-run from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/synthetic2/characters/critic_size_run.png",
+      "task": "task-20261129-05",
+      "screen": "critic-synthetic2-characters-critic-size-run",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-synthetic2-characters-critic-size-run from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/synthetic2/characters/critic_stray_run.png",
+      "task": "task-20261129-05",
+      "screen": "critic-synthetic2-characters-critic-stray-run",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-synthetic2-characters-critic-stray-run from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/synthetic2/items/item_critic_colours.png",
+      "task": "task-20261129-05",
+      "screen": "critic-synthetic2-items-item-critic-colours",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-synthetic2-items-item-critic-colours from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/synthetic2/items/item_critic_outline.png",
+      "task": "task-20261129-05",
+      "screen": "critic-synthetic2-items-item-critic-outline",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-synthetic2-items-item-critic-outline from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/synthetic2/reference/R99-critic.desktop.png",
+      "task": "task-20261129-05",
+      "screen": "critic-synthetic2-reference-r99-critic-desktop",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-synthetic2-reference-r99-critic-desktop from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/critic/synthetic3/characters/critic_height_run.png",
+      "task": "task-20261129-05",
+      "screen": "critic-synthetic3-characters-critic-height-run",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-synthetic3-characters-critic-height-run from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/research/compare-sample-background-strip.png",
+      "task": "task-20261129-05",
+      "screen": "research-compare-sample-background-strip",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of research-compare-sample-background-strip from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/research/compare-sample-character-strip.png",
+      "task": "task-20261129-05",
+      "screen": "research-compare-sample-character-strip",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of research-compare-sample-character-strip from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/research/compare-sample-item.png",
+      "task": "task-20261129-05",
+      "screen": "research-compare-sample-item",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of research-compare-sample-item from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/research/compare-sample-ui-panel.png",
+      "task": "task-20261129-05",
+      "screen": "research-compare-sample-ui-panel",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of research-compare-sample-ui-panel from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/research/ours/sample-background-strip.png",
+      "task": "task-20261129-05",
+      "screen": "research-ours-sample-background-strip",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of research-ours-sample-background-strip from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/research/ours/sample-character-strip.png",
+      "task": "task-20261129-05",
+      "screen": "research-ours-sample-character-strip",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of research-ours-sample-character-strip from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/research/ours/sample-item.png",
+      "task": "task-20261129-05",
+      "screen": "research-ours-sample-item",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of research-ours-sample-item from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/research/ours/sample-ui-panel.png",
+      "task": "task-20261129-05",
+      "screen": "research-ours-sample-ui-panel",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of research-ours-sample-ui-panel from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/research/perfectPixel/sample-background-strip.png",
+      "task": "task-20261129-05",
+      "screen": "research-perfectpixel-sample-background-strip",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of research-perfectpixel-sample-background-strip from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/research/perfectPixel/sample-character-strip.png",
+      "task": "task-20261129-05",
+      "screen": "research-perfectpixel-sample-character-strip",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of research-perfectpixel-sample-character-strip from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/research/perfectPixel/sample-item.png",
+      "task": "task-20261129-05",
+      "screen": "research-perfectpixel-sample-item",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of research-perfectpixel-sample-item from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/research/perfectPixel/sample-ui-panel.png",
+      "task": "task-20261129-05",
+      "screen": "research-perfectpixel-sample-ui-panel",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of research-perfectpixel-sample-ui-panel from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/research/pixel-perfect/sample-background-strip.png",
+      "task": "task-20261129-05",
+      "screen": "research-pixel-perfect-sample-background-strip",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of research-pixel-perfect-sample-background-strip from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/research/pixel-perfect/sample-character-strip.png",
+      "task": "task-20261129-05",
+      "screen": "research-pixel-perfect-sample-character-strip",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of research-pixel-perfect-sample-character-strip from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/research/pixel-perfect/sample-item.png",
+      "task": "task-20261129-05",
+      "screen": "research-pixel-perfect-sample-item",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of research-pixel-perfect-sample-item from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/research/pixel-perfect/sample-ui-panel.png",
+      "task": "task-20261129-05",
+      "screen": "research-pixel-perfect-sample-ui-panel",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of research-pixel-perfect-sample-ui-panel from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/research/pixelwright/sample-background-strip.png",
+      "task": "task-20261129-05",
+      "screen": "research-pixelwright-sample-background-strip",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of research-pixelwright-sample-background-strip from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/research/pixelwright/sample-character-strip.png",
+      "task": "task-20261129-05",
+      "screen": "research-pixelwright-sample-character-strip",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of research-pixelwright-sample-character-strip from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/research/pixelwright/sample-item.png",
+      "task": "task-20261129-05",
+      "screen": "research-pixelwright-sample-item",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of research-pixelwright-sample-item from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/research/pixelwright/sample-ui-panel.png",
+      "task": "task-20261129-05",
+      "screen": "research-pixelwright-sample-ui-panel",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of research-pixelwright-sample-ui-panel from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/research/proper-pixel-art/sample-background-strip.png",
+      "task": "task-20261129-05",
+      "screen": "research-proper-pixel-art-sample-background-strip",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of research-proper-pixel-art-sample-background-strip from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/research/proper-pixel-art/sample-character-strip.png",
+      "task": "task-20261129-05",
+      "screen": "research-proper-pixel-art-sample-character-strip",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of research-proper-pixel-art-sample-character-strip from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/research/proper-pixel-art/sample-item.png",
+      "task": "task-20261129-05",
+      "screen": "research-proper-pixel-art-sample-item",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of research-proper-pixel-art-sample-item from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/research/proper-pixel-art/sample-ui-panel.png",
+      "task": "task-20261129-05",
+      "screen": "research-proper-pixel-art-sample-ui-panel",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of research-proper-pixel-art-sample-ui-panel from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/samples/backgrounds/bg_mamak_strip.png",
+      "task": "task-20261129-05",
+      "screen": "samples-backgrounds-bg-mamak-strip",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of samples-backgrounds-bg-mamak-strip from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/samples/before-after-ali_run.png",
+      "task": "task-20261129-05",
+      "screen": "samples-before-after-ali-run",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of samples-before-after-ali-run from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/samples/before-after-bg_mamak_strip.png",
+      "task": "task-20261129-05",
+      "screen": "samples-before-after-bg-mamak-strip",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of samples-before-after-bg-mamak-strip from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/samples/before-after-item_roti_canai.png",
+      "task": "task-20261129-05",
+      "screen": "samples-before-after-item-roti-canai",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of samples-before-after-item-roti-canai from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/samples/before-after-ui_panel_songket.png",
+      "task": "task-20261129-05",
+      "screen": "samples-before-after-ui-panel-songket",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of samples-before-after-ui-panel-songket from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/samples/sprites/characters/ali_run.png",
+      "task": "task-20261129-05",
+      "screen": "samples-sprites-characters-ali-run",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of samples-sprites-characters-ali-run from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/samples/sprites/items/item_roti_canai.png",
+      "task": "task-20261129-05",
+      "screen": "samples-sprites-items-item-roti-canai",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of samples-sprites-items-item-roti-canai from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/samples/sprites/_preview/ali_run.gif",
+      "task": "task-20261129-05",
+      "screen": "samples-sprites-preview-ali-run",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of samples-sprites-preview-ali-run from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/samples/sprites/_preview/_contact-sheet.png",
+      "task": "task-20261129-05",
+      "screen": "samples-sprites-preview-contact-sheet",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of samples-sprites-preview-contact-sheet from task-20261129-05"
+    },
+    {
+      "file": "evidence/task-20261129-05/samples/ui/ui_panel_songket.png",
+      "task": "task-20261129-05",
+      "screen": "samples-ui-ui-panel-songket",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of samples-ui-ui-panel-songket from task-20261129-05"
+    },
     {
       "file": "evidence/task-20261129-04/critic-round4/contact-sheet-r4.webp",
       "task": "task-20261129-04",
@@ -1053,6 +1957,36 @@
   ],
   "verdicts": [
     {
+      "task": "task-20261129-05",
+      "critic": "wf-code-reviewer, gpt-5.6-terra, fresh context",
+      "result": "PASS",
+      "gap": "Fine, grid-free source art remains lossy when reduced to game resolution; later asset tasks should prompt for chunkier source pixels and judge their previews, as the research document already directs.",
+      "commit": "",
+      "evidence": "evidence/task-20261129-05/critic/final/license-verification.txt",
+      "source": "docs/tasks/task-20261129-05",
+      "attempt": 3
+    },
+    {
+      "task": "task-20261129-05",
+      "critic": "wf-code-reviewer, gpt-5.6-terra, fresh context",
+      "result": "FAIL",
+      "gap": "check certifies sheets with non-finite frame-rate metadata that preview cannot render.",
+      "commit": "",
+      "evidence": "evidence/task-20261129-05/critic/current/license-verification.txt",
+      "source": "docs/tasks/task-20261129-05",
+      "attempt": 2
+    },
+    {
+      "task": "task-20261129-05",
+      "critic": "wf-code-reviewer, gpt-5.6-terra, fresh context",
+      "result": "FAIL",
+      "gap": "process can report success while producing a sheet that its own required checker rejects for invalid FPS.",
+      "commit": "",
+      "evidence": "evidence/task-20261129-05/critic/license-verification.txt",
+      "source": "docs/tasks/task-20261129-05",
+      "attempt": 1
+    },
+    {
       "task": "task-20261129-04",
       "critic": "wf-code-reviewer, model gpt-5.6-terra, fresh context, round 4, reviewed d513f29",
       "result": "PASS",
@@ -1104,6 +2038,14 @@
     }
   ],
   "tests": [
+    {
+      "kind": "unit",
+      "label": "Vitest (unit-tests.txt)",
+      "result": "Tests: 11 passed, 0 failed. Files: 4 passed, 0 failed. Duration 11.76s",
+      "task": "task-20261129-05",
+      "file": "evidence/task-20261129-05/unit-tests.txt",
+      "source": "evidence"
+    },
     {
       "kind": "e2e",
       "label": "Playwright (e2e-results.json)",
@@ -1171,6 +2113,11 @@
   ],
   "blockers": [],
   "nextGaps": [
+    {
+      "task": "task-20261129-05",
+      "text": "Fine, grid-free source art remains lossy when reduced to game resolution; later asset tasks should prompt for chunkier source pixels and judge their previews, as the research document already directs.",
+      "source": "verdict PASS"
+    },
     {
       "task": "task-20261129-04",
       "text": "No blocker remains for the reference-screen task. Later implementation tasks still need to turn these references into live screens and run the required real-output blind A/B checks.",
@@ -1653,7 +2600,7 @@
       },
       {
         "name": "critic-round4/ledger-summary-r4.json",
-        "bytes": 368
+        "bytes": 353
       },
       {
         "name": "critic-round4/ledger-summary-r4.txt",
@@ -1661,15 +2608,15 @@
       },
       {
         "name": "critic-round4/prompt-ledger-audit-r4.json",
-        "bytes": 2058
+        "bytes": 2013
       },
       {
         "name": "critic-round4/r05-fix-boundary-r4.json",
-        "bytes": 299
+        "bytes": 281
       },
       {
         "name": "critic-round4/reference-inventory-r4.json",
-        "bytes": 5228
+        "bytes": 4935
       },
       {
         "name": "critic-round4/round3-fixes-r4.webp",
@@ -1822,6 +2769,1244 @@
       {
         "name": "style-judging/style-key.json",
         "bytes": 9524
+      }
+    ],
+    "task-20261129-05": [
+      {
+        "name": "asset-unittest-verbose.txt",
+        "bytes": 6046
+      },
+      {
+        "name": "attempt1-fix/asset-unittest.txt",
+        "bytes": 497
+      },
+      {
+        "name": "attempt1-fix/lint.txt",
+        "bytes": 49
+      },
+      {
+        "name": "attempt1-fix/npm-test.txt",
+        "bytes": 238
+      },
+      {
+        "name": "attempt1-fix/process-fps0.txt",
+        "bytes": 958
+      },
+      {
+        "name": "attempt1-fix/typecheck.txt",
+        "bytes": 58
+      },
+      {
+        "name": "attempt2-fix/asset-unittest.txt",
+        "bytes": 486
+      },
+      {
+        "name": "attempt2-fix/lint.txt",
+        "bytes": 44
+      },
+      {
+        "name": "attempt2-fix/nan-fps-check.txt",
+        "bytes": 1532
+      },
+      {
+        "name": "attempt2-fix/npm-test.txt",
+        "bytes": 241
+      },
+      {
+        "name": "attempt2-fix/typecheck.txt",
+        "bytes": 53
+      },
+      {
+        "name": "critic/check-report.json",
+        "bytes": 9754
+      },
+      {
+        "name": "critic/check-report.txt",
+        "bytes": 5690
+      },
+      {
+        "name": "critic/current/check-report.json",
+        "bytes": 10810
+      },
+      {
+        "name": "critic/current/check-report.txt",
+        "bytes": 7194
+      },
+      {
+        "name": "critic/current/final-summary.txt",
+        "bytes": 50
+      },
+      {
+        "name": "critic/current/license-verification.txt",
+        "bytes": 312
+      },
+      {
+        "name": "critic/current/make_nonfinite.py",
+        "bytes": 561
+      },
+      {
+        "name": "critic/current/make_nonfinite_two.py",
+        "bytes": 415
+      },
+      {
+        "name": "critic/current/make_nonfinite_valid.py",
+        "bytes": 524
+      },
+      {
+        "name": "critic/current/measured.json",
+        "bytes": 361
+      },
+      {
+        "name": "critic/current/measured.txt",
+        "bytes": 784
+      },
+      {
+        "name": "critic/current/nonfinite/check.json",
+        "bytes": 2394
+      },
+      {
+        "name": "critic/current/nonfinite/check.txt",
+        "bytes": 1446
+      },
+      {
+        "name": "critic/current/nonfinite/item_nonfinite.json",
+        "bytes": 126
+      },
+      {
+        "name": "critic/current/nonfinite/item_nonfinite.png",
+        "bytes": 105
+      },
+      {
+        "name": "critic/current/nonfinite/preview/_contact-sheet.png",
+        "bytes": 1745
+      },
+      {
+        "name": "critic/current/nonfinite/preview.txt",
+        "bytes": 312
+      },
+      {
+        "name": "critic/current/nonfinite/summary.txt",
+        "bytes": 50
+      },
+      {
+        "name": "critic/current/nonfinite-two/check.json",
+        "bytes": 2470
+      },
+      {
+        "name": "critic/current/nonfinite-two/check.txt",
+        "bytes": 1534
+      },
+      {
+        "name": "critic/current/nonfinite-two/item_nonfinite_two.json",
+        "bytes": 110
+      },
+      {
+        "name": "critic/current/nonfinite-two/item_nonfinite_two.png",
+        "bytes": 121
+      },
+      {
+        "name": "critic/current/nonfinite-two/preview/_contact-sheet.png",
+        "bytes": 3216
+      },
+      {
+        "name": "critic/current/nonfinite-two/preview.txt",
+        "bytes": 454
+      },
+      {
+        "name": "critic/current/nonfinite-two/summary.txt",
+        "bytes": 50
+      },
+      {
+        "name": "critic/current/nonfinite-valid/check.json",
+        "bytes": 2616
+      },
+      {
+        "name": "critic/current/nonfinite-valid/check.txt",
+        "bytes": 1470
+      },
+      {
+        "name": "critic/current/nonfinite-valid/item_nonfinite_valid.json",
+        "bytes": 110
+      },
+      {
+        "name": "critic/current/nonfinite-valid/item_nonfinite_valid.png",
+        "bytes": 159
+      },
+      {
+        "name": "critic/current/nonfinite-valid/preview/_contact-sheet.png",
+        "bytes": 3315
+      },
+      {
+        "name": "critic/current/nonfinite-valid/preview.txt",
+        "bytes": 462
+      },
+      {
+        "name": "critic/current/nonfinite-valid/summary.txt",
+        "bytes": 50
+      },
+      {
+        "name": "critic/current/own-synthetic/1.json",
+        "bytes": 2784
+      },
+      {
+        "name": "critic/current/own-synthetic/2.json",
+        "bytes": 2785
+      },
+      {
+        "name": "critic/current/own-synthetic/3.json",
+        "bytes": 2833
+      },
+      {
+        "name": "critic/current/own-synthetic/4.json",
+        "bytes": 2785
+      },
+      {
+        "name": "critic/current/own-synthetic/5.json",
+        "bytes": 2811
+      },
+      {
+        "name": "critic/current/own-synthetic/6.json",
+        "bytes": 2880
+      },
+      {
+        "name": "critic/current/own-synthetic/7.json",
+        "bytes": 2785
+      },
+      {
+        "name": "critic/current/own-synthetic/8.json",
+        "bytes": 2874
+      },
+      {
+        "name": "critic/current/own-synthetic/9.json",
+        "bytes": 2399
+      },
+      {
+        "name": "critic/current/own-synthetic/characters/case1.json",
+        "bytes": 125
+      },
+      {
+        "name": "critic/current/own-synthetic/characters/case1.png",
+        "bytes": 172
+      },
+      {
+        "name": "critic/current/own-synthetic/characters/case2.json",
+        "bytes": 125
+      },
+      {
+        "name": "critic/current/own-synthetic/characters/case2.png",
+        "bytes": 182
+      },
+      {
+        "name": "critic/current/own-synthetic/characters/case3.json",
+        "bytes": 125
+      },
+      {
+        "name": "critic/current/own-synthetic/characters/case3.png",
+        "bytes": 167
+      },
+      {
+        "name": "critic/current/own-synthetic/characters/case4.json",
+        "bytes": 125
+      },
+      {
+        "name": "critic/current/own-synthetic/characters/case4.png",
+        "bytes": 173
+      },
+      {
+        "name": "critic/current/own-synthetic/characters/case5.json",
+        "bytes": 125
+      },
+      {
+        "name": "critic/current/own-synthetic/characters/case5.png",
+        "bytes": 173
+      },
+      {
+        "name": "critic/current/own-synthetic/characters/case6.json",
+        "bytes": 125
+      },
+      {
+        "name": "critic/current/own-synthetic/characters/case6.png",
+        "bytes": 173
+      },
+      {
+        "name": "critic/current/own-synthetic/characters/case7.json",
+        "bytes": 125
+      },
+      {
+        "name": "critic/current/own-synthetic/characters/case7.png",
+        "bytes": 306
+      },
+      {
+        "name": "critic/current/own-synthetic/characters/case8.json",
+        "bytes": 125
+      },
+      {
+        "name": "critic/current/own-synthetic/characters/case8.png",
+        "bytes": 163
+      },
+      {
+        "name": "critic/current/own-synthetic/characters/own_good.json",
+        "bytes": 125
+      },
+      {
+        "name": "critic/current/own-synthetic/characters/own_good.png",
+        "bytes": 167
+      },
+      {
+        "name": "critic/current/own-synthetic/good.json",
+        "bytes": 2708
+      },
+      {
+        "name": "critic/current/own-synthetic/make_and_check.py",
+        "bytes": 2907
+      },
+      {
+        "name": "critic/current/own-synthetic/reference/R99-own.desktop.png",
+        "bytes": 4772
+      },
+      {
+        "name": "critic/current/own-synthetic/run.txt",
+        "bytes": 216
+      },
+      {
+        "name": "critic/current/own-synthetic/summary.json",
+        "bytes": 9015
+      },
+      {
+        "name": "critic/current/preview-verify.txt",
+        "bytes": 272
+      },
+      {
+        "name": "critic/current/run-samples.txt",
+        "bytes": 6486
+      },
+      {
+        "name": "critic/current/samples/backgrounds/bg_mamak_strip.json",
+        "bytes": 155
+      },
+      {
+        "name": "critic/current/samples/backgrounds/bg_mamak_strip.png",
+        "bytes": 124095
+      },
+      {
+        "name": "critic/current/samples/before-after-ali_run.png",
+        "bytes": 536552
+      },
+      {
+        "name": "critic/current/samples/before-after-bg_mamak_strip.png",
+        "bytes": 631372
+      },
+      {
+        "name": "critic/current/samples/before-after-item_roti_canai.png",
+        "bytes": 174499
+      },
+      {
+        "name": "critic/current/samples/before-after-ui_panel_songket.png",
+        "bytes": 149541
+      },
+      {
+        "name": "critic/current/samples/check-only-report.json",
+        "bytes": 9790
+      },
+      {
+        "name": "critic/current/samples/check-only-report.txt",
+        "bytes": 5754
+      },
+      {
+        "name": "critic/current/samples/check-report.json",
+        "bytes": 9790
+      },
+      {
+        "name": "critic/current/samples/check-report.txt",
+        "bytes": 2835
+      },
+      {
+        "name": "critic/current/samples/preview-report.txt",
+        "bytes": 242
+      },
+      {
+        "name": "critic/current/samples/reports/ali_run.process.json",
+        "bytes": 1760
+      },
+      {
+        "name": "critic/current/samples/reports/bg_mamak_strip.process.json",
+        "bytes": 723
+      },
+      {
+        "name": "critic/current/samples/reports/item_roti_canai.process.json",
+        "bytes": 1153
+      },
+      {
+        "name": "critic/current/samples/reports/ui_panel_songket.process.json",
+        "bytes": 1105
+      },
+      {
+        "name": "critic/current/samples/sprites/_preview/_contact-sheet.png",
+        "bytes": 146101
+      },
+      {
+        "name": "critic/current/samples/sprites/_preview/ali_run.gif",
+        "bytes": 86428
+      },
+      {
+        "name": "critic/current/samples/sprites/characters/ali_run.json",
+        "bytes": 174
+      },
+      {
+        "name": "critic/current/samples/sprites/characters/ali_run.png",
+        "bytes": 7599
+      },
+      {
+        "name": "critic/current/samples/sprites/items/item_roti_canai.json",
+        "bytes": 158
+      },
+      {
+        "name": "critic/current/samples/sprites/items/item_roti_canai.png",
+        "bytes": 925
+      },
+      {
+        "name": "critic/current/samples/ui/ui_panel_songket.json",
+        "bytes": 158
+      },
+      {
+        "name": "critic/current/samples/ui/ui_panel_songket.png",
+        "bytes": 1475
+      },
+      {
+        "name": "critic/current/summary.txt",
+        "bytes": 78
+      },
+      {
+        "name": "critic/diff-check.txt",
+        "bytes": 468
+      },
+      {
+        "name": "critic/final/asset-tests.txt",
+        "bytes": 1210
+      },
+      {
+        "name": "critic/final/gif-timing.json",
+        "bytes": 401
+      },
+      {
+        "name": "critic/final/gif-timing.txt",
+        "bytes": 866
+      },
+      {
+        "name": "critic/final/ledger-total.json",
+        "bytes": 57
+      },
+      {
+        "name": "critic/final/ledger-total.txt",
+        "bytes": 102
+      },
+      {
+        "name": "critic/final/license-verification.txt",
+        "bytes": 349
+      },
+      {
+        "name": "critic/final/npm-test.txt",
+        "bytes": 504
+      },
+      {
+        "name": "critic/final/progress-check-clean-head.txt",
+        "bytes": 72
+      },
+      {
+        "name": "critic/final/progress-check.txt",
+        "bytes": 838
+      },
+      {
+        "name": "critic/final/raw-size-check.txt",
+        "bytes": 590
+      },
+      {
+        "name": "critic/final/regressions/check-nonfinite/check.txt",
+        "bytes": 1608
+      },
+      {
+        "name": "critic/final/regressions/check-nonfinite/item_nonfinite.json",
+        "bytes": 111
+      },
+      {
+        "name": "critic/final/regressions/check-nonfinite/item_nonfinite.png",
+        "bytes": 168
+      },
+      {
+        "name": "critic/final/regressions/check-nonfinite/make.py",
+        "bytes": 384
+      },
+      {
+        "name": "critic/final/regressions/check-nonfinite/report.json",
+        "bytes": 2585
+      },
+      {
+        "name": "critic/final/regressions/process-invalid-fps/files.txt",
+        "bytes": 78
+      },
+      {
+        "name": "critic/final/regressions/process-invalid-fps/result.txt",
+        "bytes": 2258
+      },
+      {
+        "name": "critic/final/run-samples.txt",
+        "bytes": 6466
+      },
+      {
+        "name": "critic/final/samples/backgrounds/bg_mamak_strip.json",
+        "bytes": 155
+      },
+      {
+        "name": "critic/final/samples/backgrounds/bg_mamak_strip.png",
+        "bytes": 124095
+      },
+      {
+        "name": "critic/final/samples/before-after-ali_run.png",
+        "bytes": 536552
+      },
+      {
+        "name": "critic/final/samples/before-after-bg_mamak_strip.png",
+        "bytes": 631372
+      },
+      {
+        "name": "critic/final/samples/before-after-item_roti_canai.png",
+        "bytes": 174499
+      },
+      {
+        "name": "critic/final/samples/before-after-ui_panel_songket.png",
+        "bytes": 149541
+      },
+      {
+        "name": "critic/final/samples/check-report.json",
+        "bytes": 9782
+      },
+      {
+        "name": "critic/final/samples/check-report.txt",
+        "bytes": 2827
+      },
+      {
+        "name": "critic/final/samples/preview-report.txt",
+        "bytes": 240
+      },
+      {
+        "name": "critic/final/samples/reports/ali_run.process.json",
+        "bytes": 1756
+      },
+      {
+        "name": "critic/final/samples/reports/bg_mamak_strip.process.json",
+        "bytes": 719
+      },
+      {
+        "name": "critic/final/samples/reports/item_roti_canai.process.json",
+        "bytes": 1149
+      },
+      {
+        "name": "critic/final/samples/reports/ui_panel_songket.process.json",
+        "bytes": 1101
+      },
+      {
+        "name": "critic/final/samples/sprites/_preview/_contact-sheet.png",
+        "bytes": 146101
+      },
+      {
+        "name": "critic/final/samples/sprites/_preview/ali_run.gif",
+        "bytes": 86428
+      },
+      {
+        "name": "critic/final/samples/sprites/characters/ali_run.json",
+        "bytes": 174
+      },
+      {
+        "name": "critic/final/samples/sprites/characters/ali_run.png",
+        "bytes": 7599
+      },
+      {
+        "name": "critic/final/samples/sprites/items/item_roti_canai.json",
+        "bytes": 158
+      },
+      {
+        "name": "critic/final/samples/sprites/items/item_roti_canai.png",
+        "bytes": 925
+      },
+      {
+        "name": "critic/final/samples/ui/ui_panel_songket.json",
+        "bytes": 158
+      },
+      {
+        "name": "critic/final/samples/ui/ui_panel_songket.png",
+        "bytes": 1475
+      },
+      {
+        "name": "critic/final/synthetic/characters/critic_alpha_run.json",
+        "bytes": 125
+      },
+      {
+        "name": "critic/final/synthetic/characters/critic_alpha_run.png",
+        "bytes": 174
+      },
+      {
+        "name": "critic/final/synthetic/characters/critic_alpha_run.report.json",
+        "bytes": 2854
+      },
+      {
+        "name": "critic/final/synthetic/characters/critic_baseline_run.json",
+        "bytes": 125
+      },
+      {
+        "name": "critic/final/synthetic/characters/critic_baseline_run.png",
+        "bytes": 174
+      },
+      {
+        "name": "critic/final/synthetic/characters/critic_baseline_run.report.json",
+        "bytes": 2858
+      },
+      {
+        "name": "critic/final/synthetic/characters/critic_colours_run.json",
+        "bytes": 125
+      },
+      {
+        "name": "critic/final/synthetic/characters/critic_colours_run.png",
+        "bytes": 316
+      },
+      {
+        "name": "critic/final/synthetic/characters/critic_colours_run.report.json",
+        "bytes": 2857
+      },
+      {
+        "name": "critic/final/synthetic/characters/critic_good_run.json",
+        "bytes": 125
+      },
+      {
+        "name": "critic/final/synthetic/characters/critic_good_run.png",
+        "bytes": 168
+      },
+      {
+        "name": "critic/final/synthetic/characters/critic_good_run.report.json",
+        "bytes": 2774
+      },
+      {
+        "name": "critic/final/synthetic/characters/critic_height_run.json",
+        "bytes": 125
+      },
+      {
+        "name": "critic/final/synthetic/characters/critic_height_run.png",
+        "bytes": 174
+      },
+      {
+        "name": "critic/final/synthetic/characters/critic_height_run.report.json",
+        "bytes": 2882
+      },
+      {
+        "name": "critic/final/synthetic/characters/critic_outline_run.json",
+        "bytes": 125
+      },
+      {
+        "name": "critic/final/synthetic/characters/critic_outline_run.png",
+        "bytes": 140
+      },
+      {
+        "name": "critic/final/synthetic/characters/critic_outline_run.report.json",
+        "bytes": 2946
+      },
+      {
+        "name": "critic/final/synthetic/characters/critic_palette_run.json",
+        "bytes": 125
+      },
+      {
+        "name": "critic/final/synthetic/characters/critic_palette_run.png",
+        "bytes": 183
+      },
+      {
+        "name": "critic/final/synthetic/characters/critic_palette_run.report.json",
+        "bytes": 2857
+      },
+      {
+        "name": "critic/final/synthetic/characters/critic_size_run.json",
+        "bytes": 125
+      },
+      {
+        "name": "critic/final/synthetic/characters/critic_size_run.png",
+        "bytes": 168
+      },
+      {
+        "name": "critic/final/synthetic/characters/critic_size_run.report.json",
+        "bytes": 2902
+      },
+      {
+        "name": "critic/final/synthetic/characters/critic_stray_run.json",
+        "bytes": 125
+      },
+      {
+        "name": "critic/final/synthetic/characters/critic_stray_run.png",
+        "bytes": 183
+      },
+      {
+        "name": "critic/final/synthetic/characters/critic_stray_run.report.json",
+        "bytes": 2846
+      },
+      {
+        "name": "critic/final/synthetic/make_and_check.py",
+        "bytes": 4469
+      },
+      {
+        "name": "critic/final/synthetic/reference/R99-critic.desktop.png",
+        "bytes": 2431
+      },
+      {
+        "name": "critic/final/synthetic/reference/R99-critic.desktop.report.json",
+        "bytes": 2461
+      },
+      {
+        "name": "critic/final/synthetic/results.json",
+        "bytes": 9612
+      },
+      {
+        "name": "critic/final/synthetic/run.txt",
+        "bytes": 1250
+      },
+      {
+        "name": "critic/invalid-fps/check.txt",
+        "bytes": 1538
+      },
+      {
+        "name": "critic/invalid-fps/item_invalid_fps.json",
+        "bytes": 157
+      },
+      {
+        "name": "critic/invalid-fps/item_invalid_fps.png",
+        "bytes": 925
+      },
+      {
+        "name": "critic/invalid-fps/process.json",
+        "bytes": 1114
+      },
+      {
+        "name": "critic/invalid-fps/process.txt",
+        "bytes": 2354
+      },
+      {
+        "name": "critic/invalid-fps/result.txt",
+        "bytes": 56
+      },
+      {
+        "name": "critic/ledger-total.json",
+        "bytes": 252
+      },
+      {
+        "name": "critic/license-verification.txt",
+        "bytes": 484
+      },
+      {
+        "name": "critic/npm-test.txt",
+        "bytes": 520
+      },
+      {
+        "name": "critic/preview-verify.txt",
+        "bytes": 272
+      },
+      {
+        "name": "critic/progress-check-clean-head.txt",
+        "bytes": 870
+      },
+      {
+        "name": "critic/progress-check.txt",
+        "bytes": 1004
+      },
+      {
+        "name": "critic/progress-data-diff.txt",
+        "bytes": 332
+      },
+      {
+        "name": "critic/run-samples.txt",
+        "bytes": 6422
+      },
+      {
+        "name": "critic/samples/backgrounds/bg_mamak_strip.json",
+        "bytes": 155
+      },
+      {
+        "name": "critic/samples/backgrounds/bg_mamak_strip.png",
+        "bytes": 124095
+      },
+      {
+        "name": "critic/samples/before-after-ali_run.png",
+        "bytes": 536552
+      },
+      {
+        "name": "critic/samples/before-after-bg_mamak_strip.png",
+        "bytes": 631372
+      },
+      {
+        "name": "critic/samples/before-after-item_roti_canai.png",
+        "bytes": 174499
+      },
+      {
+        "name": "critic/samples/before-after-ui_panel_songket.png",
+        "bytes": 149541
+      },
+      {
+        "name": "critic/samples/check-report.json",
+        "bytes": 9754
+      },
+      {
+        "name": "critic/samples/check-report.txt",
+        "bytes": 2803
+      },
+      {
+        "name": "critic/samples/preview-report.txt",
+        "bytes": 234
+      },
+      {
+        "name": "critic/samples/reports/ali_run.process.json",
+        "bytes": 1742
+      },
+      {
+        "name": "critic/samples/reports/bg_mamak_strip.process.json",
+        "bytes": 705
+      },
+      {
+        "name": "critic/samples/reports/item_roti_canai.process.json",
+        "bytes": 1135
+      },
+      {
+        "name": "critic/samples/reports/ui_panel_songket.process.json",
+        "bytes": 1087
+      },
+      {
+        "name": "critic/samples/sprites/_preview/_contact-sheet.png",
+        "bytes": 146101
+      },
+      {
+        "name": "critic/samples/sprites/_preview/ali_run.gif",
+        "bytes": 86428
+      },
+      {
+        "name": "critic/samples/sprites/characters/ali_run.json",
+        "bytes": 174
+      },
+      {
+        "name": "critic/samples/sprites/characters/ali_run.png",
+        "bytes": 7599
+      },
+      {
+        "name": "critic/samples/sprites/items/item_roti_canai.json",
+        "bytes": 158
+      },
+      {
+        "name": "critic/samples/sprites/items/item_roti_canai.png",
+        "bytes": 925
+      },
+      {
+        "name": "critic/samples/ui/ui_panel_songket.json",
+        "bytes": 158
+      },
+      {
+        "name": "critic/samples/ui/ui_panel_songket.png",
+        "bytes": 1475
+      },
+      {
+        "name": "critic/synthetic/R99-critic.desktop.png",
+        "bytes": 1757
+      },
+      {
+        "name": "critic/synthetic/critic_alpha_run.json",
+        "bytes": 141
+      },
+      {
+        "name": "critic/synthetic/critic_alpha_run.png",
+        "bytes": 183
+      },
+      {
+        "name": "critic/synthetic/critic_baseline_run.json",
+        "bytes": 141
+      },
+      {
+        "name": "critic/synthetic/critic_baseline_run.png",
+        "bytes": 176
+      },
+      {
+        "name": "critic/synthetic/critic_good_run.json",
+        "bytes": 141
+      },
+      {
+        "name": "critic/synthetic/critic_good_run.png",
+        "bytes": 168
+      },
+      {
+        "name": "critic/synthetic/critic_height_run.json",
+        "bytes": 141
+      },
+      {
+        "name": "critic/synthetic/critic_height_run.png",
+        "bytes": 178
+      },
+      {
+        "name": "critic/synthetic/critic_palette_run.json",
+        "bytes": 141
+      },
+      {
+        "name": "critic/synthetic/critic_palette_run.png",
+        "bytes": 186
+      },
+      {
+        "name": "critic/synthetic/critic_size_run.json",
+        "bytes": 141
+      },
+      {
+        "name": "critic/synthetic/critic_size_run.png",
+        "bytes": 168
+      },
+      {
+        "name": "critic/synthetic/critic_stray_run.json",
+        "bytes": 141
+      },
+      {
+        "name": "critic/synthetic/critic_stray_run.png",
+        "bytes": 177
+      },
+      {
+        "name": "critic/synthetic/item_critic_colours.json",
+        "bytes": 125
+      },
+      {
+        "name": "critic/synthetic/item_critic_colours.png",
+        "bytes": 449
+      },
+      {
+        "name": "critic/synthetic/item_critic_outline.json",
+        "bytes": 125
+      },
+      {
+        "name": "critic/synthetic/item_critic_outline.png",
+        "bytes": 131
+      },
+      {
+        "name": "critic/synthetic/make_synthetic.py",
+        "bytes": 2654
+      },
+      {
+        "name": "critic/synthetic/report.json",
+        "bytes": 9046
+      },
+      {
+        "name": "critic/synthetic/report.txt",
+        "bytes": 7228
+      },
+      {
+        "name": "critic/synthetic2/characters/critic_alpha_run.json",
+        "bytes": 141
+      },
+      {
+        "name": "critic/synthetic2/characters/critic_alpha_run.png",
+        "bytes": 183
+      },
+      {
+        "name": "critic/synthetic2/characters/critic_baseline_run.json",
+        "bytes": 141
+      },
+      {
+        "name": "critic/synthetic2/characters/critic_baseline_run.png",
+        "bytes": 176
+      },
+      {
+        "name": "critic/synthetic2/characters/critic_good_run.json",
+        "bytes": 141
+      },
+      {
+        "name": "critic/synthetic2/characters/critic_good_run.png",
+        "bytes": 168
+      },
+      {
+        "name": "critic/synthetic2/characters/critic_height_run.json",
+        "bytes": 141
+      },
+      {
+        "name": "critic/synthetic2/characters/critic_height_run.png",
+        "bytes": 178
+      },
+      {
+        "name": "critic/synthetic2/characters/critic_palette_run.json",
+        "bytes": 141
+      },
+      {
+        "name": "critic/synthetic2/characters/critic_palette_run.png",
+        "bytes": 186
+      },
+      {
+        "name": "critic/synthetic2/characters/critic_size_run.json",
+        "bytes": 141
+      },
+      {
+        "name": "critic/synthetic2/characters/critic_size_run.png",
+        "bytes": 168
+      },
+      {
+        "name": "critic/synthetic2/characters/critic_stray_run.json",
+        "bytes": 141
+      },
+      {
+        "name": "critic/synthetic2/characters/critic_stray_run.png",
+        "bytes": 177
+      },
+      {
+        "name": "critic/synthetic2/current.txt",
+        "bytes": 1706
+      },
+      {
+        "name": "critic/synthetic2/items/item_critic_colours.json",
+        "bytes": 125
+      },
+      {
+        "name": "critic/synthetic2/items/item_critic_colours.png",
+        "bytes": 369
+      },
+      {
+        "name": "critic/synthetic2/items/item_critic_outline.json",
+        "bytes": 125
+      },
+      {
+        "name": "critic/synthetic2/items/item_critic_outline.png",
+        "bytes": 131
+      },
+      {
+        "name": "critic/synthetic2/make_synthetic.py",
+        "bytes": 2356
+      },
+      {
+        "name": "critic/synthetic2/reference/R99-critic.desktop.png",
+        "bytes": 1757
+      },
+      {
+        "name": "critic/synthetic2/report.txt",
+        "bytes": 7741
+      },
+      {
+        "name": "critic/synthetic3/characters/critic_height_run.json",
+        "bytes": 141
+      },
+      {
+        "name": "critic/synthetic3/characters/critic_height_run.png",
+        "bytes": 175
+      },
+      {
+        "name": "critic/synthetic3/make_height.py",
+        "bytes": 677
+      },
+      {
+        "name": "critic/synthetic3/report.txt",
+        "bytes": 1670
+      },
+      {
+        "name": "critic/unlicensed-tools.txt",
+        "bytes": 124
+      },
+      {
+        "name": "lint.txt",
+        "bytes": 41
+      },
+      {
+        "name": "reference-check-master.json",
+        "bytes": 76951
+      },
+      {
+        "name": "reference-check-master.txt",
+        "bytes": 23
+      },
+      {
+        "name": "research/_master-palette.hex",
+        "bytes": 616
+      },
+      {
+        "name": "research/compare-sample-background-strip.png",
+        "bytes": 1063553
+      },
+      {
+        "name": "research/compare-sample-character-strip.png",
+        "bytes": 812807
+      },
+      {
+        "name": "research/compare-sample-item.png",
+        "bytes": 230770
+      },
+      {
+        "name": "research/compare-sample-ui-panel.png",
+        "bytes": 225437
+      },
+      {
+        "name": "research/ours/sample-background-strip.png",
+        "bytes": 296734
+      },
+      {
+        "name": "research/ours/sample-character-strip.png",
+        "bytes": 187771
+      },
+      {
+        "name": "research/ours/sample-item.png",
+        "bytes": 6231
+      },
+      {
+        "name": "research/ours/sample-ui-panel.png",
+        "bytes": 6442
+      },
+      {
+        "name": "research/perfectPixel/sample-background-strip.png",
+        "bytes": 79569
+      },
+      {
+        "name": "research/perfectPixel/sample-character-strip.png",
+        "bytes": 32098
+      },
+      {
+        "name": "research/perfectPixel/sample-item.png",
+        "bytes": 15736
+      },
+      {
+        "name": "research/perfectPixel/sample-ui-panel.png",
+        "bytes": 45758
+      },
+      {
+        "name": "research/pixel-perfect/sample-background-strip.png",
+        "bytes": 586
+      },
+      {
+        "name": "research/pixel-perfect/sample-character-strip.png",
+        "bytes": 2247
+      },
+      {
+        "name": "research/pixel-perfect/sample-item.png",
+        "bytes": 6055
+      },
+      {
+        "name": "research/pixel-perfect/sample-ui-panel.png",
+        "bytes": 6020
+      },
+      {
+        "name": "research/pixelwright/sample-background-strip.png",
+        "bytes": 249255
+      },
+      {
+        "name": "research/pixelwright/sample-character-strip.png",
+        "bytes": 143020
+      },
+      {
+        "name": "research/pixelwright/sample-item.png",
+        "bytes": 5183
+      },
+      {
+        "name": "research/pixelwright/sample-ui-panel.png",
+        "bytes": 5612
+      },
+      {
+        "name": "research/proper-pixel-art/sample-background-strip.png",
+        "bytes": 319259
+      },
+      {
+        "name": "research/proper-pixel-art/sample-character-strip.png",
+        "bytes": 83894
+      },
+      {
+        "name": "research/proper-pixel-art/sample-item.png",
+        "bytes": 10482
+      },
+      {
+        "name": "research/proper-pixel-art/sample-ui-panel.png",
+        "bytes": 13278
+      },
+      {
+        "name": "research/summary.json",
+        "bytes": 8375
+      },
+      {
+        "name": "samples/backgrounds/bg_mamak_strip.json",
+        "bytes": 155
+      },
+      {
+        "name": "samples/backgrounds/bg_mamak_strip.png",
+        "bytes": 124095
+      },
+      {
+        "name": "samples/before-after-ali_run.png",
+        "bytes": 536552
+      },
+      {
+        "name": "samples/before-after-bg_mamak_strip.png",
+        "bytes": 631372
+      },
+      {
+        "name": "samples/before-after-item_roti_canai.png",
+        "bytes": 174499
+      },
+      {
+        "name": "samples/before-after-ui_panel_songket.png",
+        "bytes": 149541
+      },
+      {
+        "name": "samples/check-report.json",
+        "bytes": 9722
+      },
+      {
+        "name": "samples/check-report.txt",
+        "bytes": 2775
+      },
+      {
+        "name": "samples/preview-report.txt",
+        "bytes": 227
+      },
+      {
+        "name": "samples/reports/ali_run.process.json",
+        "bytes": 1726
+      },
+      {
+        "name": "samples/reports/bg_mamak_strip.process.json",
+        "bytes": 689
+      },
+      {
+        "name": "samples/reports/item_roti_canai.process.json",
+        "bytes": 1119
+      },
+      {
+        "name": "samples/reports/ui_panel_songket.process.json",
+        "bytes": 1071
+      },
+      {
+        "name": "samples/sprites/_preview/_contact-sheet.png",
+        "bytes": 146101
+      },
+      {
+        "name": "samples/sprites/_preview/ali_run.gif",
+        "bytes": 86428
+      },
+      {
+        "name": "samples/sprites/characters/ali_run.json",
+        "bytes": 174
+      },
+      {
+        "name": "samples/sprites/characters/ali_run.png",
+        "bytes": 7599
+      },
+      {
+        "name": "samples/sprites/items/item_roti_canai.json",
+        "bytes": 158
+      },
+      {
+        "name": "samples/sprites/items/item_roti_canai.png",
+        "bytes": 925
+      },
+      {
+        "name": "samples/ui/ui_panel_songket.json",
+        "bytes": 158
+      },
+      {
+        "name": "samples/ui/ui_panel_songket.png",
+        "bytes": 1475
+      },
+      {
+        "name": "typecheck.txt",
+        "bytes": 50
+      },
+      {
+        "name": "unit-tests.txt",
+        "bytes": 1333
       }
     ]
   }
