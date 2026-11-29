@@ -1,0 +1,37 @@
+{
+  "id": "ref-R09-pause.phone.take2",
+  "task": "task-20261129-04",
+  "purpose": "reference screen R01-R16 (work item 3)",
+  "screen": "R09",
+  "file": "R09-pause.phone.take2",
+  "variant": "phone",
+  "logical_size": [
+    794,
+    360
+  ],
+  "provider": "openai",
+  "model": "gpt-image-2",
+  "parameters": {
+    "size": "1760x800",
+    "n": 1,
+    "quality": "high"
+  },
+  "seed": null,
+  "cli": "media-gen image generate --provider openai --model gpt-image-2 --size 1760x800 --quality high --prompt <prompt> --output assets/_raw/task-20261129-04/ref/R09-pause.phone.take2.png --json",
+  "prompt": "The pause screen of 'Mamak Mania'. The game scene is the same mamak restaurant interior as the gameplay screen, frozen and dimmed by a 55% dark navy overlay so it is clearly in the background.\n\nSetting, the interior of Restoran Mamak Mania at night, flat side view, no perspective tilt, one fixed screen. From top to bottom: the top 11% is a ceiling with two ceiling fans, white fluorescent tubes and a line of warm string-light bulbs; 11% to 42% is a back wall of mint-green square tiles with a red-and-yellow price board reading 'ROTI CANAI RM1.50' and 'TEH TARIK RM2.00', a round wall clock, a small wall TV showing a green football pitch and Jalur Gemilang flag bunting; 42% to 56% is a long stainless-steel kitchen counter spanning almost the full width as a raised platform, with a flat roti griddle and two steaming curry pots on its left and a drinks station with steel mugs at its right end; 56% to 84% is a calm, low-contrast dining area with cream marble-top tables and red and blue plastic stools; the floor line is at 84% of the height; the bottom 16% is the front edge of a beige terrazzo floor. Keep the air above the floor calm and uncluttered so flying food reads instantly. Every flying item has a small dark oval shadow on the floor directly below it.\n\nWide-screen layout: the central 81% of the width is the standard 16:9 game area and holds all the key content; the remaining strip at each side only extends the scene (more of the same set) and holds the screen-corner HUD and touch controls. The side strips show, on the far left, a shop pillar and a parked small kapchai motorbike on the pavement outside, and on the far right a glass-door drinks fridge and a glimpse of the night street with generic low shophouses.\n\nIn the dimmed scene, Anneh Rajan stands on the counter platform mid-throw and Ali runs on the floor line, both at the same small size as in gameplay (Ali about 18% of the screen height), with a roti canai and a satay bundle frozen in the air. In the centre, a modal panel with a maroon body and a gold pucuk-rebung songket lattice border, with a steel header plate reading 'PAUSED'. Inside it, a vertical stack of four buttons: 'RESUME' the largest, a red signboard button with gold text; below it three light-steel buttons with dark text: 'RESTART', 'SETTINGS', 'QUIT TO TITLE'.\n\nDimmed HUD, small and tidy, same pixel art, anchored to the corners of the whole screen:\n- Top-left corner: a small riveted brushed-steel panel showing 'SCORE' and '001250', with 'BEST 004800' and a tiny 'LV 1' chip beneath it.\n- Top-right corner: 3 red pixel hearts (the empty slots drawn as dark outlines up to three) and a small square steel pause button; under the hearts, a tiny chef-face icon followed by three small rectangular meter segments, 1 of them filled red and the rest empty.\n- Bottom-left corner: two round semi-transparent steel touch buttons with left and right arrows.\n- Bottom-right corner: a larger round semi-transparent touch button labelled 'JUMP' and a smaller one labelled 'DIVE'. The touch buttons sit over the side strips and the floor edge.\n\nCharacters (keep them exactly like this on every screen):\n- Ali, the player: a young trainee waiter of about 18 with messy black hair, a white short-sleeve shirt, a red apron that is slightly too big, a chequered red-and-white towel over one shoulder, black trousers and sandals. He holds a round steel tray flat above his head with one hand.\n- Anneh Rajan, the thrower: the mamak restaurant owner and roti master in his 40s, with a thick moustache, a warm proud smile, a white vest-style shirt with rolled sleeves and a blue-and-white checked kain pelikat sarong. A lovable showman, drawn with respect, never as a caricature.\n\nExtra-wide 2.2:1 landscape format.\n\nUI kit (identical on every screen): panels and buttons are riveted brushed-steel plates with a 1-pixel light top-left edge and dark bottom-right edge and a round rivet in each corner; the primary button is a red signboard with gold lettering inside a steel frame; secondary buttons are light steel plates with dark brown lettering; modal frames are maroon with a gold songket lattice border; hearts are red pixel hearts. All lettering is one chunky pixel font with a 1-pixel dark drop shadow, all capitals, high contrast against its plate.\n\nArt style: polished, cosy indie-game pixel art with a distinct Malaysian identity, the same look on every screen of this game. The picture is one 794x360-pixel game screen enlarged with nearest-neighbour scaling, so every art pixel is a crisp square block of the same size, about 794 art pixels across the full width. No anti-aliasing, no blur, no smooth gradients, no film grain or noise texture, no painterly texture, no 3D rendering, no photorealism. Warm saturated colours against cool night blues; 1-pixel outlines in dark brown or dark navy, never pure black; 3 to 4 shading tones per material with light from the top-left; chunky rounded shapes; cute characters with big expressive eyes and friendly faces. Clean flat areas stay clean (no speckle).\n\nText: only the words given in quotes, spelled exactly, in the same chunky pixel font with a 1-pixel dark drop shadow; no other writing anywhere, no gibberish text, no brand names or logos. No religious symbols, no alcohol, no pork, no smoking, no real landmarks. The image is the game screen itself, full-bleed from edge to edge, with no watermark, signature or frame around it.",
+  "date": "2026-11-29T09:06:22+08:00",
+  "est_cost_usd": 0.214,
+  "price_source": "https://developers.openai.com/api/docs/guides/image-generation (gpt-image-2 high: $0.211 1024x1024, $0.165 1536x1024; text input $5/M)",
+  "estimate": "gpt-image-2 high at the highest published per-image price ($0.211) as an upper bound, plus ~900 prompt tokens at $5/M",
+  "raw_output": "assets/_raw/task-20261129-04/ref/R09-pause.phone.take2.png",
+  "notes": "retake: R01 skyline showed a tower resembling a real landmark; R08 soot covered the whole face; R09 background was not the gameplay scene; R14 background; R16 showed mixed foods instead of five burgers; phone menu screens had invented HUD and touch controls",
+  "result": {
+    "ok": true,
+    "durationMs": 64110,
+    "format": "PNG",
+    "pixelSize": [
+      1760,
+      800
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "ref-R16-burger-rush.desktop.take2",
+  "task": "task-20261129-04",
+  "purpose": "reference screen R01-R16 (work item 3)",
+  "screen": "R16",
+  "file": "R16-burger-rush.desktop.take2",
+  "variant": "desktop",
+  "logical_size": [
+    640,
+    360
+  ],
+  "provider": "openai",
+  "model": "gpt-image-2",
+  "parameters": {
+    "size": "1536x864",
+    "n": 1,
+    "quality": "high"
+  },
+  "seed": null,
+  "cli": "media-gen image generate --provider openai --model gpt-image-2 --size 1536x864 --quality high --prompt <prompt> --output assets/_raw/task-20261129-04/ref/R16-burger-rush.desktop.take2.png --json",
+  "prompt": "A gameplay screenshot of the Pasar Malam mode of 'Mamak Mania' during the boss event 'BURGER RUSH!', in light rain.\n\nSetting, a Pasar Malam night-market street at night, flat side view, one fixed screen. A row of stalls under blue, orange and red-white striped tarps forms the raised back platform, with hanging warm bulbs on cables, a small generator, stall banners reading 'APAM BALIK', 'CENDOL' and 'BURGER', generic low shophouse facades behind, three layers of simple crowd silhouettes between the stalls and the road, and a road with painted lines in the foreground; the floor line where Ali runs is at 84% of the height. Keep the air above the floor calm so items read instantly. Every flying item has a small dark oval shadow on the floor directly below it.\n\nAbang Burger stands at the centre of the stall platform in a frenzy: sweating, wide-eyed, flipping burgers with both hands, steam rising from the griddle, a pile of burger wrappers around him; funny and overwhelmed, not aggressive. Five burger specials fly out in a fan along one arc towards Ali, with one black firecracker bomb among them, each with its own floor shadow. Ali crouches ready under the arc with his tray up. Across the top-centre, below the HUD, a maroon banner with a gold songket border reading 'BURGER RUSH!' in big orange-and-gold letters. Thin rain streaks, no full-screen flash or tint.\n\nItem looks: all five foods in the burst are the same burger special, a burger wrapped in a golden egg omelette, about 7% of the screen height each; the one bomb is a round dark-grey firecracker ball with a bright orange spark on its fuse. No other food, no durian, no chilli, no cendol in the air.\n\nHUD, small and tidy, same pixel art, anchored to the corners of the whole screen:\n- Top-left corner: a small riveted brushed-steel panel showing 'SCORE' and '007800', with 'BEST 007800' and a tiny 'LV 5' chip beneath it.\n- Top-right corner: 3 red pixel hearts (the empty slots drawn as dark outlines up to three) and a small square steel pause button; under the hearts, a tiny chef-face icon followed by three small rectangular meter segments, 0 of them filled red and the rest empty.\n\nCharacters (keep them exactly like this on every screen):\n- Ali, the player: a young trainee waiter of about 18 with messy black hair, a white short-sleeve shirt, a red apron that is slightly too big, a chequered red-and-white towel over one shoulder, black trousers and sandals. He holds a round steel tray flat above his head with one hand.\n- Abang Burger, the pasar malam burger vendor: a stocky young man with a cap worn backwards, a friendly grin and a white apron with red sauce stains over a grey t-shirt.\n\nLandscape 16:9.\n\nUI kit (identical on every screen): panels and buttons are riveted brushed-steel plates with a 1-pixel light top-left edge and dark bottom-right edge and a round rivet in each corner; the primary button is a red signboard with gold lettering inside a steel frame; secondary buttons are light steel plates with dark brown lettering; modal frames are maroon with a gold songket lattice border; hearts are red pixel hearts. All lettering is one chunky pixel font with a 1-pixel dark drop shadow, all capitals, high contrast against its plate.\n\nArt style: polished, cosy indie-game pixel art with a distinct Malaysian identity, the same look on every screen of this game. The picture is one 640x360-pixel game screen enlarged with nearest-neighbour scaling, so every art pixel is a crisp square block of the same size, about 640 art pixels across the full width. No anti-aliasing, no blur, no smooth gradients, no film grain or noise texture, no painterly texture, no 3D rendering, no photorealism. Warm saturated colours against cool night blues; 1-pixel outlines in dark brown or dark navy, never pure black; 3 to 4 shading tones per material with light from the top-left; chunky rounded shapes; cute characters with big expressive eyes and friendly faces. Clean flat areas stay clean (no speckle).\n\nText: only the words given in quotes, spelled exactly, in the same chunky pixel font with a 1-pixel dark drop shadow; no other writing anywhere, no gibberish text, no brand names or logos. No religious symbols, no alcohol, no pork, no smoking, no real landmarks. The image is the game screen itself, full-bleed from edge to edge, with no watermark, signature or frame around it.",
+  "date": "2026-11-29T09:07:11+08:00",
+  "est_cost_usd": 0.214,
+  "price_source": "https://developers.openai.com/api/docs/guides/image-generation (gpt-image-2 high: $0.211 1024x1024, $0.165 1536x1024; text input $5/M)",
+  "estimate": "gpt-image-2 high at the highest published per-image price ($0.211) as an upper bound, plus ~900 prompt tokens at $5/M",
+  "raw_output": "assets/_raw/task-20261129-04/ref/R16-burger-rush.desktop.take2.png",
+  "notes": "retake: R01 skyline showed a tower resembling a real landmark; R08 soot covered the whole face; R09 background was not the gameplay scene; R14 background; R16 showed mixed foods instead of five burgers; phone menu screens had invented HUD and touch controls",
+  "result": {
+    "ok": true,
+    "durationMs": 60785,
+    "format": "PNG",
+    "pixelSize": [
+      1536,
+      864
+    ]
+  }
+}

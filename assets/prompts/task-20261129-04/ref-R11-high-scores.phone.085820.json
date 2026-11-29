@@ -1,0 +1,35 @@
+{
+  "id": "ref-R11-high-scores.phone",
+  "task": "task-20261129-04",
+  "purpose": "reference screen R01-R16 (work item 3)",
+  "screen": "R11",
+  "file": "R11-high-scores.phone",
+  "variant": "phone",
+  "logical_size": [
+    794,
+    360
+  ],
+  "provider": "openai",
+  "model": "gpt-image-2",
+  "parameters": {
+    "size": "1760x800",
+    "n": 1,
+    "quality": "high"
+  },
+  "seed": null,
+  "cli": "media-gen image generate --provider openai --model gpt-image-2 --size 1760x800 --quality high --prompt <prompt> --output assets/_raw/task-20261129-04/ref/R11-high-scores.phone.png --json",
+  "prompt": "The high-scores screen of 'Mamak Mania' in its initials-entry state. Background: dimmed mamak interior. A cream marble panel in a riveted steel frame with a header 'HIGH SCORES'. Two tab plates under the header: 'MAMAK' (selected, gold ring) and 'PASAR MALAM' (grey).\n- Left two-thirds: a table of 10 rows with column heads 'RANK', 'NAME', 'SCORE', 'COMBO', 'DATE'. Rows (rank, name, score, combo, date): '1 SYA 006200 X16 24/11', '2 ALI 004800 X14 29/11' (highlighted in gold as the new entry), '3 MEI 004100 X12 27/11', '4 RAJ 003900 X11 20/11', '5 AIN 003300 X10 22/11', '6 ZUL 002900 X9 18/11', '7 KEN 002500 X8 15/11', '8 FAR 002100 X7 12/11', '9 BEN 001800 X6 09/11', '10 NUR 001400 X5 05/11'.\n- Right third: a steel entry panel titled 'NEW BEST!' with 'ENTER NAME', three big square letter slots showing 'A', 'L' and a blinking empty third slot with a cursor, and under them a small touch letter grid of the alphabet A to Z in square keys with an 'OK' key and a 'DEL' key.\nBottom-left: a light-steel 'BACK' button.\n\nWide-screen layout: the central 81% of the width is the standard 16:9 game area and holds all the key content; the remaining strip at each side only extends the scene (more of the same set) and holds the screen-corner HUD and touch controls.\n\nExtra-wide 2.2:1 landscape format.\n\nUI kit (identical on every screen): panels and buttons are riveted brushed-steel plates with a 1-pixel light top-left edge and dark bottom-right edge and a round rivet in each corner; the primary button is a red signboard with gold lettering inside a steel frame; secondary buttons are light steel plates with dark brown lettering; modal frames are maroon with a gold songket lattice border; hearts are red pixel hearts. All lettering is one chunky pixel font with a 1-pixel dark drop shadow, all capitals, high contrast against its plate.\n\nArt style: polished, cosy indie-game pixel art with a distinct Malaysian identity, the same look on every screen of this game. The picture is one 794x360-pixel game screen enlarged with nearest-neighbour scaling, so every art pixel is a crisp square block of the same size, about 794 art pixels across the full width. No anti-aliasing, no blur, no smooth gradients, no film grain or noise texture, no painterly texture, no 3D rendering, no photorealism. Warm saturated colours against cool night blues; 1-pixel outlines in dark brown or dark navy, never pure black; 3 to 4 shading tones per material with light from the top-left; chunky rounded shapes; cute characters with big expressive eyes and friendly faces. Clean flat areas stay clean (no speckle).\n\nText: only the words given in quotes, spelled exactly, in the same chunky pixel font with a 1-pixel dark drop shadow; no other writing anywhere, no gibberish text, no brand names or logos. No religious symbols, no alcohol, no pork, no smoking, no real landmarks. The image is the game screen itself, full-bleed from edge to edge, with no watermark, signature or frame around it.",
+  "date": "2026-11-29T08:58:20+08:00",
+  "est_cost_usd": 0.0,
+  "price_source": "https://developers.openai.com/api/docs/guides/image-generation (gpt-image-2 high: $0.211 1024x1024, $0.165 1536x1024; text input $5/M)",
+  "estimate": "gpt-image-2 high at the highest published per-image price ($0.211) as an upper bound, plus ~900 prompt tokens at $5/M",
+  "raw_output": "assets/_raw/task-20261129-04/ref/R11-high-scores.phone.png",
+  "notes": null,
+  "result": {
+    "ok": false,
+    "error": {
+      "code": "NO_JSON",
+      "message": "{\n  \"ok\": false,\n  \"error\": {\n    \"code\": \"UNKNOWN_ERROR\",\n    \"message\": \"fetch failed\"\n  }\n}\n"
+    }
+  }
+}

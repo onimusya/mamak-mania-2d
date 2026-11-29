@@ -1,0 +1,348 @@
+{
+  "images": 31,
+  "passed": 31,
+  "palette": 88,
+  "results": [
+    {
+      "file": "R01-preloader.desktop.png",
+      "ok": true,
+      "problems": [],
+      "size": [
+        640,
+        360
+      ],
+      "coloursUsed": 78,
+      "isolatedPixelPct": 4.662
+    },
+    {
+      "file": "R01-preloader.phone.png",
+      "ok": true,
+      "problems": [],
+      "size": [
+        794,
+        360
+      ],
+      "coloursUsed": 78,
+      "isolatedPixelPct": 4.249
+    },
+    {
+      "file": "R02-title.desktop.png",
+      "ok": true,
+      "problems": [],
+      "size": [
+        640,
+        360
+      ],
+      "coloursUsed": 82,
+      "isolatedPixelPct": 9.0
+    },
+    {
+      "file": "R02-title.phone.png",
+      "ok": true,
+      "problems": [],
+      "size": [
+        794,
+        360
+      ],
+      "coloursUsed": 84,
+      "isolatedPixelPct": 8.027
+    },
+    {
+      "file": "R03-mode-select.desktop.png",
+      "ok": true,
+      "problems": [],
+      "size": [
+        640,
+        360
+      ],
+      "coloursUsed": 76,
+      "isolatedPixelPct": 6.332
+    },
+    {
+      "file": "R03-mode-select.phone.png",
+      "ok": true,
+      "problems": [],
+      "size": [
+        794,
+        360
+      ],
+      "coloursUsed": 71,
+      "isolatedPixelPct": 7.901
+    },
+    {
+      "file": "R04-how-to-play.desktop.png",
+      "ok": true,
+      "problems": [],
+      "size": [
+        640,
+        360
+      ],
+      "coloursUsed": 75,
+      "isolatedPixelPct": 9.59
+    },
+    {
+      "file": "R04-how-to-play.phone.png",
+      "ok": true,
+      "problems": [],
+      "size": [
+        794,
+        360
+      ],
+      "coloursUsed": 82,
+      "isolatedPixelPct": 7.216
+    },
+    {
+      "file": "R05-gameplay-early.desktop.png",
+      "ok": true,
+      "problems": [],
+      "size": [
+        640,
+        360
+      ],
+      "coloursUsed": 81,
+      "isolatedPixelPct": 7.03
+    },
+    {
+      "file": "R05-gameplay-early.phone.png",
+      "ok": true,
+      "problems": [],
+      "size": [
+        794,
+        360
+      ],
+      "coloursUsed": 86,
+      "isolatedPixelPct": 6.734
+    },
+    {
+      "file": "R06-gameplay-chaos.desktop.png",
+      "ok": true,
+      "problems": [],
+      "size": [
+        640,
+        360
+      ],
+      "coloursUsed": 84,
+      "isolatedPixelPct": 10.059
+    },
+    {
+      "file": "R06-gameplay-chaos.phone.png",
+      "ok": true,
+      "problems": [],
+      "size": [
+        794,
+        360
+      ],
+      "coloursUsed": 84,
+      "isolatedPixelPct": 9.598
+    },
+    {
+      "file": "R07-chef-amuk.desktop.png",
+      "ok": true,
+      "problems": [],
+      "size": [
+        640,
+        360
+      ],
+      "coloursUsed": 85,
+      "isolatedPixelPct": 10.154
+    },
+    {
+      "file": "R07-chef-amuk.phone.png",
+      "ok": true,
+      "problems": [],
+      "size": [
+        794,
+        360
+      ],
+      "coloursUsed": 85,
+      "isolatedPixelPct": 9.146
+    },
+    {
+      "file": "R08-bomb-hit.desktop.png",
+      "ok": true,
+      "problems": [],
+      "size": [
+        640,
+        360
+      ],
+      "coloursUsed": 85,
+      "isolatedPixelPct": 9.468
+    },
+    {
+      "file": "R08-bomb-hit.phone.png",
+      "ok": true,
+      "problems": [],
+      "size": [
+        794,
+        360
+      ],
+      "coloursUsed": 85,
+      "isolatedPixelPct": 10.631
+    },
+    {
+      "file": "R09-pause.desktop.png",
+      "ok": true,
+      "problems": [],
+      "size": [
+        640,
+        360
+      ],
+      "coloursUsed": 71,
+      "isolatedPixelPct": 5.228
+    },
+    {
+      "file": "R09-pause.phone.png",
+      "ok": true,
+      "problems": [],
+      "size": [
+        794,
+        360
+      ],
+      "coloursUsed": 72,
+      "isolatedPixelPct": 5.542
+    },
+    {
+      "file": "R10-results.desktop.png",
+      "ok": true,
+      "problems": [],
+      "size": [
+        640,
+        360
+      ],
+      "coloursUsed": 74,
+      "isolatedPixelPct": 8.017
+    },
+    {
+      "file": "R10-results.phone.png",
+      "ok": true,
+      "problems": [],
+      "size": [
+        794,
+        360
+      ],
+      "coloursUsed": 79,
+      "isolatedPixelPct": 7.528
+    },
+    {
+      "file": "R11-high-scores.desktop.png",
+      "ok": true,
+      "problems": [],
+      "size": [
+        640,
+        360
+      ],
+      "coloursUsed": 78,
+      "isolatedPixelPct": 6.477
+    },
+    {
+      "file": "R11-high-scores.phone.png",
+      "ok": true,
+      "problems": [],
+      "size": [
+        794,
+        360
+      ],
+      "coloursUsed": 73,
+      "isolatedPixelPct": 8.033
+    },
+    {
+      "file": "R12-settings.desktop.png",
+      "ok": true,
+      "problems": [],
+      "size": [
+        640,
+        360
+      ],
+      "coloursUsed": 78,
+      "isolatedPixelPct": 7.515
+    },
+    {
+      "file": "R12-settings.phone.png",
+      "ok": true,
+      "problems": [],
+      "size": [
+        794,
+        360
+      ],
+      "coloursUsed": 78,
+      "isolatedPixelPct": 6.881
+    },
+    {
+      "file": "R13-rotate-prompt.portrait.png",
+      "ok": true,
+      "problems": [],
+      "size": [
+        195,
+        332
+      ],
+      "coloursUsed": 73,
+      "isolatedPixelPct": 4.662
+    },
+    {
+      "file": "R14-pasar-unlock.desktop.png",
+      "ok": true,
+      "problems": [],
+      "size": [
+        640,
+        360
+      ],
+      "coloursUsed": 78,
+      "isolatedPixelPct": 6.121
+    },
+    {
+      "file": "R14-pasar-unlock.phone.png",
+      "ok": true,
+      "problems": [],
+      "size": [
+        794,
+        360
+      ],
+      "coloursUsed": 85,
+      "isolatedPixelPct": 6.629
+    },
+    {
+      "file": "R15-gameplay-pasar.desktop.png",
+      "ok": true,
+      "problems": [],
+      "size": [
+        640,
+        360
+      ],
+      "coloursUsed": 85,
+      "isolatedPixelPct": 8.377
+    },
+    {
+      "file": "R15-gameplay-pasar.phone.png",
+      "ok": true,
+      "problems": [],
+      "size": [
+        794,
+        360
+      ],
+      "coloursUsed": 83,
+      "isolatedPixelPct": 8.958
+    },
+    {
+      "file": "R16-burger-rush.desktop.png",
+      "ok": true,
+      "problems": [],
+      "size": [
+        640,
+        360
+      ],
+      "coloursUsed": 82,
+      "isolatedPixelPct": 10.101
+    },
+    {
+      "file": "R16-burger-rush.phone.png",
+      "ok": true,
+      "problems": [],
+      "size": [
+        794,
+        360
+      ],
+      "coloursUsed": 84,
+      "isolatedPixelPct": 9.837
+    }
+  ]
+}
