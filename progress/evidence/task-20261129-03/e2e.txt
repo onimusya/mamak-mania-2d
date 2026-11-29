@@ -1,24 +1,23 @@
-
+﻿
 > mamak-mania-2d@0.1.0 test:e2e
 > playwright test
 
 
 Running 14 tests using 8 workers
 
-  ok  3 [desktop-1080] › tests\e2e\smoke.spec.ts:72:1 › debug hook is absent without ?debug=1 (5.1s)
-  ok  2 [desktop-1080] › tests\e2e\smoke.spec.ts:36:1 › boots, shows a canvas at the right logical size, and logs no errors or warnings (5.4s)
-  ok  7 [desktop-720-webkit] › tests\e2e\smoke.spec.ts:36:1 › boots, shows a canvas at the right logical size, and logs no errors or warnings (5.4s)
-  ok  1 [desktop-720-chromium] › tests\e2e\smoke.spec.ts:72:1 › debug hook is absent without ?debug=1 (5.5s)
-  ok  8 [desktop-720-webkit] › tests\e2e\smoke.spec.ts:72:1 › debug hook is absent without ?debug=1 (5.5s)
-  ok  5 [desktop-720-chromium] › tests\e2e\smoke.spec.ts:36:1 › boots, shows a canvas at the right logical size, and logs no errors or warnings (5.5s)
-  ok  9 [pixel-7-landscape] › tests\e2e\smoke.spec.ts:36:1 › boots, shows a canvas at the right logical size, and logs no errors or warnings (1.9s)
-  ok 11 [pixel-7-landscape] › tests\e2e\smoke.spec.ts:72:1 › debug hook is absent without ?debug=1 (1.8s)
-  ok 10 [iphone-14-portrait] › tests\e2e\smoke.spec.ts:36:1 › boots, shows a canvas at the right logical size, and logs no errors or warnings (2.9s)
-  ok 13 [iphone-14-landscape] › tests\e2e\smoke.spec.ts:72:1 › debug hook is absent without ?debug=1 (2.9s)
-  ok 12 [iphone-14-landscape] › tests\e2e\smoke.spec.ts:36:1 › boots, shows a canvas at the right logical size, and logs no errors or warnings (3.0s)
-  ok 14 [iphone-14-portrait] › tests\e2e\smoke.spec.ts:72:1 › debug hook is absent without ?debug=1 (2.9s)
-  ok  4 [desktop-720-firefox] › tests\e2e\smoke.spec.ts:72:1 › debug hook is absent without ?debug=1 (5.4s)
-  ok  6 [desktop-720-firefox] › tests\e2e\smoke.spec.ts:36:1 › boots, shows a canvas at the right logical size, and logs no errors or warnings (5.3s)
+  ok  2 [desktop-1080] ΓÇ║ tests\e2e\smoke.spec.ts:36:1 ΓÇ║ boots, shows a canvas at the right logical size, and logs no errors or warnings (2.5s)
+  ok  4 [desktop-720-chromium] ΓÇ║ tests\e2e\smoke.spec.ts:72:1 ΓÇ║ debug hook is absent without ?debug=1 (2.6s)
+  ok  1 [desktop-1080] ΓÇ║ tests\e2e\smoke.spec.ts:72:1 ΓÇ║ debug hook is absent without ?debug=1 (2.8s)
+  ok  3 [desktop-720-chromium] ΓÇ║ tests\e2e\smoke.spec.ts:36:1 ΓÇ║ boots, shows a canvas at the right logical size, and logs no errors or warnings (2.8s)
+  ok  6 [desktop-720-webkit] ΓÇ║ tests\e2e\smoke.spec.ts:36:1 ΓÇ║ boots, shows a canvas at the right logical size, and logs no errors or warnings (2.8s)
+  ok  8 [desktop-720-webkit] ΓÇ║ tests\e2e\smoke.spec.ts:72:1 ΓÇ║ debug hook is absent without ?debug=1 (2.9s)
+  ok 12 [pixel-7-landscape] ΓÇ║ tests\e2e\smoke.spec.ts:72:1 ΓÇ║ debug hook is absent without ?debug=1 (1.4s)
+  ok 13 [pixel-7-landscape] ΓÇ║ tests\e2e\smoke.spec.ts:36:1 ΓÇ║ boots, shows a canvas at the right logical size, and logs no errors or warnings (1.5s)
+  ok  9 [iphone-14-landscape] ΓÇ║ tests\e2e\smoke.spec.ts:36:1 ΓÇ║ boots, shows a canvas at the right logical size, and logs no errors or warnings (2.6s)
+  ok 10 [iphone-14-portrait] ΓÇ║ tests\e2e\smoke.spec.ts:36:1 ΓÇ║ boots, shows a canvas at the right logical size, and logs no errors or warnings (2.6s)
+  ok 14 [iphone-14-portrait] ΓÇ║ tests\e2e\smoke.spec.ts:72:1 ΓÇ║ debug hook is absent without ?debug=1 (2.4s)
+  ok 11 [iphone-14-landscape] ΓÇ║ tests\e2e\smoke.spec.ts:72:1 ΓÇ║ debug hook is absent without ?debug=1 (2.5s)
+  ok  5 [desktop-720-firefox] ΓÇ║ tests\e2e\smoke.spec.ts:72:1 ΓÇ║ debug hook is absent without ?debug=1 (5.7s)
+  ok  7 [desktop-720-firefox] ΓÇ║ tests\e2e\smoke.spec.ts:36:1 ΓÇ║ boots, shows a canvas at the right logical size, and logs no errors or warnings (4.8s)
 
-  14 passed (19.9s)
-e2e exit 0 
+  14 passed (16.3s)

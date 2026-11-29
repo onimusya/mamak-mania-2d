@@ -1,0 +1,9 @@
+{
+  "runs": 20,
+  "pairCount": 20,
+  "keyCount": 20,
+  "oursOnA": 10,
+  "oursOnB": 10,
+  "pngChunksAreOnlyIhdrIdatIend": true,
+  "pairFilesWithHintStrings": 0
+}

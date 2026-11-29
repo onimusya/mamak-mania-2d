@@ -441,18 +441,18 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 5428,
+                  "duration": 2522,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-29T01:33:13.063Z",
+                  "startTime": "2026-11-29T02:00:21.589Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "snapshot",
                       "contentType": "application/json",
-                      "body": "ewogICJjb21taXQiOiAiZGVlODQ1NDdkNjUxYWQ3NTgzMGZkYzY0NzUzMDRiZjhjYjg3ZTJhYSIsCiAgInNlZWQiOiA0MiwKICAic2NlbmUiOiAiQm9vdCIsCiAgImxvZ2ljYWwiOiB7CiAgICAid2lkdGgiOiA2NDAsCiAgICAiaGVpZ2h0IjogMzYwCiAgfSwKICAiY2FudmFzIjogewogICAgIndpZHRoIjogNjQwLAogICAgImhlaWdodCI6IDM2MCwKICAgICJjc3NXaWR0aCI6IDE5MjAsCiAgICAiY3NzSGVpZ2h0IjogMTA4MAogIH0KfQ=="
+                      "body": "ewogICJjb21taXQiOiAiNGQ1YzkxMGE5MjRlN2NhZGRhNTFhOGQ5NWMwYTEzZDlhNTVhYWFhYSIsCiAgInNlZWQiOiA0MiwKICAic2NlbmUiOiAiQm9vdCIsCiAgImxvZ2ljYWwiOiB7CiAgICAid2lkdGgiOiA2NDAsCiAgICAiaGVpZ2h0IjogMzYwCiAgfSwKICAiY2FudmFzIjogewogICAgIndpZHRoIjogNjQwLAogICAgImhlaWdodCI6IDM2MCwKICAgICJjc3NXaWR0aCI6IDE5MjAsCiAgICAiY3NzSGVpZ2h0IjogMTA4MAogIH0KfQ=="
                     }
                   ]
                 }
@@ -470,18 +470,18 @@
                   "workerIndex": 2,
                   "parallelIndex": 2,
                   "status": "passed",
-                  "duration": 5477,
+                  "duration": 2765,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-29T01:33:13.097Z",
+                  "startTime": "2026-11-29T02:00:21.620Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "snapshot",
                       "contentType": "application/json",
-                      "body": "ewogICJjb21taXQiOiAiZGVlODQ1NDdkNjUxYWQ3NTgzMGZkYzY0NzUzMDRiZjhjYjg3ZTJhYSIsCiAgInNlZWQiOiA0MiwKICAic2NlbmUiOiAiQm9vdCIsCiAgImxvZ2ljYWwiOiB7CiAgICAid2lkdGgiOiA2NDAsCiAgICAiaGVpZ2h0IjogMzYwCiAgfSwKICAiY2FudmFzIjogewogICAgIndpZHRoIjogNjQwLAogICAgImhlaWdodCI6IDM2MCwKICAgICJjc3NXaWR0aCI6IDEyODAsCiAgICAiY3NzSGVpZ2h0IjogNzIwCiAgfQp9"
+                      "body": "ewogICJjb21taXQiOiAiNGQ1YzkxMGE5MjRlN2NhZGRhNTFhOGQ5NWMwYTEzZDlhNTVhYWFhYSIsCiAgInNlZWQiOiA0MiwKICAic2NlbmUiOiAiQm9vdCIsCiAgImxvZ2ljYWwiOiB7CiAgICAid2lkdGgiOiA2NDAsCiAgICAiaGVpZ2h0IjogMzYwCiAgfSwKICAiY2FudmFzIjogewogICAgIndpZHRoIjogNjQwLAogICAgImhlaWdodCI6IDM2MCwKICAgICJjc3NXaWR0aCI6IDEyODAsCiAgICAiY3NzSGVpZ2h0IjogNzIwCiAgfQp9"
                     }
                   ]
                 }
@@ -499,18 +499,18 @@
                   "workerIndex": 4,
                   "parallelIndex": 4,
                   "status": "passed",
-                  "duration": 5269,
+                  "duration": 4761,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-29T01:33:13.108Z",
+                  "startTime": "2026-11-29T02:00:21.683Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "snapshot",
                       "contentType": "application/json",
-                      "body": "ewogICJjb21taXQiOiAiZGVlODQ1NDdkNjUxYWQ3NTgzMGZkYzY0NzUzMDRiZjhjYjg3ZTJhYSIsCiAgInNlZWQiOiA0MiwKICAic2NlbmUiOiAiQm9vdCIsCiAgImxvZ2ljYWwiOiB7CiAgICAid2lkdGgiOiA2NDAsCiAgICAiaGVpZ2h0IjogMzYwCiAgfSwKICAiY2FudmFzIjogewogICAgIndpZHRoIjogNjQwLAogICAgImhlaWdodCI6IDM2MCwKICAgICJjc3NXaWR0aCI6IDEyODAsCiAgICAiY3NzSGVpZ2h0IjogNzIwCiAgfQp9"
+                      "body": "ewogICJjb21taXQiOiAiNGQ1YzkxMGE5MjRlN2NhZGRhNTFhOGQ5NWMwYTEzZDlhNTVhYWFhYSIsCiAgInNlZWQiOiA0MiwKICAic2NlbmUiOiAiQm9vdCIsCiAgImxvZ2ljYWwiOiB7CiAgICAid2lkdGgiOiA2NDAsCiAgICAiaGVpZ2h0IjogMzYwCiAgfSwKICAiY2FudmFzIjogewogICAgIndpZHRoIjogNjQwLAogICAgImhlaWdodCI6IDM2MCwKICAgICJjc3NXaWR0aCI6IDEyODAsCiAgICAiY3NzSGVpZ2h0IjogNzIwCiAgfQp9"
                     }
                   ]
                 }
@@ -528,18 +528,18 @@
                   "workerIndex": 6,
                   "parallelIndex": 6,
                   "status": "passed",
-                  "duration": 5445,
+                  "duration": 2790,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-29T01:33:13.138Z",
+                  "startTime": "2026-11-29T02:00:21.666Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "snapshot",
                       "contentType": "application/json",
-                      "body": "ewogICJjb21taXQiOiAiZGVlODQ1NDdkNjUxYWQ3NTgzMGZkYzY0NzUzMDRiZjhjYjg3ZTJhYSIsCiAgInNlZWQiOiA0MiwKICAic2NlbmUiOiAiQm9vdCIsCiAgImxvZ2ljYWwiOiB7CiAgICAid2lkdGgiOiA2NDAsCiAgICAiaGVpZ2h0IjogMzYwCiAgfSwKICAiY2FudmFzIjogewogICAgIndpZHRoIjogNjQwLAogICAgImhlaWdodCI6IDM2MCwKICAgICJjc3NXaWR0aCI6IDEyODAsCiAgICAiY3NzSGVpZ2h0IjogNzIwCiAgfQp9"
+                      "body": "ewogICJjb21taXQiOiAiNGQ1YzkxMGE5MjRlN2NhZGRhNTFhOGQ5NWMwYTEzZDlhNTVhYWFhYSIsCiAgInNlZWQiOiA0MiwKICAic2NlbmUiOiAiQm9vdCIsCiAgImxvZ2ljYWwiOiB7CiAgICAid2lkdGgiOiA2NDAsCiAgICAiaGVpZ2h0IjogMzYwCiAgfSwKICAiY2FudmFzIjogewogICAgIndpZHRoIjogNjQwLAogICAgImhlaWdodCI6IDM2MCwKICAgICJjc3NXaWR0aCI6IDEyODAsCiAgICAiY3NzSGVpZ2h0IjogNzIwCiAgfQp9"
                     }
                   ]
                 }
@@ -554,21 +554,21 @@
               "projectName": "iphone-14-landscape",
               "results": [
                 {
-                  "workerIndex": 11,
-                  "parallelIndex": 1,
+                  "workerIndex": 8,
+                  "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 2955,
+                  "duration": 2597,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-29T01:33:20.279Z",
+                  "startTime": "2026-11-29T02:00:25.710Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "snapshot",
                       "contentType": "application/json",
-                      "body": "ewogICJjb21taXQiOiAiZGVlODQ1NDdkNjUxYWQ3NTgzMGZkYzY0NzUzMDRiZjhjYjg3ZTJhYSIsCiAgInNlZWQiOiA0MiwKICAic2NlbmUiOiAiQm9vdCIsCiAgImxvZ2ljYWwiOiB7CiAgICAid2lkdGgiOiA3OTQsCiAgICAiaGVpZ2h0IjogMzYwCiAgfSwKICAiY2FudmFzIjogewogICAgIndpZHRoIjogNzk0LAogICAgImhlaWdodCI6IDM2MCwKICAgICJjc3NXaWR0aCI6IDc0OS44NzUsCiAgICAiY3NzSGVpZ2h0IjogMzQwCiAgfQp9"
+                      "body": "ewogICJjb21taXQiOiAiNGQ1YzkxMGE5MjRlN2NhZGRhNTFhOGQ5NWMwYTEzZDlhNTVhYWFhYSIsCiAgInNlZWQiOiA0MiwKICAic2NlbmUiOiAiQm9vdCIsCiAgImxvZ2ljYWwiOiB7CiAgICAid2lkdGgiOiA3OTQsCiAgICAiaGVpZ2h0IjogMzYwCiAgfSwKICAiY2FudmFzIjogewogICAgIndpZHRoIjogNzk0LAogICAgImhlaWdodCI6IDM2MCwKICAgICJjc3NXaWR0aCI6IDc0OS44NzUsCiAgICAiY3NzSGVpZ2h0IjogMzQwCiAgfQp9"
                     }
                   ]
                 }
@@ -583,21 +583,21 @@
               "projectName": "pixel-7-landscape",
               "results": [
                 {
-                  "workerIndex": 8,
-                  "parallelIndex": 6,
+                  "workerIndex": 12,
+                  "parallelIndex": 1,
                   "status": "passed",
-                  "duration": 1950,
+                  "duration": 1497,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-29T01:33:20.037Z",
+                  "startTime": "2026-11-29T02:00:25.944Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "snapshot",
                       "contentType": "application/json",
-                      "body": "ewogICJjb21taXQiOiAiZGVlODQ1NDdkNjUxYWQ3NTgzMGZkYzY0NzUzMDRiZjhjYjg3ZTJhYSIsCiAgInNlZWQiOiA0MiwKICAic2NlbmUiOiAiQm9vdCIsCiAgImxvZ2ljYWwiOiB7CiAgICAid2lkdGgiOiA4NjMsCiAgICAiaGVpZ2h0IjogMzYwCiAgfSwKICAiY2FudmFzIjogewogICAgIndpZHRoIjogODYzLAogICAgImhlaWdodCI6IDM2MCwKICAgICJjc3NXaWR0aCI6IDg2MywKICAgICJjc3NIZWlnaHQiOiAzNjAKICB9Cn0="
+                      "body": "ewogICJjb21taXQiOiAiNGQ1YzkxMGE5MjRlN2NhZGRhNTFhOGQ5NWMwYTEzZDlhNTVhYWFhYSIsCiAgInNlZWQiOiA0MiwKICAic2NlbmUiOiAiQm9vdCIsCiAgImxvZ2ljYWwiOiB7CiAgICAid2lkdGgiOiA4NjMsCiAgICAiaGVpZ2h0IjogMzYwCiAgfSwKICAiY2FudmFzIjogewogICAgIndpZHRoIjogODYzLAogICAgImhlaWdodCI6IDM2MCwKICAgICJjc3NXaWR0aCI6IDg2MywKICAgICJjc3NIZWlnaHQiOiAzNjAKICB9Cn0="
                     }
                   ]
                 }
@@ -613,20 +613,20 @@
               "results": [
                 {
                   "workerIndex": 9,
-                  "parallelIndex": 7,
+                  "parallelIndex": 6,
                   "status": "passed",
-                  "duration": 2894,
+                  "duration": 2557,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-29T01:33:20.156Z",
+                  "startTime": "2026-11-29T02:00:25.820Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "snapshot",
                       "contentType": "application/json",
-                      "body": "ewogICJjb21taXQiOiAiZGVlODQ1NDdkNjUxYWQ3NTgzMGZkYzY0NzUzMDRiZjhjYjg3ZTJhYSIsCiAgInNlZWQiOiA0MiwKICAic2NlbmUiOiAiQm9vdCIsCiAgImxvZ2ljYWwiOiB7CiAgICAid2lkdGgiOiA2NDAsCiAgICAiaGVpZ2h0IjogMzYwCiAgfSwKICAiY2FudmFzIjogewogICAgIndpZHRoIjogNjQwLAogICAgImhlaWdodCI6IDM2MCwKICAgICJjc3NXaWR0aCI6IDM5MCwKICAgICJjc3NIZWlnaHQiOiAyMTkuMzc1CiAgfQp9"
+                      "body": "ewogICJjb21taXQiOiAiNGQ1YzkxMGE5MjRlN2NhZGRhNTFhOGQ5NWMwYTEzZDlhNTVhYWFhYSIsCiAgInNlZWQiOiA0MiwKICAic2NlbmUiOiAiQm9vdCIsCiAgImxvZ2ljYWwiOiB7CiAgICAid2lkdGgiOiA2NDAsCiAgICAiaGVpZ2h0IjogMzYwCiAgfSwKICAiY2FudmFzIjogewogICAgIndpZHRoIjogNjQwLAogICAgImhlaWdodCI6IDM2MCwKICAgICJjc3NXaWR0aCI6IDM5MCwKICAgICJjc3NIZWlnaHQiOiAyMTkuMzc1CiAgfQp9"
                     }
                   ]
                 }
@@ -655,12 +655,12 @@
                   "workerIndex": 1,
                   "parallelIndex": 1,
                   "status": "passed",
-                  "duration": 5072,
+                  "duration": 2787,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-29T01:33:13.059Z",
+                  "startTime": "2026-11-29T02:00:21.561Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -678,12 +678,12 @@
                   "workerIndex": 3,
                   "parallelIndex": 3,
                   "status": "passed",
-                  "duration": 5489,
+                  "duration": 2627,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-29T01:33:13.045Z",
+                  "startTime": "2026-11-29T02:00:21.621Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -701,12 +701,12 @@
                   "workerIndex": 5,
                   "parallelIndex": 5,
                   "status": "passed",
-                  "duration": 5431,
+                  "duration": 5737,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-29T01:33:13.087Z",
+                  "startTime": "2026-11-29T02:00:21.651Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -724,12 +724,12 @@
                   "workerIndex": 7,
                   "parallelIndex": 7,
                   "status": "passed",
-                  "duration": 5466,
+                  "duration": 2893,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-29T01:33:13.168Z",
+                  "startTime": "2026-11-29T02:00:21.688Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -744,15 +744,15 @@
               "projectName": "iphone-14-landscape",
               "results": [
                 {
-                  "workerIndex": 12,
-                  "parallelIndex": 0,
+                  "workerIndex": 10,
+                  "parallelIndex": 3,
                   "status": "passed",
-                  "duration": 2868,
+                  "duration": 2482,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-29T01:33:20.314Z",
+                  "startTime": "2026-11-29T02:00:25.867Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -767,15 +767,15 @@
               "projectName": "pixel-7-landscape",
               "results": [
                 {
-                  "workerIndex": 10,
-                  "parallelIndex": 3,
+                  "workerIndex": 11,
+                  "parallelIndex": 2,
                   "status": "passed",
-                  "duration": 1798,
+                  "duration": 1424,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-29T01:33:20.224Z",
+                  "startTime": "2026-11-29T02:00:25.932Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -791,14 +791,14 @@
               "results": [
                 {
                   "workerIndex": 13,
-                  "parallelIndex": 2,
+                  "parallelIndex": 7,
                   "status": "passed",
-                  "duration": 2918,
+                  "duration": 2376,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-29T01:33:20.417Z",
+                  "startTime": "2026-11-29T02:00:26.063Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -816,8 +816,8 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-11-29T01:33:06.046Z",
-    "duration": 19922.657000000003,
+    "startTime": "2026-11-29T02:00:14.752Z",
+    "duration": 16266.932999999999,
     "expected": 14,
     "skipped": 0,
     "unexpected": 0,

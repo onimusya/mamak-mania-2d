@@ -691,6 +691,22 @@
       "alt": "Screenshot of boot at pixel-7-landscape from task-20261129-03"
     },
     {
+      "file": "evidence/task-20261129-03/critic-progress-local-desktop-720.png",
+      "task": "task-20261129-03",
+      "screen": "critic-progress-local",
+      "viewport": "desktop-720",
+      "caption": "",
+      "alt": "Screenshot of critic-progress-local at desktop-720 from task-20261129-03"
+    },
+    {
+      "file": "evidence/task-20261129-03/critic-progress-local-iphone-14-portrait.png",
+      "task": "task-20261129-03",
+      "screen": "critic-progress-local",
+      "viewport": "iphone-14-portrait",
+      "caption": "",
+      "alt": "Screenshot of critic-progress-local at iphone-14-portrait from task-20261129-03"
+    },
+    {
       "file": "evidence/task-20261129-03/progress-page-desktop-720.png",
       "task": "task-20261129-03",
       "screen": "progress",
@@ -765,6 +781,15 @@
   ],
   "verdicts": [
     {
+      "task": "task-20261129-03",
+      "critic": "wf-code-reviewer",
+      "result": "FAIL",
+      "gap": "The default critic-capture path cannot reach the required local preview URL.",
+      "commit": "4d5c910a924e7cadda51a8d95c0a13d9a55aaaaa",
+      "evidence": "evidence/task-20261129-03/critic-capture-default-url.txt",
+      "source": "docs/tasks/task-20261129-03"
+    },
+    {
       "task": "task-20261129-02",
       "critic": "wf-code-reviewer, gpt-5.6-terra, fresh context",
       "result": "PASS",
@@ -778,7 +803,7 @@
     {
       "kind": "e2e",
       "label": "Playwright (e2e-results.json)",
-      "result": "14 passed, 0 failed, 0 flaky, 0 skipped in 19923 ms",
+      "result": "14 passed, 0 failed, 0 flaky, 0 skipped in 16267 ms",
       "task": "task-20261129-03",
       "file": "evidence/task-20261129-03/e2e-results.json",
       "source": "evidence"
@@ -786,7 +811,7 @@
     {
       "kind": "unit",
       "label": "Vitest (unit-tests.txt)",
-      "result": "Tests: 10 passed, 0 failed. Files: 3 passed, 0 failed. Duration 808ms",
+      "result": "Tests: 10 passed, 0 failed. Files: 3 passed, 0 failed. Duration 583ms",
       "task": "task-20261129-03",
       "file": "evidence/task-20261129-03/unit-tests.txt",
       "source": "evidence"
@@ -833,7 +858,13 @@
     }
   ],
   "blockers": [],
-  "nextGaps": [],
+  "nextGaps": [
+    {
+      "task": "task-20261129-03",
+      "text": "The default critic-capture path cannot reach the required local preview URL.",
+      "source": "verdict FAIL"
+    }
+  ],
   "evidence": {
     "task-20261129-02": [
       {
@@ -1039,8 +1070,56 @@
         "bytes": 396
       },
       {
+        "name": "capture-default-url-after-fix.txt",
+        "bytes": 268
+      },
+      {
         "name": "capture-game-output.txt",
         "bytes": 282
+      },
+      {
+        "name": "critic-capture-default-url.txt",
+        "bytes": 552
+      },
+      {
+        "name": "critic-make-ab-distribution.json",
+        "bytes": 161
+      },
+      {
+        "name": "critic-page-local-and-deployed.json",
+        "bytes": 685
+      },
+      {
+        "name": "critic-progress-local-desktop-720.json",
+        "bytes": 355
+      },
+      {
+        "name": "critic-progress-local-desktop-720.png",
+        "bytes": 622676
+      },
+      {
+        "name": "critic-progress-local-iphone-14-portrait.json",
+        "bytes": 359
+      },
+      {
+        "name": "critic-progress-local-iphone-14-portrait.png",
+        "bytes": 1037301
+      },
+      {
+        "name": "critic-score-ab-fixture-output.txt",
+        "bytes": 524
+      },
+      {
+        "name": "critic-score-ab-fixture-result.json",
+        "bytes": 2186
+      },
+      {
+        "name": "critic-tools-exit-codes.txt",
+        "bytes": 67
+      },
+      {
+        "name": "critic-update-idempotency.txt",
+        "bytes": 303
       },
       {
         "name": "e2e-results.json",
@@ -1048,11 +1127,11 @@
       },
       {
         "name": "e2e.txt",
-        "bytes": 1963
+        "bytes": 2088
       },
       {
         "name": "lint.txt",
-        "bytes": 55
+        "bytes": 48
       },
       {
         "name": "make-ab-20-runs-output.txt",
@@ -1069,6 +1148,10 @@
       {
         "name": "page-layout-checks.json",
         "bytes": 2208
+      },
+      {
+        "name": "preview-listen.txt",
+        "bytes": 52
       },
       {
         "name": "progress-page-desktop-720.json",
@@ -1100,11 +1183,15 @@
       },
       {
         "name": "typecheck.txt",
-        "bytes": 69
+        "bytes": 57
       },
       {
         "name": "unit-tests.txt",
-        "bytes": 249
+        "bytes": 251
+      },
+      {
+        "name": "update-idempotent.txt",
+        "bytes": 297
       }
     ]
   }

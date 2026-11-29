@@ -1,0 +1,8 @@
+first_exit=0
+second_exit=0
+sha256_first=0FB6591FB89A041A9B0B3E91AF72251E1E077056FFAF2364BD06B1956380D39B
+sha256_second=0FB6591FB89A041A9B0B3E91AF72251E1E077056FFAF2364BD06B1956380D39B
+identical=True
+run_1=progress/data.json updated.
+run_2=progress/data.json unchanged.
+final_update_exit=0 check_exit=0

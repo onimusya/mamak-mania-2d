@@ -1,0 +1,22 @@
+{
+  "commit": "4d5c910a924e7cadda51a8d95c0a13d9a55aaaaa",
+  "local": {
+    "url": "http://localhost:4173/mamak-mania-2d/progress/",
+    "tasks": 27,
+    "taskCounts": { "pending": 24, "in-progress": 0, "testing": 1, "done": 2, "failed": 0 },
+    "phoneWidth": 390,
+    "scrollWidth": 390,
+    "images": 11,
+    "imagesWithoutAlt": 0
+  },
+  "deployed": {
+    "url": "https://onimusya.github.io/mamak-mania-2d/progress/",
+    "tasks": 27,
+    "taskCounts": { "pending": 24, "in-progress": 0, "testing": 1, "done": 2, "failed": 0 },
+    "phoneWidth": 390,
+    "scrollWidth": 390,
+    "images": 11,
+    "imagesWithoutAlt": 0,
+    "ci": "success run #4 (status as of this page load)"
+  }
+}

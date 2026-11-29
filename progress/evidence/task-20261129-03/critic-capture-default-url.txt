@@ -1,0 +1,7 @@
+Command: node scripts/critic/capture.mjs --name critic-boot --viewport desktop-720,pixel-7-landscape --seed 7 --out test-results/task-20261129-03-review/capture-game
+Preview command: npm run preview
+Observed listener: [::1]:4173 only.
+Result: exit 1.
+Failure: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:4173/mamak-mania-2d/?debug=1&seed=7.
+The capture tool default URL is http://127.0.0.1:4173/mamak-mania-2d/.
+Control: with --url http://localhost:4173/mamak-mania-2d/, the same capture completed for desktop-720 and pixel-7-landscape.
