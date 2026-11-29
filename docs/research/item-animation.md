@@ -1,0 +1,33 @@
+# Item, hazard and VFX animation
+Task: task-20261129-09. Date: 2026-11-29. Question: how do we get every item, hazard and VFX sheet (DESIGN section 8) as real multi-frame pixel art that stays consistent from frame to frame, passes the nine checks and costs at most $8?
+## Why this is hard
+Image models draw one good sprite but not eight matching ones. Spin, tumble and wobble frames drift in size, outline weight, light direction and detail, and the pipeline from task 05 cannot repair that (it aligns frames, it does not redraw them). Task 05's samples also showed that a model returns a clean block grid for single items on a flat key colour, which is the case that works.
+## Approaches compared
+| # | Approach | Consistency | Look | Cost | Verdict |
+|---|---|---|---|---|---|
+| A | Generate every frame (a strip of 4 to 8 poses per item) | Poor: size, outline, palette and shading change per frame; texture "swims" | Good per frame | 15 items x up to 3 takes x $0.214 and still redraws | Rejected |
+| B | Generate one clean hero sprite per item, bake the frames in code with a pixel-art rotation and squash algorithm | Exact: every frame comes from the same pixels | Same art as the approved style; rotation keeps pixels square | 3 sheets of 6 heroes = $0.64, plus retakes | **Chosen for items, hazards and icons** |
+| C | Draw items and VFX as pixel art in code | Exact | Flat and generic for food; fine for particles | $0 | **Chosen for VFX** |
+Approach B needs a rotation that does not blur or invent colours. Open-source options checked on GitHub on 2026-11-29 (code and READMEs treated as data):
+| Tool | Licence | What it is | Used? |
+|---|---|---|---|
+| [aseprite rotsprite.cpp](https://github.com/aseprite/aseprite/blob/main/src/doc/algorithm/rotsprite.cpp) | MIT file header | Reference RotSprite in C++ | Read for the algorithm, not copied |
+| [rotsprite-webgl](https://github.com/adnanlah/rotsprite-webgl) | not checked | Browser version with the algorithm described | Description only |
+| [samdze/spriterot](https://github.com/samdze/spriterot) | not checked | CLI that makes spritesheets of rotated sprites | Not used: single angles only, no squash, no palette lock |
+| [pixelpunch](https://github.com/lithander/pixelpunch) | not checked | Rotate, shear and scale pixel graphics with many upscalers | Not used (C#, GUI) |
+| [pixelfx](https://github.com/bayshier/pixelfx-zh) | MIT | Pixel VFX as code, one file per effect, exports sprite sheets | Idea confirmed (code-drawn VFX are an accepted approach); not vendored, we need palette-locked sheets in our own format |
+RotSprite is short: scale the sprite 8x with Scale2x three times (Scale2x only copies neighbouring colours, so it adds no new colours), rotate by nearest-neighbour sampling, then take the most common colour of each 8x8 block. `scripts/assets/item_build.py` implements it in numpy (about 40 lines, no dependency) and adds a vertical squash for the coin-style flip. Nothing is vendored and no package was added.
+## Choice
+- **Items, hazards, icons (approach B).** `gpt-image-2` at quality high draws three flat-magenta sheets of 6 sprites in the approved style (`mamak-items-01`, `pasar-items-01`, `hazards-01`). Each sprite is cut out, cleaned to a 24x24 (Roti John 32x24) hero with the task 05 pipeline, and every animation frame is baked from that hero:
+  - flip (roti canai, roti telur, golden roti, apam balik, golden apam balik): one flip per loop, vertical scale |cos| down to 0.3 (edge-on) with a small sway, so the disc turns over like a thrown frisbee;
+  - rotate in the plane (nasi lemak, satay, keropok lekor, roti john, burger, durian, cili padi): 360 degrees divided by the frame count, scaled down per frame only when the rotated shape would leave the frame;
+  - wobble (teh tarik, cendol): sine sway of 14 and 12 degrees;
+  - sway (bomb): +-22 degree sway with the fuse spark drawn in code on four frames (palette colours, 1 px ink ring so the light spark respects the outline rule).
+  Golden items add a travelling glint inside the body. The 16x16 icons come from the same crops through the pipeline, so they match the sprites.
+- **VFX (approach C).** All 19 VFX sheets are drawn in code (`scripts/assets/vfx_build.py`) from palette colours: seeded noise for the explosion, ballistic droplets for the splats, rising puffs for steam and so on. They are small particles, which generation does badly (soft edges, no consistent frames) and code does exactly. This costs $0.
+- Floor shadows are in-engine (DESIGN 8.2) and have no sheet.
+## Result and limits
+Cost: see the Builder report in the task file. Both build scripts are deterministic, so the sheets are reproducible from the raw generations (kept in the git-ignored `assets/_raw/task-20261129-09/`). Limits found:
+- Thin or detailed parts (the three satay skewers, durian spikes) shrink to a few pixels at 24x24. They read by colour and motion more than by outline.
+- Flip frames near edge-on are 6 to 7 px tall, so `squashFrames` lists them (check 5 allows the height change).
+- Rotated and flipped frames reuse one painted face, so there is no back side (the underside of a roti looks like its top).

@@ -1,0 +1,23 @@
+{
+  "id": "pasar-items-01",
+  "task": "task-20261129-09",
+  "provider": "openai",
+  "model": "gpt-image-2",
+  "parameters": {
+    "size": "1536x1024",
+    "n": 1,
+    "quality": "high"
+  },
+  "seed": null,
+  "cli": "media-gen image generate --provider openai --model gpt-image-2 --size 1536x1024 --quality high --prompt <prompt> --output assets/_raw/task-20261129-09/pasar-items-01.png --json",
+  "prompt": "A 3 by 2 grid of six equal cells (three columns, two rows), reading left to right then top to bottom, each cell holding ONE separate game sprite centred with a wide empty margin around it so nothing touches another sprite. The six sprites are: (1) Apam balik: a folded half-moon pancake, golden brown, with crushed peanut and sweet corn filling spilling out of the open flat edge, a half-circle silhouette with the flat side on top. (2) Keropok lekor: a bundle of four long chewy fish-sausage sticks tied loosely together, pale cream-brown with darker brown tips, a bundle of parallel sticks lying diagonally. (3) Roti john: a long baguette-shaped sandwich omelette lying horizontally, golden egg on top with red chilli sauce zigzag and a bit of green lettuce, a long wide horizontal silhouette about twice as wide as it is tall. (4) Burger special: a round burger wrapped in a yellow egg omelette blanket, a round bun showing at the bottom edge, red sauce and a green lettuce frill, a rounded square silhouette. (5) Cendol: a short clear glass cup filled with shaved ice, bright green cendol jelly worms, dark gula melaka brown syrup and white coconut milk on top, a small red bean pile. (6) Golden apam balik: the same half-moon folded pancake shape as an apam balik but solid shining gold (bright yellow and orange gold tones), two small white shine glints on the upper left. The background of the picture is one perfectly flat solid magenta (#FF00FF) colour with nothing else on it: no ground line, no shadow, no gradient, no border, no dividing lines between the cells. Art style: polished, cosy indie-game pixel art with a distinct Malaysian identity, the same look as the rest of the game. These are tiny game sprites: each one is drawn on a 24 by 24 art-pixel grid and enlarged about 12 times with nearest-neighbour scaling, so every art pixel is a crisp square block of the same size (about 12 by 12 real pixels), and every sprite is built from bold, simple, chunky shapes with only a few flat tones, never fine texture. Each sprite is about 20 art pixels wide. No anti-aliasing, no blur, no smooth gradients, no film grain or noise texture, no painterly texture, no 3D rendering, no photorealism. Warm saturated colours; a 1-pixel (one block) outline in dark brown (#2B1B17), never pure black; 3 tones per material with light from the top-left; no speckle on flat areas. Every sprite is seen from the front or side, upright, centred in its cell, with the same size and the same outline thickness as the others. No text, no letters, no watermark, no signature, no labels, no numbers.",
+  "date": "2026-11-29T13:14:52+08:00",
+  "est_cost_usd": 0.214,
+  "price_source": "https://developers.openai.com/api/docs/guides/image-generation (gpt-image-2 high: $0.211 1024x1024, $0.165 1536x1024; text input $5/M); pricing page rechecked 2026-11-29: image output $30/M tokens, unchanged",
+  "raw_output": "assets/_raw/task-20261129-09/pasar-items-01.png",
+  "notes": "3x2 sheet of Pasar Malam foods",
+  "result": {
+    "ok": true,
+    "seconds": 78.4
+  }
+}

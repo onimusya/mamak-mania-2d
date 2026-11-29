@@ -1,0 +1,23 @@
+{
+  "id": "mamak-items-01",
+  "task": "task-20261129-09",
+  "provider": "openai",
+  "model": "gpt-image-2",
+  "parameters": {
+    "size": "1536x1024",
+    "n": 1,
+    "quality": "high"
+  },
+  "seed": null,
+  "cli": "media-gen image generate --provider openai --model gpt-image-2 --size 1536x1024 --quality high --prompt <prompt> --output assets/_raw/task-20261129-09/mamak-items-01.png --json",
+  "prompt": "A 3 by 2 grid of six equal cells (three columns, two rows), reading left to right then top to bottom, each cell holding ONE separate game sprite centred with a wide empty margin around it so nothing touches another sprite. The six sprites are: (1) Roti canai: a flat round golden-brown flatbread disc seen flat-on, crisp ripple lines swirling from the centre, buttery gold highlights, a round silhouette. (2) Roti telur: a square folded flatbread parcel with a bright egg-yellow patch showing at the folded corner, a clearly square silhouette. (3) Nasi lemak: a small green banana-leaf bungkus pyramid, a triangular leaf parcel opened at the top showing white coconut rice, one red sambal dollop and a slice of cucumber. (4) Satay: three wooden skewers fanned out like a hand of cards, each with four brown grilled meat chunks and a pale cream stick, a long thin diagonal silhouette. (5) Teh tarik: a tall tapered glass mug seen from the side, brown milk tea inside with a thick cream foam top, a clear glass rim and a small handle on the right. (6) Golden roti: a flat round disc of roti canai that is solid shining gold (bright yellow and orange gold tones), with two small white shine glints on the upper left, a round silhouette. The background of the picture is one perfectly flat solid magenta (#FF00FF) colour with nothing else on it: no ground line, no shadow, no gradient, no border, no dividing lines between the cells. Art style: polished, cosy indie-game pixel art with a distinct Malaysian identity, the same look as the rest of the game. These are tiny game sprites: each one is drawn on a 24 by 24 art-pixel grid and enlarged about 12 times with nearest-neighbour scaling, so every art pixel is a crisp square block of the same size (about 12 by 12 real pixels), and every sprite is built from bold, simple, chunky shapes with only a few flat tones, never fine texture. Each sprite is about 20 art pixels wide. No anti-aliasing, no blur, no smooth gradients, no film grain or noise texture, no painterly texture, no 3D rendering, no photorealism. Warm saturated colours; a 1-pixel (one block) outline in dark brown (#2B1B17), never pure black; 3 tones per material with light from the top-left; no speckle on flat areas. Every sprite is seen from the front or side, upright, centred in its cell, with the same size and the same outline thickness as the others. No text, no letters, no watermark, no signature, no labels, no numbers.",
+  "date": "2026-11-29T13:12:36+08:00",
+  "est_cost_usd": 0.214,
+  "price_source": "https://developers.openai.com/api/docs/guides/image-generation (gpt-image-2 high: $0.211 1024x1024, $0.165 1536x1024; text input $5/M); pricing page rechecked 2026-11-29: image output $30/M tokens, unchanged",
+  "raw_output": "assets/_raw/task-20261129-09/mamak-items-01.png",
+  "notes": "first take, 3x2 sheet of Mamak foods",
+  "result": {
+    "ok": true,
+    "seconds": 73.3
+  }
+}

@@ -1,0 +1,323 @@
+{
+  "mamak": {
+    "item_apam_balik": {
+      "minMeanDeltaE": 0.018,
+      "meanDeltaE": 0.158,
+      "shareOfCasesUnder0.08": 0.169,
+      "worstPixelShareUnder0.06": 0.368,
+      "cases": 528
+    },
+    "item_burger_special": {
+      "minMeanDeltaE": 0.1,
+      "meanDeltaE": 0.206,
+      "shareOfCasesUnder0.08": 0.0,
+      "worstPixelShareUnder0.06": 0.147,
+      "cases": 528
+    },
+    "item_cendol": {
+      "minMeanDeltaE": 0.022,
+      "meanDeltaE": 0.137,
+      "shareOfCasesUnder0.08": 0.237,
+      "worstPixelShareUnder0.06": 0.22,
+      "cases": 396
+    },
+    "item_golden_apam_balik": {
+      "minMeanDeltaE": 0.024,
+      "meanDeltaE": 0.181,
+      "shareOfCasesUnder0.08": 0.059,
+      "worstPixelShareUnder0.06": 0.368,
+      "cases": 528
+    },
+    "item_golden_roti": {
+      "minMeanDeltaE": 0.077,
+      "meanDeltaE": 0.24,
+      "shareOfCasesUnder0.08": 0.002,
+      "worstPixelShareUnder0.06": 0.218,
+      "cases": 528
+    },
+    "item_keropok_lekor": {
+      "minMeanDeltaE": 0.051,
+      "meanDeltaE": 0.177,
+      "shareOfCasesUnder0.08": 0.053,
+      "worstPixelShareUnder0.06": 0.27,
+      "cases": 528
+    },
+    "item_nasi_lemak": {
+      "minMeanDeltaE": 0.036,
+      "meanDeltaE": 0.139,
+      "shareOfCasesUnder0.08": 0.207,
+      "worstPixelShareUnder0.06": 0.249,
+      "cases": 396
+    },
+    "item_roti_canai": {
+      "minMeanDeltaE": 0.044,
+      "meanDeltaE": 0.21,
+      "shareOfCasesUnder0.08": 0.017,
+      "worstPixelShareUnder0.06": 0.22,
+      "cases": 528
+    },
+    "item_roti_john": {
+      "minMeanDeltaE": 0.042,
+      "meanDeltaE": 0.16,
+      "shareOfCasesUnder0.08": 0.119,
+      "worstPixelShareUnder0.06": 0.261,
+      "cases": 528
+    },
+    "item_roti_telur": {
+      "minMeanDeltaE": 0.059,
+      "meanDeltaE": 0.223,
+      "shareOfCasesUnder0.08": 0.008,
+      "worstPixelShareUnder0.06": 0.229,
+      "cases": 528
+    },
+    "item_satay": {
+      "minMeanDeltaE": 0.016,
+      "meanDeltaE": 0.161,
+      "shareOfCasesUnder0.08": 0.25,
+      "worstPixelShareUnder0.06": 0.493,
+      "cases": 528
+    },
+    "item_teh_tarik": {
+      "minMeanDeltaE": 0.08,
+      "meanDeltaE": 0.195,
+      "shareOfCasesUnder0.08": 0.0,
+      "worstPixelShareUnder0.06": 0.171,
+      "cases": 396
+    },
+    "hazard_bomb": {
+      "minMeanDeltaE": 0.004,
+      "meanDeltaE": 0.132,
+      "shareOfCasesUnder0.08": 0.305,
+      "worstPixelShareUnder0.06": 0.374,
+      "cases": 528
+    },
+    "hazard_cili_padi": {
+      "minMeanDeltaE": 0.006,
+      "meanDeltaE": 0.161,
+      "shareOfCasesUnder0.08": 0.136,
+      "worstPixelShareUnder0.06": 0.291,
+      "cases": 264
+    },
+    "hazard_durian": {
+      "minMeanDeltaE": 0.027,
+      "meanDeltaE": 0.153,
+      "shareOfCasesUnder0.08": 0.106,
+      "worstPixelShareUnder0.06": 0.163,
+      "cases": 264
+    }
+  },
+  "pasar": {
+    "item_apam_balik": {
+      "minMeanDeltaE": 0.012,
+      "meanDeltaE": 0.18,
+      "shareOfCasesUnder0.08": 0.178,
+      "worstPixelShareUnder0.06": 0.676,
+      "cases": 528
+    },
+    "item_burger_special": {
+      "minMeanDeltaE": 0.097,
+      "meanDeltaE": 0.324,
+      "shareOfCasesUnder0.08": 0.0,
+      "worstPixelShareUnder0.06": 0.234,
+      "cases": 528
+    },
+    "item_cendol": {
+      "minMeanDeltaE": 0.054,
+      "meanDeltaE": 0.218,
+      "shareOfCasesUnder0.08": 0.061,
+      "worstPixelShareUnder0.06": 0.369,
+      "cases": 396
+    },
+    "item_golden_apam_balik": {
+      "minMeanDeltaE": 0.024,
+      "meanDeltaE": 0.255,
+      "shareOfCasesUnder0.08": 0.066,
+      "worstPixelShareUnder0.06": 0.632,
+      "cases": 528
+    },
+    "item_golden_roti": {
+      "minMeanDeltaE": 0.079,
+      "meanDeltaE": 0.373,
+      "shareOfCasesUnder0.08": 0.002,
+      "worstPixelShareUnder0.06": 0.391,
+      "cases": 528
+    },
+    "item_keropok_lekor": {
+      "minMeanDeltaE": 0.064,
+      "meanDeltaE": 0.284,
+      "shareOfCasesUnder0.08": 0.015,
+      "worstPixelShareUnder0.06": 0.336,
+      "cases": 528
+    },
+    "item_nasi_lemak": {
+      "minMeanDeltaE": 0.059,
+      "meanDeltaE": 0.203,
+      "shareOfCasesUnder0.08": 0.066,
+      "worstPixelShareUnder0.06": 0.367,
+      "cases": 396
+    },
+    "item_roti_canai": {
+      "minMeanDeltaE": 0.062,
+      "meanDeltaE": 0.329,
+      "shareOfCasesUnder0.08": 0.006,
+      "worstPixelShareUnder0.06": 0.4,
+      "cases": 528
+    },
+    "item_roti_john": {
+      "minMeanDeltaE": 0.051,
+      "meanDeltaE": 0.23,
+      "shareOfCasesUnder0.08": 0.061,
+      "worstPixelShareUnder0.06": 0.333,
+      "cases": 528
+    },
+    "item_roti_telur": {
+      "minMeanDeltaE": 0.069,
+      "meanDeltaE": 0.353,
+      "shareOfCasesUnder0.08": 0.002,
+      "worstPixelShareUnder0.06": 0.4,
+      "cases": 528
+    },
+    "item_satay": {
+      "minMeanDeltaE": 0.01,
+      "meanDeltaE": 0.111,
+      "shareOfCasesUnder0.08": 0.333,
+      "worstPixelShareUnder0.06": 0.647,
+      "cases": 528
+    },
+    "item_teh_tarik": {
+      "minMeanDeltaE": 0.085,
+      "meanDeltaE": 0.319,
+      "shareOfCasesUnder0.08": 0.0,
+      "worstPixelShareUnder0.06": 0.282,
+      "cases": 396
+    },
+    "hazard_bomb": {
+      "minMeanDeltaE": 0.018,
+      "meanDeltaE": 0.133,
+      "shareOfCasesUnder0.08": 0.142,
+      "worstPixelShareUnder0.06": 0.471,
+      "cases": 528
+    },
+    "hazard_cili_padi": {
+      "minMeanDeltaE": 0.029,
+      "meanDeltaE": 0.157,
+      "shareOfCasesUnder0.08": 0.212,
+      "worstPixelShareUnder0.06": 0.453,
+      "cases": 264
+    },
+    "hazard_durian": {
+      "minMeanDeltaE": 0.093,
+      "meanDeltaE": 0.219,
+      "shareOfCasesUnder0.08": 0.0,
+      "worstPixelShareUnder0.06": 0.265,
+      "cases": 264
+    }
+  },
+  "pasar_rain": {
+    "item_apam_balik": {
+      "minMeanDeltaE": 0.011,
+      "meanDeltaE": 0.179,
+      "shareOfCasesUnder0.08": 0.18,
+      "worstPixelShareUnder0.06": 0.662,
+      "cases": 528
+    },
+    "item_burger_special": {
+      "minMeanDeltaE": 0.097,
+      "meanDeltaE": 0.323,
+      "shareOfCasesUnder0.08": 0.0,
+      "worstPixelShareUnder0.06": 0.231,
+      "cases": 528
+    },
+    "item_cendol": {
+      "minMeanDeltaE": 0.054,
+      "meanDeltaE": 0.217,
+      "shareOfCasesUnder0.08": 0.061,
+      "worstPixelShareUnder0.06": 0.369,
+      "cases": 396
+    },
+    "item_golden_apam_balik": {
+      "minMeanDeltaE": 0.024,
+      "meanDeltaE": 0.254,
+      "shareOfCasesUnder0.08": 0.068,
+      "worstPixelShareUnder0.06": 0.618,
+      "cases": 528
+    },
+    "item_golden_roti": {
+      "minMeanDeltaE": 0.079,
+      "meanDeltaE": 0.372,
+      "shareOfCasesUnder0.08": 0.002,
+      "worstPixelShareUnder0.06": 0.391,
+      "cases": 528
+    },
+    "item_keropok_lekor": {
+      "minMeanDeltaE": 0.064,
+      "meanDeltaE": 0.283,
+      "shareOfCasesUnder0.08": 0.015,
+      "worstPixelShareUnder0.06": 0.336,
+      "cases": 528
+    },
+    "item_nasi_lemak": {
+      "minMeanDeltaE": 0.059,
+      "meanDeltaE": 0.202,
+      "shareOfCasesUnder0.08": 0.076,
+      "worstPixelShareUnder0.06": 0.367,
+      "cases": 396
+    },
+    "item_roti_canai": {
+      "minMeanDeltaE": 0.062,
+      "meanDeltaE": 0.328,
+      "shareOfCasesUnder0.08": 0.006,
+      "worstPixelShareUnder0.06": 0.4,
+      "cases": 528
+    },
+    "item_roti_john": {
+      "minMeanDeltaE": 0.051,
+      "meanDeltaE": 0.229,
+      "shareOfCasesUnder0.08": 0.061,
+      "worstPixelShareUnder0.06": 0.333,
+      "cases": 528
+    },
+    "item_roti_telur": {
+      "minMeanDeltaE": 0.069,
+      "meanDeltaE": 0.351,
+      "shareOfCasesUnder0.08": 0.002,
+      "worstPixelShareUnder0.06": 0.4,
+      "cases": 528
+    },
+    "item_satay": {
+      "minMeanDeltaE": 0.009,
+      "meanDeltaE": 0.11,
+      "shareOfCasesUnder0.08": 0.341,
+      "worstPixelShareUnder0.06": 0.647,
+      "cases": 528
+    },
+    "item_teh_tarik": {
+      "minMeanDeltaE": 0.085,
+      "meanDeltaE": 0.317,
+      "shareOfCasesUnder0.08": 0.0,
+      "worstPixelShareUnder0.06": 0.282,
+      "cases": 396
+    },
+    "hazard_bomb": {
+      "minMeanDeltaE": 0.018,
+      "meanDeltaE": 0.132,
+      "shareOfCasesUnder0.08": 0.152,
+      "worstPixelShareUnder0.06": 0.471,
+      "cases": 528
+    },
+    "hazard_cili_padi": {
+      "minMeanDeltaE": 0.03,
+      "meanDeltaE": 0.156,
+      "shareOfCasesUnder0.08": 0.212,
+      "worstPixelShareUnder0.06": 0.453,
+      "cases": 264
+    },
+    "hazard_durian": {
+      "minMeanDeltaE": 0.093,
+      "meanDeltaE": 0.218,
+      "shareOfCasesUnder0.08": 0.0,
+      "worstPixelShareUnder0.06": 0.265,
+      "cases": 264
+    }
+  }
+}

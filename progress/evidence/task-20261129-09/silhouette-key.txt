@@ -1,0 +1,18 @@
+mamak: left to right, top row (frame 0) and bottom row (a third of the way through the loop):
+  1. item_roti_canai
+  2. item_roti_telur
+  3. item_nasi_lemak
+  4. item_satay
+  5. item_teh_tarik
+  6. item_golden_roti
+  7. hazard_bomb
+pasar: left to right, top row (frame 0) and bottom row (a third of the way through the loop):
+  1. item_apam_balik
+  2. item_keropok_lekor
+  3. item_roti_john
+  4. item_burger_special
+  5. item_cendol
+  6. item_golden_apam_balik
+  7. hazard_bomb
+  8. hazard_durian
+  9. hazard_cili_padi

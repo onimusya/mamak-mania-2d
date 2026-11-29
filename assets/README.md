@@ -114,3 +114,19 @@ python scripts/assets/preview.py assets/sprites --out-dir assets/sprites/_previe
 python scripts/assets/review_strip.py assets/sprites/characters/ali_run.png --out progress/evidence/<task>/review/ali_run.webp [--ref assets/reference/R05....png --ref-box x0,y0,x1,y1 --ref-scale N]
 ```
 `gen_log.py log|run` writes the `ledger.csv` row and the prompt JSON and refuses a call that would pass `--cap`. `review_strip.py` draws every frame at 6x on night-3 and a checkerboard with the feet baseline, at most 4 frames per row, so a vision critic sees every frame. Set `MEDIA_GEN_CLI` to a copy of the CLI when `image edit` fails with "unsupported mimetype" (see the prompts README).
+## Items, hazards, icons and VFX (task 09)
+All in `assets/sprites/items/` (`item_*`, `hazard_*`, `icon_*`) and `assets/sprites/vfx/` (`vfx_*`), each PNG strip with its JSON, GIF previews in `assets/sprites/_preview/`. Why the animation is baked from one hero sprite and the VFX are drawn in code: `docs/research/item-animation.md`.
+| Sheet | Frame | Frames @ fps | Motion |
+|---|---|---|---|
+| `item_roti_canai`, `item_roti_telur`, `item_golden_roti`, `item_apam_balik`, `item_golden_apam_balik` | 24x24 | 8 @ 16 | one coin-style flip per loop (edge-on at frame 4) with a small sway; golden ones add a twinkle inside the body |
+| `item_nasi_lemak` | 24x24 | 6 @ 12 | tumble, 60 degrees per frame |
+| `item_satay`, `item_keropok_lekor`, `item_burger_special` | 24x24 | 8 @ 20, 18, 20 | spin in the plane, 45 degrees per frame |
+| `item_roti_john` | 32x24 | 8 @ 14 | end-over-end tumble; the rotated sandwich is scaled down to stay inside the frame |
+| `item_teh_tarik`, `item_cendol` | 24x24 | 6 @ 12 | wobble, +-14 and +-12 degrees |
+| `hazard_bomb` | 24x24 | 8 @ 16 | +-22 degree sway, fuse spark in four phases (a loop of two). Never flips, never turns upside down |
+| `hazard_durian` | 24x24 | 4 @ 10 | roll, 90 degrees per frame |
+| `hazard_cili_padi` | 24x24 | 4 @ 16 | spin, 90 degrees per frame |
+| `icon_<name>` for all 15 | 16x16 | 1 | HUD and How to play; `icon_bomb` shows the lit fuse |
+Anchor is the frame centre. `squashFrames` lists the frames whose silhouette height differs (flip frames near edge-on, rotated long shapes). Draw order for a falling item: shadow, sprite.
+VFX (anchor = the point that sits on the world position): `vfx_catch_puff` 24x16 4@20, `vfx_perfect_burst` 32x32 6@20, `vfx_splat_dough|rice|glass|generic` 32x16 6@16 (anchor on the ground line), `vfx_explosion` 64x64 8@20, `vfx_soot_cloud` 32x32 6@12, `vfx_steam` 16x24 6@12 (anchor at the pot), `vfx_sparkle_trail` 8x8 4@16, `vfx_puddle_teh|cendol_spread` 40x8 4@12 then `_idle` 2@4, `vfx_rain_drop` 4x8 3@12, `vfx_rain_splash` 8x4 4@12, `vfx_confetti` 8x8 6@16 (neutral grey-white, tint it in the engine), `vfx_run_dust` 12x8 4@16, `vfx_stun_stars` 24x12 4@10. Floor shadows are in-engine. Sheets whose JSON has `"oneShot": true` play once (repeat 0); their `loop` stays true when a looping GIF preview needs it (frame delays are whole hundredths of a second).
+Rebuild: raw generations are in `assets/_raw/task-20261129-09/` (git-ignored). `python scripts/assets/item_build.py` (items, hazards, icons), `python scripts/assets/vfx_build.py` (VFX), `python scripts/assets/item_evidence.py` (readability, greyscale and silhouette sheets in `progress/evidence/task-20261129-09/`). Prompts are in `scripts/assets/item_prompts.py` and `assets/prompts/task-20261129-09/`; `item_gen.py` makes one call and logs it, `item_ledger.py` prints this task's total.
