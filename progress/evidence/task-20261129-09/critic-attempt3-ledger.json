@@ -1,0 +1,17 @@
+{
+  "rowCount": 4,
+  "costField": "est_cost_usd",
+  "costs": [
+    "0.214",
+    "0.214",
+    "0.214",
+    "0.214"
+  ],
+  "totalUSD": "0.856",
+  "outputs": [
+    "assets/_raw/task-20261129-09/mamak-items-01.png",
+    "assets/_raw/task-20261129-09/mamak-items-01.png",
+    "assets/_raw/task-20261129-09/pasar-items-01.png",
+    "assets/_raw/task-20261129-09/hazards-01.png"
+  ]
+}

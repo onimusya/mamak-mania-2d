@@ -143,3 +143,13 @@ pm run progress (scripts/progress/update.mjs, idempotent, --check); critic tools
 - Commits: 61d33fc builder fix; critic failure commit from this review
 - Biggest remaining gap: the shuffled silhouette-only test identified only 10 of 15 assets correctly, including confusing the bomb with food/drink silhouettes.
 - Next: revise the five ambiguous silhouettes and/or baked motion, restore one-cycle previews for `loop: false`, regenerate evidence, and return the task to testing.
+
+## 2026-11-29 · task-20261129-09 · Items, hazards, VFX and item icons
+- Status: failed (attempt 3)
+- Builder: wf-coder (claude-sonnet-5.5)
+- Critic: wf-code-reviewer (fresh context, model not exposed to session) · Judges: n/a
+- What was done: attempt 3 added distinct bomb, Teh Tarik, cendol and burger outlines and restored one-cycle one-shot GIF previews. The critic independently checked 49 sheets, inspected every item, hazard, VFX and icon frame, ran a fresh shuffled silhouette test, verified greyscale bomb identity, checked dry and rainy real-background composites at 640x360 and 2250x1020, checked metadata, previews and the ledger.
+- Evidence: `progress/evidence/task-20261129-09/critic-attempt3-*`
+- Commits: 59fdef7 builder fix; critic failure commit from this review
+- Biggest remaining gap: four of 15 silhouettes were still misidentified in two swapped pairs; Roti John also spins flat instead of tumbling end over end.
+- Next: correct both silhouette pairs and Roti John's movement, regenerate evidence, and return the task to testing.

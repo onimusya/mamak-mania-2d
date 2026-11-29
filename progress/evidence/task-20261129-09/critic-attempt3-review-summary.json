@@ -1,0 +1,44 @@
+{
+  "verdict": "FAIL",
+  "checks": {
+    "sheetChecks": "49/49 passed",
+    "inspected": {
+      "itemHazardSheets": 15,
+      "vfxSheets": 19,
+      "icons": 15
+    },
+    "silhouetteTest": {
+      "seed": 911317,
+      "correct": 11,
+      "total": 15,
+      "mismatches": [
+        "Keropok Lekor guessed as Roti John",
+        "Roti Telur guessed as Roti Canai",
+        "Roti John guessed as Keropok Lekor",
+        "Roti Canai guessed as Roti Telur"
+      ]
+    },
+    "previews": "34/34 passed; each loop=false preview contains one source cycle",
+    "backgroundComposites": [
+      "Mamak 640x360",
+      "Mamak 2250x1020",
+      "Pasar 640x360",
+      "Pasar 2250x1020",
+      "Pasar rain 640x360",
+      "Pasar rain 2250x1020"
+    ],
+    "ledgerUSD": "0.856",
+    "builderVerificationRead": "lint passed; typecheck passed; 11 unit tests passed; 51 asset tests passed; build passed"
+  },
+  "findings": [
+    {
+      "requirement": "Every item and hazard is distinguishable by silhouette and animation.",
+      "result": "11/15 correct in a fresh shuffled silhouette-only test."
+    },
+    {
+      "requirement": "Roti John tumbles end over end.",
+      "result": "The delivered 8@14 sheet uses constant-size screen-plane rotation."
+    }
+  ],
+  "biggestRemainingGap": "Four of 15 silhouettes are still misidentified in two swapped pairs, so the approved at-a-glance accessibility requirement is not met."
+}

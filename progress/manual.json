@@ -71,6 +71,15 @@
       "commit": "",
       "evidence": "evidence/task-20261129-09/critic-attempt2-review-summary.json",
       "source": "manual"
+    },
+    {
+      "task": "task-20261129-09",
+      "critic": "wf-code-reviewer",
+      "result": "FAIL",
+      "gap": "Four of 15 silhouettes are still misidentified in two swapped pairs; Roti John also spins flat instead of tumbling end over end.",
+      "commit": "",
+      "evidence": "evidence/task-20261129-09/critic-attempt3-review-summary.json",
+      "source": "manual"
     }
   ],
   "tests": [

@@ -1,0 +1,670 @@
+[
+  {
+    "name": "hazard_bomb",
+    "loop": true,
+    "sheetFrames": 4,
+    "ok": true,
+    "text": "hazard_bomb.png: JSON 16 fps, GIF 1 cycle(s) of 4 frames in 250 ms = 16.00 fps",
+    "frames": 4,
+    "durations": [
+      60,
+      60,
+      70,
+      60
+    ],
+    "totalMs": 250,
+    "loopForever": true,
+    "comment": "mamak-preview frames=4 fps=16 cycles=1"
+  },
+  {
+    "name": "hazard_cili_padi",
+    "loop": true,
+    "sheetFrames": 4,
+    "ok": true,
+    "text": "hazard_cili_padi.png: JSON 16 fps, GIF 1 cycle(s) of 4 frames in 250 ms = 16.00 fps",
+    "frames": 4,
+    "durations": [
+      60,
+      60,
+      70,
+      60
+    ],
+    "totalMs": 250,
+    "loopForever": true,
+    "comment": "mamak-preview frames=4 fps=16 cycles=1"
+  },
+  {
+    "name": "hazard_durian",
+    "loop": true,
+    "sheetFrames": 4,
+    "ok": true,
+    "text": "hazard_durian.png: JSON 10 fps, GIF 1 cycle(s) of 4 frames in 400 ms = 10.00 fps",
+    "frames": 4,
+    "durations": [
+      100,
+      100,
+      100,
+      100
+    ],
+    "totalMs": 400,
+    "loopForever": true,
+    "comment": "mamak-preview frames=4 fps=10 cycles=1"
+  },
+  {
+    "name": "item_apam_balik",
+    "loop": true,
+    "sheetFrames": 8,
+    "ok": true,
+    "text": "item_apam_balik.png: JSON 16 fps, GIF 1 cycle(s) of 8 frames in 500 ms = 16.00 fps",
+    "frames": 8,
+    "durations": [
+      60,
+      60,
+      70,
+      60,
+      60,
+      70,
+      60,
+      60
+    ],
+    "totalMs": 500,
+    "loopForever": true,
+    "comment": "mamak-preview frames=8 fps=16 cycles=1"
+  },
+  {
+    "name": "item_burger_special",
+    "loop": true,
+    "sheetFrames": 8,
+    "ok": true,
+    "text": "item_burger_special.png: JSON 20 fps, GIF 1 cycle(s) of 8 frames in 400 ms = 20.00 fps",
+    "frames": 8,
+    "durations": [
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50
+    ],
+    "totalMs": 400,
+    "loopForever": true,
+    "comment": "mamak-preview frames=8 fps=20 cycles=1"
+  },
+  {
+    "name": "item_cendol",
+    "loop": true,
+    "sheetFrames": 6,
+    "ok": true,
+    "text": "item_cendol.png: JSON 12 fps, GIF 1 cycle(s) of 6 frames in 500 ms = 12.00 fps",
+    "frames": 4,
+    "durations": [
+      80,
+      170,
+      80,
+      170
+    ],
+    "totalMs": 500,
+    "loopForever": true,
+    "comment": "mamak-preview frames=6 fps=12 cycles=1"
+  },
+  {
+    "name": "item_golden_apam_balik",
+    "loop": true,
+    "sheetFrames": 8,
+    "ok": true,
+    "text": "item_golden_apam_balik.png: JSON 16 fps, GIF 1 cycle(s) of 8 frames in 500 ms = 16.00 fps",
+    "frames": 8,
+    "durations": [
+      60,
+      60,
+      70,
+      60,
+      60,
+      70,
+      60,
+      60
+    ],
+    "totalMs": 500,
+    "loopForever": true,
+    "comment": "mamak-preview frames=8 fps=16 cycles=1"
+  },
+  {
+    "name": "item_golden_roti",
+    "loop": true,
+    "sheetFrames": 8,
+    "ok": true,
+    "text": "item_golden_roti.png: JSON 16 fps, GIF 1 cycle(s) of 8 frames in 500 ms = 16.00 fps",
+    "frames": 8,
+    "durations": [
+      60,
+      60,
+      70,
+      60,
+      60,
+      70,
+      60,
+      60
+    ],
+    "totalMs": 500,
+    "loopForever": true,
+    "comment": "mamak-preview frames=8 fps=16 cycles=1"
+  },
+  {
+    "name": "item_keropok_lekor",
+    "loop": true,
+    "sheetFrames": 8,
+    "ok": true,
+    "text": "item_keropok_lekor.png: JSON 18 fps, GIF 2 cycle(s) of 8 frames in 890 ms = 17.98 fps",
+    "frames": 16,
+    "durations": [
+      60,
+      50,
+      60,
+      50,
+      60,
+      50,
+      60,
+      50,
+      60,
+      60,
+      50,
+      60,
+      50,
+      60,
+      50,
+      60
+    ],
+    "totalMs": 890,
+    "loopForever": true,
+    "comment": "mamak-preview frames=8 fps=18 cycles=2"
+  },
+  {
+    "name": "item_nasi_lemak",
+    "loop": true,
+    "sheetFrames": 6,
+    "ok": true,
+    "text": "item_nasi_lemak.png: JSON 12 fps, GIF 1 cycle(s) of 6 frames in 500 ms = 12.00 fps",
+    "frames": 6,
+    "durations": [
+      80,
+      90,
+      80,
+      80,
+      90,
+      80
+    ],
+    "totalMs": 500,
+    "loopForever": true,
+    "comment": "mamak-preview frames=6 fps=12 cycles=1"
+  },
+  {
+    "name": "item_roti_canai",
+    "loop": true,
+    "sheetFrames": 8,
+    "ok": true,
+    "text": "item_roti_canai.png: JSON 16 fps, GIF 1 cycle(s) of 8 frames in 500 ms = 16.00 fps",
+    "frames": 8,
+    "durations": [
+      60,
+      60,
+      70,
+      60,
+      60,
+      70,
+      60,
+      60
+    ],
+    "totalMs": 500,
+    "loopForever": true,
+    "comment": "mamak-preview frames=8 fps=16 cycles=1"
+  },
+  {
+    "name": "item_roti_john",
+    "loop": true,
+    "sheetFrames": 8,
+    "ok": true,
+    "text": "item_roti_john.png: JSON 14 fps, GIF 4 cycle(s) of 8 frames in 2290 ms = 13.97 fps",
+    "frames": 32,
+    "durations": [
+      70,
+      70,
+      70,
+      80,
+      70,
+      70,
+      70,
+      70,
+      70,
+      70,
+      80,
+      70,
+      70,
+      70,
+      70,
+      70,
+      70,
+      80,
+      70,
+      70,
+      70,
+      70,
+      70,
+      70,
+      80,
+      70,
+      70,
+      70,
+      70,
+      70,
+      70,
+      80
+    ],
+    "totalMs": 2290,
+    "loopForever": true,
+    "comment": "mamak-preview frames=8 fps=14 cycles=4"
+  },
+  {
+    "name": "item_roti_telur",
+    "loop": true,
+    "sheetFrames": 8,
+    "ok": true,
+    "text": "item_roti_telur.png: JSON 16 fps, GIF 1 cycle(s) of 8 frames in 500 ms = 16.00 fps",
+    "frames": 8,
+    "durations": [
+      60,
+      60,
+      70,
+      60,
+      60,
+      70,
+      60,
+      60
+    ],
+    "totalMs": 500,
+    "loopForever": true,
+    "comment": "mamak-preview frames=8 fps=16 cycles=1"
+  },
+  {
+    "name": "item_satay",
+    "loop": true,
+    "sheetFrames": 8,
+    "ok": true,
+    "text": "item_satay.png: JSON 20 fps, GIF 1 cycle(s) of 8 frames in 400 ms = 20.00 fps",
+    "frames": 8,
+    "durations": [
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50
+    ],
+    "totalMs": 400,
+    "loopForever": true,
+    "comment": "mamak-preview frames=8 fps=20 cycles=1"
+  },
+  {
+    "name": "item_teh_tarik",
+    "loop": true,
+    "sheetFrames": 6,
+    "ok": true,
+    "text": "item_teh_tarik.png: JSON 12 fps, GIF 1 cycle(s) of 6 frames in 500 ms = 12.00 fps",
+    "frames": 4,
+    "durations": [
+      80,
+      170,
+      80,
+      170
+    ],
+    "totalMs": 500,
+    "loopForever": true,
+    "comment": "mamak-preview frames=6 fps=12 cycles=1"
+  },
+  {
+    "name": "vfx_catch_puff",
+    "loop": false,
+    "sheetFrames": 4,
+    "ok": true,
+    "text": "vfx_catch_puff.png: JSON 20 fps, GIF 1 cycle(s) of 4 frames in 200 ms = 20.00 fps",
+    "frames": 4,
+    "durations": [
+      50,
+      50,
+      50,
+      50
+    ],
+    "totalMs": 200,
+    "loopForever": false,
+    "comment": "mamak-preview frames=4 fps=20 cycles=1"
+  },
+  {
+    "name": "vfx_confetti",
+    "loop": true,
+    "sheetFrames": 6,
+    "ok": true,
+    "text": "vfx_confetti.png: JSON 16 fps, GIF 2 cycle(s) of 6 frames in 750 ms = 16.00 fps",
+    "frames": 12,
+    "durations": [
+      60,
+      60,
+      70,
+      60,
+      60,
+      70,
+      60,
+      60,
+      60,
+      60,
+      70,
+      60
+    ],
+    "totalMs": 750,
+    "loopForever": true,
+    "comment": "mamak-preview frames=6 fps=16 cycles=2"
+  },
+  {
+    "name": "vfx_explosion",
+    "loop": false,
+    "sheetFrames": 8,
+    "ok": true,
+    "text": "vfx_explosion.png: JSON 20 fps, GIF 1 cycle(s) of 8 frames in 400 ms = 20.00 fps",
+    "frames": 8,
+    "durations": [
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50
+    ],
+    "totalMs": 400,
+    "loopForever": false,
+    "comment": "mamak-preview frames=8 fps=20 cycles=1"
+  },
+  {
+    "name": "vfx_perfect_burst",
+    "loop": false,
+    "sheetFrames": 6,
+    "ok": true,
+    "text": "vfx_perfect_burst.png: JSON 20 fps, GIF 1 cycle(s) of 6 frames in 300 ms = 20.00 fps",
+    "frames": 6,
+    "durations": [
+      50,
+      50,
+      50,
+      50,
+      50,
+      50
+    ],
+    "totalMs": 300,
+    "loopForever": false,
+    "comment": "mamak-preview frames=6 fps=20 cycles=1"
+  },
+  {
+    "name": "vfx_puddle_cendol_idle",
+    "loop": true,
+    "sheetFrames": 2,
+    "ok": true,
+    "text": "vfx_puddle_cendol_idle.png: JSON 4 fps, GIF 1 cycle(s) of 2 frames in 500 ms = 4.00 fps",
+    "frames": 2,
+    "durations": [
+      250,
+      250
+    ],
+    "totalMs": 500,
+    "loopForever": true,
+    "comment": "mamak-preview frames=2 fps=4 cycles=1"
+  },
+  {
+    "name": "vfx_puddle_cendol_spread",
+    "loop": false,
+    "sheetFrames": 4,
+    "ok": true,
+    "text": "vfx_puddle_cendol_spread.png: JSON 12 fps, GIF 1 cycle(s) of 4 frames in 330 ms = 12.12 fps",
+    "frames": 4,
+    "durations": [
+      80,
+      90,
+      80,
+      80
+    ],
+    "totalMs": 330,
+    "loopForever": false,
+    "comment": "mamak-preview frames=4 fps=12 cycles=1"
+  },
+  {
+    "name": "vfx_puddle_teh_idle",
+    "loop": true,
+    "sheetFrames": 2,
+    "ok": true,
+    "text": "vfx_puddle_teh_idle.png: JSON 4 fps, GIF 1 cycle(s) of 2 frames in 500 ms = 4.00 fps",
+    "frames": 2,
+    "durations": [
+      250,
+      250
+    ],
+    "totalMs": 500,
+    "loopForever": true,
+    "comment": "mamak-preview frames=2 fps=4 cycles=1"
+  },
+  {
+    "name": "vfx_puddle_teh_spread",
+    "loop": false,
+    "sheetFrames": 4,
+    "ok": true,
+    "text": "vfx_puddle_teh_spread.png: JSON 12 fps, GIF 1 cycle(s) of 4 frames in 330 ms = 12.12 fps",
+    "frames": 4,
+    "durations": [
+      80,
+      90,
+      80,
+      80
+    ],
+    "totalMs": 330,
+    "loopForever": false,
+    "comment": "mamak-preview frames=4 fps=12 cycles=1"
+  },
+  {
+    "name": "vfx_rain_drop",
+    "loop": true,
+    "sheetFrames": 3,
+    "ok": true,
+    "text": "vfx_rain_drop.png: JSON 12 fps, GIF 1 cycle(s) of 3 frames in 250 ms = 12.00 fps",
+    "frames": 3,
+    "durations": [
+      80,
+      90,
+      80
+    ],
+    "totalMs": 250,
+    "loopForever": true,
+    "comment": "mamak-preview frames=3 fps=12 cycles=1"
+  },
+  {
+    "name": "vfx_rain_splash",
+    "loop": false,
+    "sheetFrames": 4,
+    "ok": true,
+    "text": "vfx_rain_splash.png: JSON 12 fps, GIF 1 cycle(s) of 4 frames in 330 ms = 12.12 fps",
+    "frames": 4,
+    "durations": [
+      80,
+      90,
+      80,
+      80
+    ],
+    "totalMs": 330,
+    "loopForever": false,
+    "comment": "mamak-preview frames=4 fps=12 cycles=1"
+  },
+  {
+    "name": "vfx_run_dust",
+    "loop": true,
+    "sheetFrames": 4,
+    "ok": true,
+    "text": "vfx_run_dust.png: JSON 16 fps, GIF 1 cycle(s) of 4 frames in 250 ms = 16.00 fps",
+    "frames": 4,
+    "durations": [
+      60,
+      60,
+      70,
+      60
+    ],
+    "totalMs": 250,
+    "loopForever": true,
+    "comment": "mamak-preview frames=4 fps=16 cycles=1"
+  },
+  {
+    "name": "vfx_soot_cloud",
+    "loop": true,
+    "sheetFrames": 6,
+    "ok": true,
+    "text": "vfx_soot_cloud.png: JSON 12 fps, GIF 1 cycle(s) of 6 frames in 500 ms = 12.00 fps",
+    "frames": 6,
+    "durations": [
+      80,
+      90,
+      80,
+      80,
+      90,
+      80
+    ],
+    "totalMs": 500,
+    "loopForever": true,
+    "comment": "mamak-preview frames=6 fps=12 cycles=1"
+  },
+  {
+    "name": "vfx_sparkle_trail",
+    "loop": true,
+    "sheetFrames": 4,
+    "ok": true,
+    "text": "vfx_sparkle_trail.png: JSON 16 fps, GIF 1 cycle(s) of 4 frames in 250 ms = 16.00 fps",
+    "frames": 4,
+    "durations": [
+      60,
+      60,
+      70,
+      60
+    ],
+    "totalMs": 250,
+    "loopForever": true,
+    "comment": "mamak-preview frames=4 fps=16 cycles=1"
+  },
+  {
+    "name": "vfx_splat_dough",
+    "loop": false,
+    "sheetFrames": 6,
+    "ok": true,
+    "text": "vfx_splat_dough.png: JSON 16 fps, GIF 1 cycle(s) of 6 frames in 380 ms = 15.79 fps",
+    "frames": 6,
+    "durations": [
+      60,
+      60,
+      70,
+      60,
+      60,
+      70
+    ],
+    "totalMs": 380,
+    "loopForever": false,
+    "comment": "mamak-preview frames=6 fps=16 cycles=1"
+  },
+  {
+    "name": "vfx_splat_generic",
+    "loop": false,
+    "sheetFrames": 6,
+    "ok": true,
+    "text": "vfx_splat_generic.png: JSON 16 fps, GIF 1 cycle(s) of 6 frames in 380 ms = 15.79 fps",
+    "frames": 6,
+    "durations": [
+      60,
+      60,
+      70,
+      60,
+      60,
+      70
+    ],
+    "totalMs": 380,
+    "loopForever": false,
+    "comment": "mamak-preview frames=6 fps=16 cycles=1"
+  },
+  {
+    "name": "vfx_splat_glass",
+    "loop": false,
+    "sheetFrames": 6,
+    "ok": true,
+    "text": "vfx_splat_glass.png: JSON 16 fps, GIF 1 cycle(s) of 6 frames in 380 ms = 15.79 fps",
+    "frames": 5,
+    "durations": [
+      60,
+      60,
+      70,
+      60,
+      130
+    ],
+    "totalMs": 380,
+    "loopForever": false,
+    "comment": "mamak-preview frames=6 fps=16 cycles=1"
+  },
+  {
+    "name": "vfx_splat_rice",
+    "loop": false,
+    "sheetFrames": 6,
+    "ok": true,
+    "text": "vfx_splat_rice.png: JSON 16 fps, GIF 1 cycle(s) of 6 frames in 380 ms = 15.79 fps",
+    "frames": 6,
+    "durations": [
+      60,
+      60,
+      70,
+      60,
+      60,
+      70
+    ],
+    "totalMs": 380,
+    "loopForever": false,
+    "comment": "mamak-preview frames=6 fps=16 cycles=1"
+  },
+  {
+    "name": "vfx_steam",
+    "loop": true,
+    "sheetFrames": 6,
+    "ok": true,
+    "text": "vfx_steam.png: JSON 12 fps, GIF 1 cycle(s) of 6 frames in 500 ms = 12.00 fps",
+    "frames": 6,
+    "durations": [
+      80,
+      90,
+      80,
+      80,
+      90,
+      80
+    ],
+    "totalMs": 500,
+    "loopForever": true,
+    "comment": "mamak-preview frames=6 fps=12 cycles=1"
+  },
+  {
+    "name": "vfx_stun_stars",
+    "loop": true,
+    "sheetFrames": 4,
+    "ok": true,
+    "text": "vfx_stun_stars.png: JSON 10 fps, GIF 1 cycle(s) of 4 frames in 400 ms = 10.00 fps",
+    "frames": 4,
+    "durations": [
+      100,
+      100,
+      100,
+      100
+    ],
+    "totalMs": 400,
+    "loopForever": true,
+    "comment": "mamak-preview frames=4 fps=10 cycles=1"
+  }
+]

@@ -327,8 +327,8 @@
       "id": "task-20261129-09",
       "number": 9,
       "title": "Items, hazards, VFX and item icons",
-      "folder": "testing",
-      "statusField": "testing",
+      "folder": "failed",
+      "statusField": "failed",
       "statusMatchesFolder": true,
       "phase": "1 Foundation (includes Pasar Malam items)",
       "builder": "wf-coder (loads the `media-generation` skill)",
@@ -339,7 +339,7 @@
       "created": "2026-11-29",
       "started": "2026-11-29",
       "finished": "",
-      "file": "docs/tasks/testing/task-20261129-09.md"
+      "file": "docs/tasks/failed/task-20261129-09.md"
     },
     {
       "id": "task-20261129-10",
@@ -669,9 +669,9 @@
   "taskCounts": {
     "pending": 20,
     "in-progress": 0,
-    "testing": 1,
+    "testing": 0,
     "done": 6,
-    "failed": 0
+    "failed": 1
   },
   "screenshots": [
     {
@@ -1073,6 +1073,94 @@
       "viewport": "unknown",
       "caption": "",
       "alt": "Screenshot of critic-attempt2-vfx-all-frames from task-20261129-09"
+    },
+    {
+      "file": "evidence/task-20261129-09/critic-attempt3-icons-all.png",
+      "task": "task-20261129-09",
+      "screen": "critic-attempt3-icons-all",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-attempt3-icons-all from task-20261129-09"
+    },
+    {
+      "file": "evidence/task-20261129-09/critic-attempt3-items-all-frames.png",
+      "task": "task-20261129-09",
+      "screen": "critic-attempt3-items-all-frames",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-attempt3-items-all-frames from task-20261129-09"
+    },
+    {
+      "file": "evidence/task-20261129-09/critic-attempt3-items-all-frames-grey.png",
+      "task": "task-20261129-09",
+      "screen": "critic-attempt3-items-all-frames-grey",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-attempt3-items-all-frames-grey from task-20261129-09"
+    },
+    {
+      "file": "evidence/task-20261129-09/critic-attempt3-readability-mamak-1x.png",
+      "task": "task-20261129-09",
+      "screen": "critic-attempt3-readability-mamak-1x",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-attempt3-readability-mamak-1x from task-20261129-09"
+    },
+    {
+      "file": "evidence/task-20261129-09/critic-attempt3-readability-mamak-iphone14.png",
+      "task": "task-20261129-09",
+      "screen": "critic-attempt3-readability-mamak-iphone14",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-attempt3-readability-mamak-iphone14 from task-20261129-09"
+    },
+    {
+      "file": "evidence/task-20261129-09/critic-attempt3-readability-pasar-1x.png",
+      "task": "task-20261129-09",
+      "screen": "critic-attempt3-readability-pasar-1x",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-attempt3-readability-pasar-1x from task-20261129-09"
+    },
+    {
+      "file": "evidence/task-20261129-09/critic-attempt3-readability-pasar-iphone14.png",
+      "task": "task-20261129-09",
+      "screen": "critic-attempt3-readability-pasar-iphone14",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-attempt3-readability-pasar-iphone14 from task-20261129-09"
+    },
+    {
+      "file": "evidence/task-20261129-09/critic-attempt3-readability-pasar-rain-1x.png",
+      "task": "task-20261129-09",
+      "screen": "critic-attempt3-readability-pasar-rain-1x",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-attempt3-readability-pasar-rain-1x from task-20261129-09"
+    },
+    {
+      "file": "evidence/task-20261129-09/critic-attempt3-readability-pasar-rain-iphone14.png",
+      "task": "task-20261129-09",
+      "screen": "critic-attempt3-readability-pasar-rain-iphone14",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-attempt3-readability-pasar-rain-iphone14 from task-20261129-09"
+    },
+    {
+      "file": "evidence/task-20261129-09/critic-attempt3-silhouette-blind.png",
+      "task": "task-20261129-09",
+      "screen": "critic-attempt3-silhouette-blind",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-attempt3-silhouette-blind from task-20261129-09"
+    },
+    {
+      "file": "evidence/task-20261129-09/critic-attempt3-vfx-all-frames.png",
+      "task": "task-20261129-09",
+      "screen": "critic-attempt3-vfx-all-frames",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-attempt3-vfx-all-frames from task-20261129-09"
     },
     {
       "file": "evidence/task-20261129-09/gif-contact-sheet.png",
@@ -2526,13 +2614,23 @@
   "verdicts": [
     {
       "task": "task-20261129-09",
+      "critic": "wf-code-reviewer",
+      "result": "FAIL",
+      "gap": "Four of 15 silhouettes are still misidentified in two swapped pairs; Roti John also spins flat instead of tumbling end over end.",
+      "commit": "",
+      "evidence": "evidence/task-20261129-09/critic-attempt3-review-summary.json",
+      "source": "manual",
+      "attempt": 6
+    },
+    {
+      "task": "task-20261129-09",
       "critic": "wf-code-reviewer (fresh context)",
       "result": "FAIL",
       "gap": "Silhouette-only test identified 10 of 15 assets; one-shot GIF previews repeat 2-3 cycles.",
       "commit": "",
       "evidence": "evidence/task-20261129-09/critic-attempt2-review-summary.json",
       "source": "manual",
-      "attempt": 4
+      "attempt": 5
     },
     {
       "task": "task-20261129-09",
@@ -2542,6 +2640,16 @@
       "commit": "",
       "evidence": "evidence/task-20261129-09/critic-attempt1-review-summary.json",
       "source": "manual",
+      "attempt": 4
+    },
+    {
+      "task": "task-20261129-09",
+      "critic": "wf-code-reviewer, fresh context",
+      "result": "FAIL",
+      "gap": "Four of 15 silhouettes are still misidentified in two swapped pairs, so the approved at-a-glance accessibility requirement is not met.",
+      "commit": "",
+      "evidence": "evidence/task-20261129-09/critic-attempt3-check.txt",
+      "source": "docs/tasks/task-20261129-09",
       "attempt": 3
     },
     {
@@ -2727,11 +2835,17 @@
       "source": "evidence"
     }
   ],
-  "blockers": [],
+  "blockers": [
+    {
+      "task": "task-20261129-09",
+      "text": "task-20261129-09 failed critic review. Attempt 3 failed critic review. Correct the two swapped silhouette pairs and replace Roti John's flat screen-plane rotation with its approved end-over-end tumble, regenerate affected sheets/previews/readability evidence, and return the task to testing for a fresh review.",
+      "source": "failed folder"
+    }
+  ],
   "nextGaps": [
     {
       "task": "task-20261129-09",
-      "text": "Silhouette-only test identified 10 of 15 assets; one-shot GIF previews repeat 2-3 cycles.",
+      "text": "Four of 15 silhouettes are still misidentified in two swapped pairs; Roti John also spins flat instead of tumbling end over end.",
       "source": "verdict FAIL"
     },
     {
@@ -4754,6 +4868,78 @@
       {
         "name": "critic-attempt2-vfx-all-frames.png",
         "bytes": 82378
+      },
+      {
+        "name": "critic-attempt3-check.txt",
+        "bytes": 65120
+      },
+      {
+        "name": "critic-attempt3-icons-all.png",
+        "bytes": 8837
+      },
+      {
+        "name": "critic-attempt3-items-all-frames-grey.png",
+        "bytes": 55415
+      },
+      {
+        "name": "critic-attempt3-items-all-frames.png",
+        "bytes": 60142
+      },
+      {
+        "name": "critic-attempt3-ledger.json",
+        "bytes": 378
+      },
+      {
+        "name": "critic-attempt3-metadata.json",
+        "bytes": 8000
+      },
+      {
+        "name": "critic-attempt3-preview-verification.json",
+        "bytes": 13779
+      },
+      {
+        "name": "critic-attempt3-readability-mamak-1x.png",
+        "bytes": 99725
+      },
+      {
+        "name": "critic-attempt3-readability-mamak-iphone14.png",
+        "bytes": 177429
+      },
+      {
+        "name": "critic-attempt3-readability-pasar-1x.png",
+        "bytes": 86167
+      },
+      {
+        "name": "critic-attempt3-readability-pasar-iphone14.png",
+        "bytes": 147310
+      },
+      {
+        "name": "critic-attempt3-readability-pasar-rain-1x.png",
+        "bytes": 88977
+      },
+      {
+        "name": "critic-attempt3-readability-pasar-rain-iphone14.png",
+        "bytes": 152697
+      },
+      {
+        "name": "critic-attempt3-review-summary.json",
+        "bytes": 1416
+      },
+      {
+        "name": "critic-attempt3-silhouette-blind.png",
+        "bytes": 9439
+      },
+      {
+        "name": "critic-attempt3-silhouette-guesses.txt",
+        "bytes": 263
+      },
+      {
+        "name": "critic-attempt3-silhouette-key.json",
+        "bytes": 398
+      },
+      {
+        "name": "critic-attempt3-vfx-all-frames.png",
+        "bytes": 50390
       },
       {
         "name": "gif-contact-sheet.png",
