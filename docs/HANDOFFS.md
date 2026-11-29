@@ -102,3 +102,13 @@ pm run progress (scripts/progress/update.mjs, idempotent, --check); critic tools
 - Commits: 36dbbdb feat(task-20261129-11): UI kit, fonts, logos and touch controls; critic verdict commit follows this entry.
 - Biggest remaining gap: `logo_large.png` and `logo_small.png` omit the steam curls required by DESIGN section 9.5.
 - Next: triage task-20261129-11 back to pending, add palette-locked binary-alpha steam curls to both required logo variants, then repeat asset checks and UI-kit review.
+---
+## 2026-11-29 · task-20261129-11 · UI kit, fonts, logo and touch controls
+- Status: done (critic PASS in attempt 3; attempt 1 was FAIL, attempt 2 was the builder fix)
+- Setup: wf-coder (claude-haiku-5.5) · Builder: wf-coder (claude-sonnet-5.5), two build rounds · Finalizer: wf-coder (claude-sonnet-5.5)
+- Critic: wf-code-reviewer (gpt-5.6-terra, fresh context): attempt 1 FAIL (steam curls missing from both logos), attempt 3 PASS · Judges: n/a
+- What was done: five 9-slice panels, three button styles with five states, settings controls, 22 icon strips, touch buttons, cursor, eleven callout words, three logos (steam curls added in attempt 2 by `scripts/assets/uikit/logo_steam.py`), Jersey 10 and Tiny5 (OFL 1.1) with bitmap fonts at 8, 12, 16 and 24 px. 60 of 60 UI sheets pass `check`; 66 text samples, 0 contrast failures. Ledger total for the task: $0.856 of the $6 cap.
+- Evidence: `progress/evidence/task-20261129-11/` (`ui-kit-sheet.png`, `contrast.md`, `check-ui.txt`, `critic-r2-report.md`, `critic-r2-references.webp`, `critic-r2-check-ui.txt`, `critic-r2-kit.txt`, `critic-r2-ledger.json`, `critic-r2-live/`)
+- Commits: 36dbbdb feat: UI kit, fonts, logos and touch controls; 71ce003 fix: steam curls on the logos; e937591 docs: critic PASS with fresh evidence; the finalize commit follows.
+- Biggest remaining gap: screen assembly and live touch input use are deferred to tasks 13-14; no task-11 blocker remains.
+- Next: tasks 13-14 assemble the screens with this kit.
