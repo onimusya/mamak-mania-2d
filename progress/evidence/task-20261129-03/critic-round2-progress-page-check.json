@@ -1,0 +1,140 @@
+[
+  {
+    "name": "local-desktop",
+    "viewport": {
+      "width": 1280,
+      "height": 720
+    },
+    "url": "http://127.0.0.1:4173/mamak-mania-2d/progress/",
+    "commit": "31289d3fbcbb6f0a8de0cc68dcf897fb64dc5cb6",
+    "headings": [
+      "Mamak Mania progress",
+      "Latest build",
+      "Phase checklists",
+      "Task board",
+      "Screenshot timeline",
+      "Critic verdicts",
+      "Test evidence",
+      "Blockers and next gaps"
+    ],
+    "taskColumns": [
+      {
+        "status": "pending",
+        "count": 24
+      },
+      {
+        "status": "in-progress",
+        "count": 0
+      },
+      {
+        "status": "testing",
+        "count": 1
+      },
+      {
+        "status": "done",
+        "count": 2
+      },
+      {
+        "status": "failed",
+        "count": 0
+      }
+    ],
+    "imageCount": 13,
+    "missingAlt": 0,
+    "scrollWidth": 1280,
+    "innerWidth": 1280,
+    "consoleMessages": []
+  },
+  {
+    "name": "local-390",
+    "viewport": {
+      "width": 390,
+      "height": 664
+    },
+    "url": "http://127.0.0.1:4173/mamak-mania-2d/progress/",
+    "commit": "31289d3fbcbb6f0a8de0cc68dcf897fb64dc5cb6",
+    "headings": [
+      "Mamak Mania progress",
+      "Latest build",
+      "Phase checklists",
+      "Task board",
+      "Screenshot timeline",
+      "Critic verdicts",
+      "Test evidence",
+      "Blockers and next gaps"
+    ],
+    "taskColumns": [
+      {
+        "status": "pending",
+        "count": 24
+      },
+      {
+        "status": "in-progress",
+        "count": 0
+      },
+      {
+        "status": "testing",
+        "count": 1
+      },
+      {
+        "status": "done",
+        "count": 2
+      },
+      {
+        "status": "failed",
+        "count": 0
+      }
+    ],
+    "imageCount": 13,
+    "missingAlt": 0,
+    "scrollWidth": 390,
+    "innerWidth": 390,
+    "consoleMessages": []
+  },
+  {
+    "name": "deployed-desktop",
+    "viewport": {
+      "width": 1280,
+      "height": 720
+    },
+    "url": "https://onimusya.github.io/mamak-mania-2d/progress/",
+    "commit": "31289d3fbcbb6f0a8de0cc68dcf897fb64dc5cb6",
+    "headings": [
+      "Mamak Mania progress",
+      "Latest build",
+      "Phase checklists",
+      "Task board",
+      "Screenshot timeline",
+      "Critic verdicts",
+      "Test evidence",
+      "Blockers and next gaps"
+    ],
+    "taskColumns": [
+      {
+        "status": "pending",
+        "count": 24
+      },
+      {
+        "status": "in-progress",
+        "count": 0
+      },
+      {
+        "status": "testing",
+        "count": 1
+      },
+      {
+        "status": "done",
+        "count": 2
+      },
+      {
+        "status": "failed",
+        "count": 0
+      }
+    ],
+    "imageCount": 13,
+    "missingAlt": 0,
+    "scrollWidth": 1280,
+    "innerWidth": 1280,
+    "consoleMessages": []
+  }
+]

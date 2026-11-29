@@ -353,19 +353,29 @@ function build(manual) {
   }
   screenshots.sort((a, b) => taskNumber(b.task) - taskNumber(a.task) || a.screen.localeCompare(b.screen) || a.viewport.localeCompare(b.viewport) || a.file.localeCompare(b.file));
 
-  const verdicts = [...taskVerdicts, ...ev.verdicts, ...manual.verdicts];
+  // Verdicts of one task keep their order: attempts in the task file first (file order, none dropped),
+  // then evidence and manual records (duplicates dropped). Attempt N is the Nth verdict of the task and
+  // the highest attempt is the task's current verdict.
   const seen = new Set();
-  const uniqueVerdicts = verdicts.filter((v) => {
-    const key = `${v.task}|${v.result}|${v.commit}|${v.critic}`;
-    if (seen.has(key)) return false;
-    seen.add(key);
+  const key = (v) => `${v.task}|${v.result}|${v.commit}|${v.critic}`;
+  for (const v of taskVerdicts) seen.add(key(v));
+  const extra = [...ev.verdicts, ...manual.verdicts].filter((v) => {
+    if (seen.has(key(v))) return false;
+    seen.add(key(v));
     return true;
   });
-  uniqueVerdicts.sort((a, b) => taskNumber(b.task) - taskNumber(a.task));
+  const attempts = new Map();
+  const uniqueVerdicts = [...taskVerdicts, ...extra].map((v) => {
+    const attempt = (attempts.get(v.task) ?? 0) + 1;
+    attempts.set(v.task, attempt);
+    return { ...v, attempt };
+  });
+  uniqueVerdicts.sort((a, b) => taskNumber(b.task) - taskNumber(a.task) || b.attempt - a.attempt);
 
   const tests = [...ev.tests, ...manual.tests].sort((a, b) => taskNumber(b.task) - taskNumber(a.task) || a.kind.localeCompare(b.kind) || a.label.localeCompare(b.label));
 
-  // Next gaps: the biggest remaining gap of each task's latest verdict, unless it says "none".
+  // Next gaps: the biggest remaining gap of each task's current (highest attempt) verdict, unless it says "none".
+  // Earlier verdicts are resolved history and never feed this list.
   const latestByTask = new Map();
   for (const v of uniqueVerdicts) if (!latestByTask.has(v.task)) latestByTask.set(v.task, v);
   const derivedGaps = [...latestByTask.values()].filter((v) => v.gap && !/^none\b/i.test(v.gap)).map((v) => ({ task: v.task, text: v.gap, source: `verdict ${v.result}` }));

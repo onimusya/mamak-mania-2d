@@ -1,0 +1,9 @@
+{
+  "runs": 20,
+  "keys": 20,
+  "pairs": 20,
+  "oursA": 10,
+  "oursB": 10,
+  "badChunkPairs": [],
+  "hintOccurrences": []
+}

@@ -1,0 +1,104 @@
+{
+  "pairs": [
+    {
+      "pair": "pair-fixture01",
+      "oursSide": "A",
+      "oursVotes": 2,
+      "referenceVotes": 1,
+      "ties": 0,
+      "need": 2,
+      "result": "PASS",
+      "judges": [
+        {
+          "judge": "judge-1",
+          "answer": "A",
+          "preferred": "ours",
+          "reasons": "Cleaner pixels",
+          "weakness": "Reference is blurry"
+        },
+        {
+          "judge": "judge-2",
+          "answer": "A",
+          "preferred": "ours",
+          "reasons": "",
+          "weakness": ""
+        },
+        {
+          "judge": "judge-3",
+          "answer": "B",
+          "preferred": "reference",
+          "reasons": "",
+          "weakness": ""
+        }
+      ]
+    },
+    {
+      "pair": "pair-fixture02",
+      "oursSide": "B",
+      "oursVotes": 0,
+      "referenceVotes": 2,
+      "ties": 1,
+      "need": 2,
+      "result": "FAIL",
+      "judges": [
+        {
+          "judge": "judge-1",
+          "answer": "A",
+          "preferred": "reference",
+          "reasons": "",
+          "weakness": ""
+        },
+        {
+          "judge": "judge-2",
+          "answer": "tie",
+          "preferred": "tie",
+          "reasons": "",
+          "weakness": ""
+        },
+        {
+          "judge": "judge-3",
+          "answer": "A",
+          "preferred": "reference",
+          "reasons": "",
+          "weakness": ""
+        }
+      ]
+    },
+    {
+      "pair": "pair-fixture03",
+      "oursSide": "A",
+      "oursVotes": 1,
+      "referenceVotes": 1,
+      "ties": 1,
+      "need": 2,
+      "result": "FAIL",
+      "judges": [
+        {
+          "judge": "judge-1",
+          "answer": "A",
+          "preferred": "ours",
+          "reasons": "",
+          "weakness": ""
+        },
+        {
+          "judge": "judge-2",
+          "answer": "B",
+          "preferred": "reference",
+          "reasons": "",
+          "weakness": ""
+        },
+        {
+          "judge": "judge-3",
+          "answer": "tie",
+          "preferred": "tie",
+          "reasons": "",
+          "weakness": ""
+        }
+      ]
+    }
+  ],
+  "passed": 1,
+  "failed": 2,
+  "result": "FAIL",
+  "rule": "at least 2 of 3 judges prefer ours"
+}

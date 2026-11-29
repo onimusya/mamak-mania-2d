@@ -242,9 +242,14 @@
   function renderVerdicts(data) {
     var out = slot('verdicts');
     if (!data.verdicts.length) return out.appendChild(empty('No critic verdicts yet.'));
+    var latest = {};
+    data.verdicts.forEach(function (v) {
+      if (!latest[v.task] || v.attempt > latest[v.task]) latest[v.task] = v.attempt;
+    });
     data.verdicts.forEach(function (v) {
       var card = el('div', { class: 'card' });
-      card.appendChild(el('div', { class: 'head crit' }, el('strong', { text: v.task }), pill(v.result.toLowerCase(), v.result)));
+      var label = v.task + (v.attempt > 1 || v.attempt < latest[v.task] ? ', attempt ' + v.attempt + (v.attempt === latest[v.task] ? ' (current)' : ' (superseded)') : '');
+      card.appendChild(el('div', { class: 'head crit' }, el('strong', { text: label }), pill(v.result.toLowerCase(), v.result)));
       card.appendChild(el('p', { class: 'muted', text: 'Critic: ' + (v.critic || 'unknown') + (v.commit ? ' · reviewed commit ' + v.commit.slice(0, 7) : '') }));
       card.appendChild(el('p', null, el('strong', { text: 'Biggest remaining gap: ' }), v.gap || 'not recorded'));
       var href = evidenceHref(data.repo, v.evidence);

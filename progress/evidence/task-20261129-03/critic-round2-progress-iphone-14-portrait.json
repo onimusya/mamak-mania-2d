@@ -1,0 +1,15 @@
+{
+  "name": "critic-round2-progress",
+  "viewport": "iphone-14-portrait",
+  "engine": "webkit",
+  "viewportSize": {
+    "width": 390,
+    "height": 664
+  },
+  "deviceScaleFactor": 3,
+  "url": "http://127.0.0.1:4173/mamak-mania-2d/progress/",
+  "seed": null,
+  "commitMeta": "31289d3fbcbb6f0a8de0cc68dcf897fb64dc5cb6",
+  "hook": null,
+  "consoleMessages": []
+}

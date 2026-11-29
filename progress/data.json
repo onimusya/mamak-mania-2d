@@ -707,6 +707,30 @@
       "alt": "Screenshot of critic-progress-local at iphone-14-portrait from task-20261129-03"
     },
     {
+      "file": "evidence/task-20261129-03/critic-round2-progress-deployed-desktop-720.png",
+      "task": "task-20261129-03",
+      "screen": "critic-round2-progress",
+      "viewport": "desktop-720",
+      "caption": "",
+      "alt": "Screenshot of critic-round2-progress at desktop-720 from task-20261129-03"
+    },
+    {
+      "file": "evidence/task-20261129-03/critic-round2-progress-desktop-720.png",
+      "task": "task-20261129-03",
+      "screen": "critic-round2-progress",
+      "viewport": "desktop-720",
+      "caption": "",
+      "alt": "Screenshot of critic-round2-progress at desktop-720 from task-20261129-03"
+    },
+    {
+      "file": "evidence/task-20261129-03/critic-round2-progress-iphone-14-portrait.png",
+      "task": "task-20261129-03",
+      "screen": "critic-round2-progress",
+      "viewport": "iphone-14-portrait",
+      "caption": "",
+      "alt": "Screenshot of critic-round2-progress at iphone-14-portrait from task-20261129-03"
+    },
+    {
       "file": "evidence/task-20261129-03/progress-page-desktop-720.png",
       "task": "task-20261129-03",
       "screen": "progress",
@@ -784,10 +808,21 @@
       "task": "task-20261129-03",
       "critic": "wf-code-reviewer",
       "result": "FAIL",
+      "gap": "The live page reports a resolved failure as the current verdict and next gap after a later pass.",
+      "commit": "",
+      "evidence": "evidence/task-20261129-03/critic-round2-capture-game.txt",
+      "source": "docs/tasks/task-20261129-03",
+      "attempt": 2
+    },
+    {
+      "task": "task-20261129-03",
+      "critic": "wf-code-reviewer",
+      "result": "FAIL",
       "gap": "The default critic-capture path cannot reach the required local preview URL.",
       "commit": "4d5c910a924e7cadda51a8d95c0a13d9a55aaaaa",
       "evidence": "evidence/task-20261129-03/critic-capture-default-url.txt",
-      "source": "docs/tasks/task-20261129-03"
+      "source": "docs/tasks/task-20261129-03",
+      "attempt": 1
     },
     {
       "task": "task-20261129-02",
@@ -796,7 +831,8 @@
       "gap": "none for task 02. Gameplay, art and the progress page belong to later tasks.",
       "commit": "1882f179ddcba868690e5665b874f979273a7436",
       "evidence": "evidence/task-20261129-02/",
-      "source": "docs/tasks/task-20261129-02"
+      "source": "docs/tasks/task-20261129-02",
+      "attempt": 1
     }
   ],
   "tests": [
@@ -806,6 +842,14 @@
       "result": "14 passed, 0 failed, 0 flaky, 0 skipped in 16267 ms",
       "task": "task-20261129-03",
       "file": "evidence/task-20261129-03/e2e-results.json",
+      "source": "evidence"
+    },
+    {
+      "kind": "unit",
+      "label": "Vitest (round3-unit-tests.txt)",
+      "result": "Tests: 10 passed, 0 failed. Files: 3 passed, 0 failed. Duration 709ms",
+      "task": "task-20261129-03",
+      "file": "evidence/task-20261129-03/round3-unit-tests.txt",
       "source": "evidence"
     },
     {
@@ -861,7 +905,7 @@
   "nextGaps": [
     {
       "task": "task-20261129-03",
-      "text": "The default critic-capture path cannot reach the required local preview URL.",
+      "text": "The live page reports a resolved failure as the current verdict and next gap after a later pass.",
       "source": "verdict FAIL"
     }
   ],
@@ -1106,6 +1150,74 @@
         "bytes": 1037301
       },
       {
+        "name": "critic-round2-build.txt",
+        "bytes": 790
+      },
+      {
+        "name": "critic-round2-capture-game.txt",
+        "bytes": 304
+      },
+      {
+        "name": "critic-round2-deployed-capture.txt",
+        "bytes": 282
+      },
+      {
+        "name": "critic-round2-latest-verdict-reproduction.json",
+        "bytes": 586
+      },
+      {
+        "name": "critic-round2-make-ab.json",
+        "bytes": 124
+      },
+      {
+        "name": "critic-round2-progress-captures.txt",
+        "bytes": 26
+      },
+      {
+        "name": "critic-round2-progress-deployed-desktop-720.json",
+        "bytes": 370
+      },
+      {
+        "name": "critic-round2-progress-deployed-desktop-720.png",
+        "bytes": 38614
+      },
+      {
+        "name": "critic-round2-progress-desktop-720.json",
+        "bytes": 356
+      },
+      {
+        "name": "critic-round2-progress-desktop-720.png",
+        "bytes": 645501
+      },
+      {
+        "name": "critic-round2-progress-iphone-14-portrait.json",
+        "bytes": 360
+      },
+      {
+        "name": "critic-round2-progress-iphone-14-portrait.png",
+        "bytes": 35209
+      },
+      {
+        "name": "critic-round2-progress-page-check.json",
+        "bytes": 2779
+      },
+      {
+        "name": "critic-round2-score-result.json",
+        "bytes": 2186
+      },
+      {
+        "name": "critic-round2-update-final.txt",
+        "bytes": 322
+      },
+      {
+        "name": "critic-round2-update-idempotency.txt",
+        "bytes": 1409
+      },
+      {
+        "name": "critic-round2-update-investigation.txt",
+        "bytes": 142
+      },
+      {
         "name": "critic-score-ab-fixture-output.txt",
         "bytes": 524
       },
@@ -1159,7 +1271,7 @@
       },
       {
         "name": "progress-page-desktop-720.png",
-        "bytes": 595506
+        "bytes": 672096
       },
       {
         "name": "progress-page-iphone-14-portrait.json",
@@ -1167,7 +1279,31 @@
       },
       {
         "name": "progress-page-iphone-14-portrait.png",
-        "bytes": 483852
+        "bytes": 145428
+      },
+      {
+        "name": "round3-build.txt",
+        "bytes": 790
+      },
+      {
+        "name": "round3-e2e.txt",
+        "bytes": 3948
+      },
+      {
+        "name": "round3-lint.txt",
+        "bytes": 92
+      },
+      {
+        "name": "round3-typecheck.txt",
+        "bytes": 110
+      },
+      {
+        "name": "round3-unit-tests.txt",
+        "bytes": 498
+      },
+      {
+        "name": "round3-verdict-order-simulation.json",
+        "bytes": 580
       },
       {
         "name": "sample-pair.png",

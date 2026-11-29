@@ -1,0 +1,5 @@
+Critic rerun after the previous capture-default-url failure.
+Run 1 after all review evidence was in place: progress/data.json updated.
+Run 2 immediately after run 1: progress/data.json unchanged.
+Run 3 (--check) immediately after run 2: progress/data.json is up to date.
+The SHA-256 before and after run 2 was unchanged.

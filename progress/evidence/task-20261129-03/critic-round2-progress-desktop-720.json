@@ -1,0 +1,15 @@
+{
+  "name": "critic-round2-progress",
+  "viewport": "desktop-720",
+  "engine": "chromium",
+  "viewportSize": {
+    "width": 1280,
+    "height": 720
+  },
+  "deviceScaleFactor": 1,
+  "url": "http://127.0.0.1:4173/mamak-mania-2d/progress/",
+  "seed": null,
+  "commitMeta": "31289d3fbcbb6f0a8de0cc68dcf897fb64dc5cb6",
+  "hook": null,
+  "consoleMessages": []
+}
