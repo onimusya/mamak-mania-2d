@@ -1,0 +1,17 @@
+{
+  "id": "cust_c_anchor.take1",
+  "task": "task-20261129-08",
+  "kind": "image edit",
+  "provider": "openai",
+  "model": "gpt-image-2",
+  "parameters": {
+    "size": "1536x1024",
+    "n": 1
+  },
+  "seed": null,
+  "output": "assets/_raw/task-20261129-08/cust_c_anchor.take1.png",
+  "prompt": "This image is a pose board. The top band holds four reference tiles of one game character (the approved model sheet: full body standing at large size, the same standing pose at game size, a running pose, and the face). Keep the top band exactly unchanged.\nBelow it is a dark header row and 3 empty grid cell(s) with a white outline, labelled FRAME 1, FRAME 2, FRAME 3. Draw the character in each cell, replacing the cell content with the character on a perfectly flat solid magenta (#FF00FF) background. The character is the same person as in the reference tiles in every cell: same face, same hair, same body proportions, same colours, same costume, same drawing style and the same pixel size. Draw him facing right. Every cell is its own picture: the figure stays inside its cell, about 85% of the cell height when standing upright, with the feet of the standing and ground frames on the same horizontal line near the bottom of the cell (about 16 px above the cell's bottom edge). Do not draw a floor, ground line, shadow, cell border, number or label inside the cells. Leave unused cells flat magenta.\nThe character is Customer C, a friendly auntie in her 40s, drawn exactly like the reference tiles: medium brown skin (skin-b/c tone), black hair in a neat bun, big warm dark eyes with small white highlights, wearing a cheerful patterned blouse in purple/pink tones with a small floral print. She is SEATED throughout all animations: sitting on a red or blue plastic stool. She holds a green folding hand fan in one hand; a woven-checkered green-and-white shopping bag sits on the floor beside her stool in seated frames. No religious symbols, no logos, no football crests.\nPose of each frame:\nFRAME 1: SEATED WATCHING POSE: Customer C seated on a red plastic stool, holding her green fan in one hand, turning her head to watch, wide-eyed expression, patterned blouse, bag beside stool.\nFRAME 2: SEATED CHEERING POSE: Customer C seated, waving her green fan enthusiastically, big smile, one hand raised.\nFRAME 3: FACE CLOSE-UP: Customer C's head and face, black hair in a bun, warm smile, bright eyes.\nArt style: polished, cosy indie-game pixel art with a distinct Malaysian identity, exactly the style of the reference tiles. A small game graphic enlarged with nearest-neighbour scaling: every art pixel is a crisp square block of the same size (about 8 px). No anti-aliasing, no blur, no smooth gradients, no noise texture, no painterly texture, no 3D rendering. Warm saturated colours; 1-pixel dark brown or dark navy outlines, never pure black; 3 to 4 shading tones per material, light from the top-left; chunky rounded shapes; flat areas stay clean. No text, no letters, no numbers, no watermark.",
+  "notes": "cust_c_anchor chunk, take 1, 3 frames",
+  "date": "2026-11-29",
+  "input_image": "C:\\Projects\\Web\\mamak-mania-2d\\assets\\_raw\\task-20261129-08\\boards\\cust_c_anchor.take1.png"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "custa_cheer.take1",
+  "task": "task-20261129-08",
+  "kind": "image edit",
+  "provider": "openai",
+  "model": "gpt-image-2",
+  "parameters": {
+    "size": "1536x1024",
+    "n": 1
+  },
+  "seed": null,
+  "output": "assets/_raw/task-20261129-08/custa_cheer.take1.png",
+  "prompt": "This image is a pose board. The top band holds four reference tiles of one game character (the approved model sheet: full body standing at large size, the same standing pose at game size, a running pose, and the face). Keep the top band exactly unchanged.\nBelow it is a dark header row and 4 empty grid cell(s) with a white outline, labelled FRAME 1, FRAME 2, FRAME 3, FRAME 4. Draw the character in each cell, replacing the cell content with the character on a perfectly flat solid magenta (#FF00FF) background. The character is the same person as in the reference tiles in every cell: same face, same hair, same body proportions, same colours, same costume, same drawing style and the same pixel size. Draw him facing right. Every cell is its own picture: the figure stays inside its cell, about 85% of the cell height when standing upright, with the feet of the standing and ground frames on the same horizontal line near the bottom of the cell (about 16 px above the cell's bottom edge). Do not draw a floor, ground line, shadow, cell border, number or label inside the cells. Leave unused cells flat magenta.\nThe character is Customer A, a friendly older pakcik (uncle) in his 50s, drawn exactly like the reference tiles: slightly heavyset, medium-dark warm brown skin (skin-c tone), short salt-and-pepper grey-black hair, small neat black moustache, wire-frame rectangular glasses, big expressive dark eyes. Wearing a loose short-sleeve batik shirt in warm brown/orange/cream with a traditional batik pattern (rounded organic shapes in ochre, brown, cream). He is SEATED throughout all animations: sitting on a red or blue plastic stool at a marble-top table. A folded Malay-language newspaper is visible on the table beside him in seated frames. No religious symbols, no logos, no football crests.\nPose of each frame:\nFRAME 1: CUSTOMER A CHEER 1 of 4, anticipation: seated on a stool, leaning forward excitedly, one arm starting to raise, newspaper on the table, mouth open in growing excitement.\nFRAME 2: CUSTOMER A CHEER 2 of 4, raised: seated, right arm raised high with a fist pump, big grin, glasses gleaming, slight body lean forward.\nFRAME 3: CUSTOMER A CHEER 3 of 4, both arms: seated, both arms raised in celebration, newspaper flying off the table, biggest open-mouth cheer.\nFRAME 4: CUSTOMER A CHEER 4 of 4, settle: seated, one arm raised and one on the table, satisfied big smile, newspaper fluttering back down.\nArt style: polished, cosy indie-game pixel art with a distinct Malaysian identity, exactly the style of the reference tiles. A small game graphic enlarged with nearest-neighbour scaling: every art pixel is a crisp square block of the same size (about 8 px). No anti-aliasing, no blur, no smooth gradients, no noise texture, no painterly texture, no 3D rendering. Warm saturated colours; 1-pixel dark brown or dark navy outlines, never pure black; 3 to 4 shading tones per material, light from the top-left; chunky rounded shapes; flat areas stay clean. No text, no letters, no numbers, no watermark.",
+  "notes": "custa_cheer chunk, take 1, 4 frames",
+  "date": "2026-11-29",
+  "input_image": "C:\\Projects\\Web\\mamak-mania-2d\\assets\\_raw\\task-20261129-08\\boards\\custa_cheer.take1.png"
+}
