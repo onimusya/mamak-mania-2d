@@ -8,11 +8,6 @@
     "x": 32.0,
     "y": 79
   },
-  "squashFrames": [
-    0,
-    1,
-    2,
-    3
-  ],
+  "squashFrames": [],
   "ground": true
 }
