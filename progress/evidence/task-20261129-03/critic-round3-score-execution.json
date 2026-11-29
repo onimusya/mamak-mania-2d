@@ -1,0 +1,9 @@
+﻿{
+    "exitCode":  1,
+    "output":  [
+                   "pair-fixture01: PASS  ours 2, reference 1, tie 0  (ours was A)",
+                   "pair-fixture02: FAIL  ours 0, reference 2, tie 1  (ours was B)",
+                   "pair-fixture03: FAIL  ours 1, reference 1, tie 1  (ours was A)",
+                   "Overall: FAIL (1/3 pairs; rule: at least 2 of 3 judges prefer ours)"
+               ]
+}

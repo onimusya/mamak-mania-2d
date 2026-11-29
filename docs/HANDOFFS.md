@@ -42,3 +42,13 @@ Entry format:
 - Commits: 8faa224 feat: project scaffold; d34a665 docs: builder report; d812322 docs: re-enable pushes; 1882f17 fix: allow master in github-pages environment
 - Biggest remaining gap: none for this task.
 - Next: task 03 (progress page and critic tooling).
+---
+## 2026-11-29 · task-20261129-03 · Live progress page and critic tooling
+- Status: done
+- Builder: wf-coder (claude-sonnet-5.5), three rounds. Critic: wf-code-reviewer (gpt-5.6-terra, fresh context): Attempt 1 FAIL (preview bound to ::1 only), Attempt 2 FAIL (resolved failure kept as current gap), round 3 PASS. Judges: n/a. Finalizer: wf-coder (claude-sonnet-5.5)
+- What was done: static progress page (progress/, no framework) fed by 
+pm run progress (scripts/progress/update.mjs, idempotent, --check); critic tools scripts/critic/capture.mjs, make-ab.mjs, score-ab.mjs; preview binds 127.0.0.1; verdicts keep attempt order and only the current verdict feeds Next gaps.
+- Evidence: progress/evidence/task-20261129-03/ (critic-round3-* files: build, idempotency, A/B run of 22 pairs balanced 11/11, scoring fixture, desktop and phone screenshots of local and deployed page).
+- Commits: 4d5c910 feat: live progress page and critic tooling; 31289d3 fix: preview binds 127.0.0.1; da6ee98 fix: verdict attempt order; plus the finalize commit.
+- Biggest remaining gap: none for this task.
+- Next: tasks that depend on 03 (style and reference work, task 04) proceed.

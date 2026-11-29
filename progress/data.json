@@ -219,8 +219,8 @@
       "id": "task-20261129-03",
       "number": 3,
       "title": "Live progress page and critic tooling",
-      "folder": "testing",
-      "statusField": "testing",
+      "folder": "done",
+      "statusField": "done",
       "statusMatchesFolder": true,
       "phase": "1 Foundation",
       "builder": "wf-coder",
@@ -230,8 +230,8 @@
       "budget": "$0",
       "created": "2026-11-29",
       "started": "2026-11-29",
-      "finished": "",
-      "file": "docs/tasks/testing/task-20261129-03.md"
+      "finished": "2026-11-29",
+      "file": "docs/tasks/done/task-20261129-03.md"
     },
     {
       "id": "task-20261129-04",
@@ -669,8 +669,8 @@
   "taskCounts": {
     "pending": 24,
     "in-progress": 0,
-    "testing": 1,
-    "done": 2,
+    "testing": 0,
+    "done": 3,
     "failed": 0
   },
   "screenshots": [
@@ -729,6 +729,30 @@
       "viewport": "iphone-14-portrait",
       "caption": "",
       "alt": "Screenshot of critic-round2-progress at iphone-14-portrait from task-20261129-03"
+    },
+    {
+      "file": "evidence/task-20261129-03/critic-round3-progress-deployed-desktop-720.png",
+      "task": "task-20261129-03",
+      "screen": "critic-round3-progress",
+      "viewport": "desktop-720",
+      "caption": "",
+      "alt": "Screenshot of critic-round3-progress at desktop-720 from task-20261129-03"
+    },
+    {
+      "file": "evidence/task-20261129-03/critic-round3-progress-local-desktop-720.png",
+      "task": "task-20261129-03",
+      "screen": "critic-round3-progress-local",
+      "viewport": "desktop-720",
+      "caption": "",
+      "alt": "Screenshot of critic-round3-progress-local at desktop-720 from task-20261129-03"
+    },
+    {
+      "file": "evidence/task-20261129-03/critic-round3-progress-local-iphone-14-portrait.png",
+      "task": "task-20261129-03",
+      "screen": "critic-round3-progress-local",
+      "viewport": "iphone-14-portrait",
+      "caption": "",
+      "alt": "Screenshot of critic-round3-progress-local at iphone-14-portrait from task-20261129-03"
     },
     {
       "file": "evidence/task-20261129-03/progress-page-desktop-720.png",
@@ -804,6 +828,16 @@
     }
   ],
   "verdicts": [
+    {
+      "task": "task-20261129-03",
+      "critic": "wf-code-reviewer",
+      "result": "PASS",
+      "gap": "None for task 03.",
+      "commit": "da6ee98daf39050be93f7d43dbe9928d391a30bc",
+      "evidence": "evidence/task-20261129-03/critic-round3-build.txt",
+      "source": "docs/tasks/task-20261129-03",
+      "attempt": 3
+    },
     {
       "task": "task-20261129-03",
       "critic": "wf-code-reviewer",
@@ -902,13 +936,7 @@
     }
   ],
   "blockers": [],
-  "nextGaps": [
-    {
-      "task": "task-20261129-03",
-      "text": "The live page reports a resolved failure as the current verdict and next gap after a later pass.",
-      "source": "verdict FAIL"
-    }
-  ],
+  "nextGaps": [],
   "evidence": {
     "task-20261129-02": [
       {
@@ -1216,6 +1244,54 @@
       {
         "name": "critic-round2-update-investigation.txt",
         "bytes": 142
+      },
+      {
+        "name": "critic-round3-build.txt",
+        "bytes": 790
+      },
+      {
+        "name": "critic-round3-current-verdict-simulation.json",
+        "bytes": 522
+      },
+      {
+        "name": "critic-round3-make-ab.json",
+        "bytes": 253
+      },
+      {
+        "name": "critic-round3-progress-deployed-desktop-720.png",
+        "bytes": 49923
+      },
+      {
+        "name": "critic-round3-progress-local-desktop-720.png",
+        "bytes": 51084
+      },
+      {
+        "name": "critic-round3-progress-local-iphone-14-portrait.png",
+        "bytes": 37813
+      },
+      {
+        "name": "critic-round3-score-execution.json",
+        "bytes": 414
+      },
+      {
+        "name": "critic-round3-score-output.txt",
+        "bytes": 264
+      },
+      {
+        "name": "critic-round3-score-result.json",
+        "bytes": 2186
+      },
+      {
+        "name": "critic-round3-update-idempotency.json",
+        "bytes": 208
+      },
+      {
+        "name": "critic-round3-update-run1.txt",
+        "bytes": 64
+      },
+      {
+        "name": "critic-round3-update-run2.txt",
+        "bytes": 60
       },
       {
         "name": "critic-score-ab-fixture-output.txt",

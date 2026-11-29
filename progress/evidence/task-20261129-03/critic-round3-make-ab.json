@@ -1,0 +1,13 @@
+﻿{
+    "runs":  22,
+    "oursA":  11,
+    "oursB":  11,
+    "chunkTypes":  [
+                       "IDAT",
+                       "IEND",
+                       "IHDR"
+                   ],
+    "hintMatches":  [
+
+                    ]
+}

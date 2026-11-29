@@ -1,0 +1,21 @@
+{
+  "simulation": "temporary Attempt 3 PASS restored before command exit",
+  "verdicts": [
+    {
+      "attempt": 3,
+      "result": "PASS",
+      "gap": "none for task 03."
+    },
+    {
+      "attempt": 2,
+      "result": "FAIL",
+      "gap": "The live page reports a resolved failure as the current verdict and next gap after a later pass."
+    },
+    {
+      "attempt": 1,
+      "result": "FAIL",
+      "gap": "The default critic-capture path cannot reach the required local preview URL."
+    }
+  ],
+  "nextGaps": []
+}
