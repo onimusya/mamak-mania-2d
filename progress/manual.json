@@ -53,7 +53,6 @@
       "caption": "GitHub Pages 404 at the first critic pass, before the deploy branch fix"
     }
   ],
-  "verdicts": [],
   "tests": [
     {
       "kind": "unit",
@@ -64,6 +63,23 @@
       "source": "manual"
     }
   ],
+  "verdicts": [
+    {
+      "task": "task-20261129-11",
+      "critic": "wf-code-reviewer (gpt-5.6-terra)",
+      "result": "FAIL",
+      "gap": "Add the missing steam curls to the large and small logo variants.",
+      "commit": "",
+      "evidence": "evidence/task-20261129-11/ui-kit-sheet.png",
+      "source": "manual"
+    }
+  ],
   "blockers": [],
-  "nextGaps": []
+  "nextGaps": [
+    {
+      "task": "task-20261129-11",
+      "text": "Add the missing steam curls to the large and small logo variants.",
+      "source": "manual"
+    }
+  ]
 }

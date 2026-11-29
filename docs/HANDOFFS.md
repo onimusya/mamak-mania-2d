@@ -93,3 +93,12 @@ pm run progress (scripts/progress/update.mjs, idempotent, --check); critic tools
 - Commits: efb9fce feat(task-20261129-10): environment layers (builder, to testing); this commit: docs(task-20261129-10): critic PASS, move to done
 - Biggest remaining gap: task 09 must validate its real dark bomb sprite over the dark Pasar crowd and night gaps. The sample probe gives a minimum OKLab distance of 0.037 at 4 of 11 Pasar rain positions, and no real item sprite exists yet.
 - Next: task 09 (gameplay items) checks the real bomb sprite against the Pasar crowd and rain layers, using the contact sheet and the item probe method from this task.
+## 2026-11-29 · task-20261129-11 · UI kit, fonts, logo and touch controls
+- Status: failed (attempt 1)
+- Builder: wf-coder (claude-sonnet-5.5)
+- Critic: wf-code-reviewer (gpt-5.6-terra, fresh context) · Judges: n/a
+- What was done: the builder supplied code-drawn UI panels, controls, icons, cursor, touch controls, and callouts; generated logo variants; and Jersey 10/Tiny5 BMFont assets with OFL files. The critic independently checked 60 UI sheets, 66 non-exempt contrast samples, the $0.856 task ledger, official font licences, the production build, and debug-hook captures at all required viewports.
+- Evidence: `progress/evidence/task-20261129-11/` (`critic-review.txt`, `ui-kit-sheet.png`, `critic-live-*`, `critic-ledger-summary.json`)
+- Commits: 36dbbdb feat(task-20261129-11): UI kit, fonts, logos and touch controls; critic verdict commit follows this entry.
+- Biggest remaining gap: `logo_large.png` and `logo_small.png` omit the steam curls required by DESIGN section 9.5.
+- Next: triage task-20261129-11 back to pending, add palette-locked binary-alpha steam curls to both required logo variants, then repeat asset checks and UI-kit review.

@@ -1,0 +1,53 @@
+{
+  "name": "critic-live",
+  "viewport": "desktop-1080",
+  "engine": "chromium",
+  "viewportSize": {
+    "width": 1920,
+    "height": 1080
+  },
+  "deviceScaleFactor": 1,
+  "url": "http://127.0.0.1:4173/mamak-mania-2d/?debug=1&seed=11",
+  "seed": 11,
+  "commitMeta": "da6ee98daf39050be93f7d43dbe9928d391a30bc",
+  "hook": {
+    "snapshot": {
+      "commit": "da6ee98daf39050be93f7d43dbe9928d391a30bc",
+      "seed": 11,
+      "scene": "Boot",
+      "logical": {
+        "width": 640,
+        "height": 360
+      },
+      "canvas": {
+        "width": 640,
+        "height": 360,
+        "cssWidth": 1920,
+        "cssHeight": 1080
+      }
+    },
+    "frameStats": {
+      "frame": 3,
+      "fps": 60,
+      "delta": 15.949999998807908
+    }
+  },
+  "consoleMessages": [
+    {
+      "type": "warning",
+      "text": "[.WebGL-0x36fc00606400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    },
+    {
+      "type": "warning",
+      "text": "[.WebGL-0x36fc00606400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    },
+    {
+      "type": "warning",
+      "text": "[.WebGL-0x36fc00606400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    },
+    {
+      "type": "warning",
+      "text": "[.WebGL-0x36fc00606400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+    }
+  ]
+}

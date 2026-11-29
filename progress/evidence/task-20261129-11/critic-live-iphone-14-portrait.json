@@ -1,0 +1,36 @@
+{
+  "name": "critic-live",
+  "viewport": "iphone-14-portrait",
+  "engine": "webkit",
+  "viewportSize": {
+    "width": 390,
+    "height": 664
+  },
+  "deviceScaleFactor": 3,
+  "url": "http://127.0.0.1:4173/mamak-mania-2d/?debug=1&seed=11",
+  "seed": 11,
+  "commitMeta": "da6ee98daf39050be93f7d43dbe9928d391a30bc",
+  "hook": {
+    "snapshot": {
+      "commit": "da6ee98daf39050be93f7d43dbe9928d391a30bc",
+      "seed": 11,
+      "scene": "Boot",
+      "logical": {
+        "width": 640,
+        "height": 360
+      },
+      "canvas": {
+        "width": 640,
+        "height": 360,
+        "cssWidth": 390,
+        "cssHeight": 219.375
+      }
+    },
+    "frameStats": {
+      "frame": 1,
+      "fps": 60,
+      "delta": 15.2
+    }
+  },
+  "consoleMessages": []
+}

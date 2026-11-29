@@ -1,0 +1,18 @@
+Task task-20261129-11 critic review, Attempt 1
+Model: wf-code-reviewer (gpt-5.6-terra)
+Verdict: FAIL
+
+Verified directly:
+- python scripts/assets/check.py assets/ui: 60/60 sheets passed.
+- python scripts/assets/uikit/kit_sheet.py: 66 contrast samples; 0 non-exempt failures.
+- python scripts/assets/ledger-summary.py task-20261129-11 --cap 6: $0.856 across 3 billed rows, within the $6 cap.
+- npm run build: exit 0.
+- node scripts/critic/capture.mjs --name critic-live --viewport all --seed 11 --out progress/evidence/task-20261129-11: debug hook ready at desktop-1080, desktop-720, iphone-14-landscape, pixel-7-landscape, and iphone-14-portrait. Capture JSON records only expected GPU ReadPixels performance warnings on Chromium.
+- Official licence verification: Google Fonts repository OFL files at https://github.com/google/fonts/blob/main/ofl/jersey10/OFL.txt and https://github.com/google/fonts/blob/main/ofl/tiny5/OFL.txt state SIL Open Font License 1.1 and match committed licence text.
+
+Style inspection:
+- Inspected ui-kit-sheet.png against approved R02-title.desktop.png, R04-how-to-play.desktop.png, R04b-how-to-play-p2.desktop.png, R09-pause.desktop.png, R12-settings.desktop.png, R12b-settings-reset-confirm.desktop.png, and R14-pasar-unlock.desktop.png.
+- Required panels, five button states, controls, icons, cursor, touch controls, callouts, both font roles and all four font sizes are present.
+- Blocker: DESIGN.md 9.5 requires steam curls on the MAMAK MANIA logos. logo_large.png and logo_small.png have no steam curls. Add palette-locked binary-alpha pixel steam curls to both required logo variants, preserve dimensions and the large-logo 24 JAM badge, then regenerate check and kit-sheet evidence.
+
+Biggest remaining gap: Add the missing steam curls to the large and small logo variants.
