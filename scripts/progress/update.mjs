@@ -43,16 +43,15 @@ function readText(file) {
   return buf.toString('utf8');
 }
 
-const TEXT_EXT = /\.(json|txt|md|csv|svg|html|js|mjs|ts|log|yml|yaml)$/i;
-/** File size as committed: text files count LF line endings, so a CRLF checkout (.gitattributes is eol=lf) gives the same number as CI. */
+const BINARY_EXT = /\.(png|webp|gif|jpe?g|mp3|ogg|wav|woff2?|ttf)$/i;
+/** File size as committed. .gitattributes sets `* text=auto eol=lf`, so a text file in a CRLF checkout counts one byte less per line break. Git's own test for text: no NUL byte in the first 8000 bytes. */
 function committedSize(file) {
   const buf = readFileSync(file);
-  if (!TEXT_EXT.test(file)) return buf.length;
+  if (BINARY_EXT.test(file) || buf.subarray(0, 8000).includes(0)) return buf.length;
   let n = buf.length;
   for (let i = 0; i + 1 < buf.length; i++) if (buf[i] === 0x0d && buf[i + 1] === 0x0a) n--;
   return n;
-}
-const posix = (p) => p.split(sep).join('/');
+}const posix = (p) => p.split(sep).join('/');
 const clean = (s) => s.replace(/\*\*/g, '').replace(/`/g, '').trim();
 const taskNumber = (id) => Number((/-(\d+)$/.exec(id) ?? [])[1] ?? 0);
 
