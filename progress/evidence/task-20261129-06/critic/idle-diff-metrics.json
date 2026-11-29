@@ -1,0 +1,32 @@
+[
+  {
+    "transition": "0->1",
+    "bestShiftCurrentPx": [
+      0,
+      0
+    ],
+    "opaqueUnionPixels": 770,
+    "changedOpaquePixels": 508,
+    "changedShare": 0.6597
+  },
+  {
+    "transition": "1->2",
+    "bestShiftCurrentPx": [
+      0,
+      0
+    ],
+    "opaqueUnionPixels": 815,
+    "changedOpaquePixels": 598,
+    "changedShare": 0.7337
+  },
+  {
+    "transition": "2->3",
+    "bestShiftCurrentPx": [
+      -1,
+      -2
+    ],
+    "opaqueUnionPixels": 886,
+    "changedOpaquePixels": 646,
+    "changedShare": 0.7291
+  }
+]

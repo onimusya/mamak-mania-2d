@@ -1,0 +1,17 @@
+﻿{
+ "note": "pixels of frame i not equal to frame 0 at any vertical offset in -1..+1 (frame 0 is canonical)",
+ "frames": {
+  "1": {
+   "unionPixels": 785,
+   "differentFromFrame0AtOffset-1,0,+1": 0
+  },
+  "2": {
+   "unionPixels": 728,
+   "differentFromFrame0AtOffset-1,0,+1": 4
+  },
+  "3": {
+   "unionPixels": 771,
+   "differentFromFrame0AtOffset-1,0,+1": 0
+  }
+ }
+}
