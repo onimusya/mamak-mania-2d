@@ -11,8 +11,8 @@
         640,
         360
       ],
-      "coloursUsed": 78,
-      "isolatedPixelPct": 4.662
+      "coloursUsed": 79,
+      "isolatedPixelPct": 5.941
     },
     {
       "file": "R01-preloader.phone.png",
@@ -22,8 +22,8 @@
         794,
         360
       ],
-      "coloursUsed": 78,
-      "isolatedPixelPct": 4.249
+      "coloursUsed": 73,
+      "isolatedPixelPct": 4.63
     },
     {
       "file": "R02-title.desktop.png",
@@ -122,7 +122,7 @@
         360
       ],
       "coloursUsed": 81,
-      "isolatedPixelPct": 7.03
+      "isolatedPixelPct": 7.011
     },
     {
       "file": "R05-gameplay-early.phone.png",
