@@ -1,0 +1,32 @@
+{
+  "task": "task-20261129-09",
+  "verdict": "FAIL",
+  "checks": {
+    "assetChecker": "49/49 sheets passed",
+    "ledgerRows": 4,
+    "ledgerTotalUsd": 0.856,
+    "ledgerCapUsd": 8,
+    "silhouetteGuesses": "15/15 roster assignments, with three indistinguishable pairs assigned only by elimination",
+    "bombGreyscale": "distinct from all 12 foods by fuse projection and sway animation",
+    "readability": "inspected over real Mamak and Pasar backgrounds at 640x360 and 2250x1020 phone output"
+  },
+  "blockers": [
+    {
+      "id": "silhouette-identity",
+      "evidence": "Roti Canai/Golden Roti and Apam Balik/Golden Apam Balik have matching silhouettes and matching motion; their golden glints stay inside the opaque body. Blind assignments D/K and L/N were by elimination."
+    },
+    {
+      "id": "roti-motion",
+      "evidence": "Roti Canai and Golden Roti use coin-style vertical squash. Frames 2-6 are declared squash frames, so 5/8 frames (312.5 ms of each 500 ms loop at 16 fps) are edge-on instead of a flat frisbee spin."
+    },
+    {
+      "id": "bomb-frame-count",
+      "evidence": "hazard_bomb metadata has 8 frames at 16 fps; DESIGN 8.1 requires fuse 4@16 + rotation and the approved brief requires listed frame counts."
+    },
+    {
+      "id": "vfx-loop-metadata",
+      "evidence": "Seven one-shot VFX encode loop=true and add a non-schema oneShot=true field: four splats, two puddle spreads, and rain splash. The standard JSON loop field therefore instructs consumers to restart settled puddles/splats."
+    }
+  ],
+  "biggestRemainingGap": "The item animation language does not preserve at-a-glance identity: the roti disappears into edge-on slivers for 5 of 8 frames and golden variants cannot be distinguished from their normal versions by silhouette."
+}

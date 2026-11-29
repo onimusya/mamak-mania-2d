@@ -123,3 +123,13 @@ pm run progress (scripts/progress/update.mjs, idempotent, --check); critic tools
 - Commits: cf04a63 feat: Ali sprite sheets; 51b635d fix: durian and stars in stun (critic round 1); 6d3127a fix: stable idle loop (critic round 2); adf2f47 docs: start and research; plus the finalize commit.
 - Biggest remaining gap: the sheets are not yet in a running scene. Runtime integration is left to later tasks. The belly slide, dive, slip and faint frames are shrunk by up to 10% to fit 48 px, and small faces at 48x64 read weakly (blink, hurt mouth).
 - Next: tasks 07 and 08 reuse the sprite method in `docs/research/sprite-consistency.md`.
+
+## 2026-11-29 · task-20261129-09 · Items, hazards, VFX and item icons
+- Status: failed (attempt 1)
+- Builder: wf-coder (claude-sonnet-5.5)
+- Critic: wf-code-reviewer (gpt-5.6-terra), fresh context, FAIL. Judges: n/a.
+- What was done: 15 item/hazard sheets, 15 icons and 19 VFX sheets were reviewed frame by frame. The critic independently ran all nine checks, a shuffled silhouette test, greyscale bomb comparison, real-background readability inspection, exact metadata review and ledger calculation.
+- Evidence: `progress/evidence/task-20261129-09/critic-attempt1-*` plus the builder's real-background composites in the same folder.
+- Commits: c0882aa builder handoff; critic failure commit from this review.
+- Biggest remaining gap: the item animation language does not preserve at-a-glance identity. Roti is edge-on for 5 of 8 frames, and golden variants share the same silhouettes and motion as their normal versions.
+- Next: correct the four blockers in the task's Critic verdict section, regenerate affected sheets, JSON, previews and readability evidence, then return the task to testing.

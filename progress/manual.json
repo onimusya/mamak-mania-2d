@@ -53,6 +53,17 @@
       "caption": "GitHub Pages 404 at the first critic pass, before the deploy branch fix"
     }
   ],
+  "verdicts": [
+    {
+      "task": "task-20261129-09",
+      "critic": "wf-code-reviewer (gpt-5.6-terra)",
+      "result": "FAIL",
+      "gap": "Roti is edge-on for 5 of 8 frames, and golden variants share the same silhouettes and motion as normal variants.",
+      "commit": "",
+      "evidence": "evidence/task-20261129-09/critic-attempt1-review-summary.json",
+      "source": "manual"
+    }
+  ],
   "tests": [
     {
       "kind": "unit",

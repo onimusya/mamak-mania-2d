@@ -327,8 +327,8 @@
       "id": "task-20261129-09",
       "number": 9,
       "title": "Items, hazards, VFX and item icons",
-      "folder": "testing",
-      "statusField": "testing",
+      "folder": "failed",
+      "statusField": "failed",
       "statusMatchesFolder": true,
       "phase": "1 Foundation (includes Pasar Malam items)",
       "builder": "wf-coder (loads the `media-generation` skill)",
@@ -339,7 +339,7 @@
       "created": "2026-11-29",
       "started": "2026-11-29",
       "finished": "",
-      "file": "docs/tasks/testing/task-20261129-09.md"
+      "file": "docs/tasks/failed/task-20261129-09.md"
     },
     {
       "id": "task-20261129-10",
@@ -363,8 +363,8 @@
       "id": "task-20261129-11",
       "number": 11,
       "title": "UI kit, fonts, logo and touch controls",
-      "folder": "done",
-      "statusField": "done",
+      "folder": "pending",
+      "statusField": "pending",
       "statusMatchesFolder": true,
       "phase": "1 Foundation",
       "builder": "wf-coder (loads the `media-generation` skill)",
@@ -373,9 +373,9 @@
       "dependsOn": "task-20261129-04 (user approved the style), task-20261129-05",
       "budget": "$6",
       "created": "2026-11-29",
-      "started": "2026-11-29",
-      "finished": "2026-11-29",
-      "file": "docs/tasks/done/task-20261129-11.md"
+      "started": "",
+      "finished": "",
+      "file": "docs/tasks/pending/task-20261129-11.md"
     },
     {
       "id": "task-20261129-12",
@@ -667,141 +667,13 @@
     }
   ],
   "taskCounts": {
-    "pending": 19,
+    "pending": 20,
     "in-progress": 0,
-    "testing": 1,
-    "done": 7,
-    "failed": 0
+    "testing": 0,
+    "done": 6,
+    "failed": 1
   },
   "screenshots": [
-    {
-      "file": "evidence/task-20261129-11/critic-live-desktop-1080.png",
-      "task": "task-20261129-11",
-      "screen": "critic",
-      "viewport": "desktop-1080",
-      "caption": "",
-      "alt": "Screenshot of critic at desktop-1080 from task-20261129-11"
-    },
-    {
-      "file": "evidence/task-20261129-11/critic-live-desktop-720.png",
-      "task": "task-20261129-11",
-      "screen": "critic",
-      "viewport": "desktop-720",
-      "caption": "",
-      "alt": "Screenshot of critic at desktop-720 from task-20261129-11"
-    },
-    {
-      "file": "evidence/task-20261129-11/critic-live-iphone-14-landscape.png",
-      "task": "task-20261129-11",
-      "screen": "critic",
-      "viewport": "iphone-14-landscape",
-      "caption": "",
-      "alt": "Screenshot of critic at iphone-14-landscape from task-20261129-11"
-    },
-    {
-      "file": "evidence/task-20261129-11/critic-live-iphone-14-portrait.png",
-      "task": "task-20261129-11",
-      "screen": "critic",
-      "viewport": "iphone-14-portrait",
-      "caption": "",
-      "alt": "Screenshot of critic at iphone-14-portrait from task-20261129-11"
-    },
-    {
-      "file": "evidence/task-20261129-11/critic-live-pixel-7-landscape.png",
-      "task": "task-20261129-11",
-      "screen": "critic",
-      "viewport": "pixel-7-landscape",
-      "caption": "",
-      "alt": "Screenshot of critic at pixel-7-landscape from task-20261129-11"
-    },
-    {
-      "file": "evidence/task-20261129-11/critic-live-desktop.png",
-      "task": "task-20261129-11",
-      "screen": "critic-desktop",
-      "viewport": "unknown",
-      "caption": "",
-      "alt": "Screenshot of critic-desktop from task-20261129-11"
-    },
-    {
-      "file": "evidence/task-20261129-11/critic-r2-live/critic-r2-live-desktop-1080.png",
-      "task": "task-20261129-11",
-      "screen": "critic-r2-critic-r2",
-      "viewport": "desktop-1080",
-      "caption": "",
-      "alt": "Screenshot of critic-r2-critic-r2 at desktop-1080 from task-20261129-11"
-    },
-    {
-      "file": "evidence/task-20261129-11/critic-r2-live/critic-r2-live-desktop-720.png",
-      "task": "task-20261129-11",
-      "screen": "critic-r2-critic-r2",
-      "viewport": "desktop-720",
-      "caption": "",
-      "alt": "Screenshot of critic-r2-critic-r2 at desktop-720 from task-20261129-11"
-    },
-    {
-      "file": "evidence/task-20261129-11/critic-r2-live/critic-r2-live-iphone-14-landscape.png",
-      "task": "task-20261129-11",
-      "screen": "critic-r2-critic-r2",
-      "viewport": "iphone-14-landscape",
-      "caption": "",
-      "alt": "Screenshot of critic-r2-critic-r2 at iphone-14-landscape from task-20261129-11"
-    },
-    {
-      "file": "evidence/task-20261129-11/critic-r2-live/critic-r2-live-iphone-14-portrait.png",
-      "task": "task-20261129-11",
-      "screen": "critic-r2-critic-r2",
-      "viewport": "iphone-14-portrait",
-      "caption": "",
-      "alt": "Screenshot of critic-r2-critic-r2 at iphone-14-portrait from task-20261129-11"
-    },
-    {
-      "file": "evidence/task-20261129-11/critic-r2-live/critic-r2-live-pixel-7-landscape.png",
-      "task": "task-20261129-11",
-      "screen": "critic-r2-critic-r2",
-      "viewport": "pixel-7-landscape",
-      "caption": "",
-      "alt": "Screenshot of critic-r2-critic-r2 at pixel-7-landscape from task-20261129-11"
-    },
-    {
-      "file": "evidence/task-20261129-11/critic-r2-references.webp",
-      "task": "task-20261129-11",
-      "screen": "critic-r2-references",
-      "viewport": "unknown",
-      "caption": "",
-      "alt": "Screenshot of critic-r2-references from task-20261129-11"
-    },
-    {
-      "file": "evidence/task-20261129-11/critic-r2/ui-kit-sheet.png",
-      "task": "task-20261129-11",
-      "screen": "critic-r2-ui-kit-sheet",
-      "viewport": "unknown",
-      "caption": "",
-      "alt": "Screenshot of critic-r2-ui-kit-sheet from task-20261129-11"
-    },
-    {
-      "file": "evidence/task-20261129-11/critic-r2/ui-kit-sheet@1x.png",
-      "task": "task-20261129-11",
-      "screen": "critic-r2-ui-kit-sheet-1x",
-      "viewport": "unknown",
-      "caption": "",
-      "alt": "Screenshot of critic-r2-ui-kit-sheet-1x from task-20261129-11"
-    },
-    {
-      "file": "evidence/task-20261129-11/ui-kit-sheet.png",
-      "task": "task-20261129-11",
-      "screen": "ui-kit-sheet",
-      "viewport": "unknown",
-      "caption": "",
-      "alt": "Screenshot of ui-kit-sheet from task-20261129-11"
-    },
-    {
-      "file": "evidence/task-20261129-11/ui-kit-sheet@1x.png",
-      "task": "task-20261129-11",
-      "screen": "ui-kit-sheet-1x",
-      "viewport": "unknown",
-      "caption": "",
-      "alt": "Screenshot of ui-kit-sheet-1x from task-20261129-11"
-    },
     {
       "file": "evidence/task-20261129-10/critic-composites/critic-frame-strip-mamak.png",
       "task": "task-20261129-10",
@@ -1089,6 +961,46 @@
       "viewport": "unknown",
       "caption": "",
       "alt": "Screenshot of title-863 from task-20261129-10"
+    },
+    {
+      "file": "evidence/task-20261129-09/critic-attempt1-icons-all.png",
+      "task": "task-20261129-09",
+      "screen": "critic-attempt1-icons-all",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-attempt1-icons-all from task-20261129-09"
+    },
+    {
+      "file": "evidence/task-20261129-09/critic-attempt1-items-all-frames.png",
+      "task": "task-20261129-09",
+      "screen": "critic-attempt1-items-all-frames",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-attempt1-items-all-frames from task-20261129-09"
+    },
+    {
+      "file": "evidence/task-20261129-09/critic-attempt1-items-all-frames-grey.png",
+      "task": "task-20261129-09",
+      "screen": "critic-attempt1-items-all-frames-grey",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-attempt1-items-all-frames-grey from task-20261129-09"
+    },
+    {
+      "file": "evidence/task-20261129-09/critic-attempt1-silhouette-blind.png",
+      "task": "task-20261129-09",
+      "screen": "critic-attempt1-silhouette-blind",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-attempt1-silhouette-blind from task-20261129-09"
+    },
+    {
+      "file": "evidence/task-20261129-09/critic-attempt1-vfx-all-frames.png",
+      "task": "task-20261129-09",
+      "screen": "critic-attempt1-vfx-all-frames",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-attempt1-vfx-all-frames from task-20261129-09"
     },
     {
       "file": "evidence/task-20261129-09/gif-contact-sheet.png",
@@ -2533,23 +2445,23 @@
   ],
   "verdicts": [
     {
-      "task": "task-20261129-11",
+      "task": "task-20261129-09",
       "critic": "wf-code-reviewer (gpt-5.6-terra)",
-      "result": "PASS",
-      "gap": "Screen assembly and live touch input use are deferred to tasks 13-14; no task-11 blocker remains.",
+      "result": "FAIL",
+      "gap": "Roti is edge-on for 5 of 8 frames, and golden variants share the same silhouettes and motion as normal variants.",
       "commit": "",
-      "evidence": "evidence/task-20261129-11/critic-r2-report.md",
+      "evidence": "evidence/task-20261129-09/critic-attempt1-review-summary.json",
       "source": "manual",
       "attempt": 2
     },
     {
-      "task": "task-20261129-11",
-      "critic": "wf-code-reviewer (gpt-5.6-terra)",
+      "task": "task-20261129-09",
+      "critic": "wf-code-reviewer, gpt-5.6-terra",
       "result": "FAIL",
-      "gap": "Add the missing steam curls to the large and small logo variants.",
+      "gap": "The item animation language does not preserve at-a-glance identity: the roti disappears into edge-on slivers for 5 of 8 frames and golden variants cannot be distinguished from their normal versions by silhouette.",
       "commit": "",
-      "evidence": "evidence/task-20261129-11/ui-kit-sheet.png",
-      "source": "manual",
+      "evidence": "evidence/task-20261129-09/critic-attempt1-check.txt",
+      "source": "docs/tasks/task-20261129-09",
       "attempt": 1
     },
     {
@@ -2636,14 +2548,6 @@
   "tests": [
     {
       "kind": "unit",
-      "label": "Vitest (unit-tests.txt)",
-      "result": "Tests: 75 passed, 0 failed. Files: 5 passed, 0 failed. Duration 15.88s",
-      "task": "task-20261129-11",
-      "file": "evidence/task-20261129-11/unit-tests.txt",
-      "source": "evidence"
-    },
-    {
-      "kind": "unit",
       "label": "asset check on assets/backgrounds (29 sheets)",
       "result": "29/29 sheets passed",
       "task": "task-20261129-10",
@@ -2723,12 +2627,18 @@
       "source": "evidence"
     }
   ],
-  "blockers": [],
+  "blockers": [
+    {
+      "task": "task-20261129-09",
+      "text": "task-20261129-09 failed critic review. Attempt 1 failed critic review. Correct the four blockers in the Critic verdict section, regenerate affected sheets/JSON/previews/readability evidence, and return the task to testing for a fresh review.",
+      "source": "failed folder"
+    }
+  ],
   "nextGaps": [
     {
-      "task": "task-20261129-11",
-      "text": "Screen assembly and live touch input use are deferred to tasks 13-14; no task-11 blocker remains.",
-      "source": "verdict PASS"
+      "task": "task-20261129-09",
+      "text": "Roti is edge-on for 5 of 8 frames, and golden variants share the same silhouettes and motion as normal variants.",
+      "source": "verdict FAIL"
     },
     {
       "task": "task-20261129-05",
@@ -2739,11 +2649,6 @@
       "task": "task-20261129-04",
       "text": "No blocker remains for the reference-screen task. Later implementation tasks still need to turn these references into live screens and run the required real-output blind A/B checks.",
       "source": "verdict PASS"
-    },
-    {
-      "task": "task-20261129-11",
-      "text": "Screen assembly and live touch input use are deferred to tasks 13-14; no task-11 blocker remains.",
-      "source": "manual"
     }
   ],
   "evidence": {
@@ -4641,6 +4546,54 @@
         "bytes": 65120
       },
       {
+        "name": "critic-attempt1-check.json",
+        "bytes": 121096
+      },
+      {
+        "name": "critic-attempt1-check.txt",
+        "bytes": 65120
+      },
+      {
+        "name": "critic-attempt1-icons-all.png",
+        "bytes": 42699
+      },
+      {
+        "name": "critic-attempt1-items-all-frames-grey.png",
+        "bytes": 131985
+      },
+      {
+        "name": "critic-attempt1-items-all-frames.png",
+        "bytes": 134598
+      },
+      {
+        "name": "critic-attempt1-ledger.json",
+        "bytes": 101
+      },
+      {
+        "name": "critic-attempt1-metadata.json",
+        "bytes": 10887
+      },
+      {
+        "name": "critic-attempt1-review-summary.json",
+        "bytes": 1783
+      },
+      {
+        "name": "critic-attempt1-silhouette-blind.png",
+        "bytes": 4723
+      },
+      {
+        "name": "critic-attempt1-silhouette-guesses.txt",
+        "bytes": 1131
+      },
+      {
+        "name": "critic-attempt1-silhouette-key.txt",
+        "bytes": 449
+      },
+      {
+        "name": "critic-attempt1-vfx-all-frames.png",
+        "bytes": 92161
+      },
+      {
         "name": "gif-contact-sheet.png",
         "bytes": 218346
       },
@@ -4901,208 +4854,6 @@
       {
         "name": "title-863.png",
         "bytes": 141694
-      }
-    ],
-    "task-20261129-11": [
-      {
-        "name": "asset-unittest.txt",
-        "bytes": 1212
-      },
-      {
-        "name": "build.txt",
-        "bytes": 730
-      },
-      {
-        "name": "check-report-ui.json",
-        "bytes": 139547
-      },
-      {
-        "name": "check-ui.txt",
-        "bytes": 38501
-      },
-      {
-        "name": "contrast.json",
-        "bytes": 23432
-      },
-      {
-        "name": "contrast.md",
-        "bytes": 7943
-      },
-      {
-        "name": "critic-ledger-summary.json",
-        "bytes": 216
-      },
-      {
-        "name": "critic-live-desktop-1080.json",
-        "bytes": 1488
-      },
-      {
-        "name": "critic-live-desktop-1080.png",
-        "bytes": 17298
-      },
-      {
-        "name": "critic-live-desktop-720.json",
-        "bytes": 1485
-      },
-      {
-        "name": "critic-live-desktop-720.png",
-        "bytes": 11499
-      },
-      {
-        "name": "critic-live-desktop.png",
-        "bytes": 7276
-      },
-      {
-        "name": "critic-live-iphone-14-landscape.json",
-        "bytes": 760
-      },
-      {
-        "name": "critic-live-iphone-14-landscape.png",
-        "bytes": 17113
-      },
-      {
-        "name": "critic-live-iphone-14-portrait.json",
-        "bytes": 759
-      },
-      {
-        "name": "critic-live-iphone-14-portrait.png",
-        "bytes": 18334
-      },
-      {
-        "name": "critic-live-pixel-7-landscape.json",
-        "bytes": 1493
-      },
-      {
-        "name": "critic-live-pixel-7-landscape.png",
-        "bytes": 17811
-      },
-      {
-        "name": "critic-r2/contrast.json",
-        "bytes": 23432
-      },
-      {
-        "name": "critic-r2/contrast.md",
-        "bytes": 7943
-      },
-      {
-        "name": "critic-r2/ui-kit-sheet.png",
-        "bytes": 110034
-      },
-      {
-        "name": "critic-r2/ui-kit-sheet@1x.png",
-        "bytes": 85694
-      },
-      {
-        "name": "critic-r2-check-ui.txt",
-        "bytes": 78206
-      },
-      {
-        "name": "critic-r2-kit.txt",
-        "bytes": 110
-      },
-      {
-        "name": "critic-r2-ledger.json",
-        "bytes": 458
-      },
-      {
-        "name": "critic-r2-live/critic-r2-live-desktop-1080.json",
-        "bytes": 1490
-      },
-      {
-        "name": "critic-r2-live/critic-r2-live-desktop-1080.png",
-        "bytes": 17298
-      },
-      {
-        "name": "critic-r2-live/critic-r2-live-desktop-720.json",
-        "bytes": 1472
-      },
-      {
-        "name": "critic-r2-live/critic-r2-live-desktop-720.png",
-        "bytes": 11499
-      },
-      {
-        "name": "critic-r2-live/critic-r2-live-iphone-14-landscape.json",
-        "bytes": 763
-      },
-      {
-        "name": "critic-r2-live/critic-r2-live-iphone-14-landscape.png",
-        "bytes": 17113
-      },
-      {
-        "name": "critic-r2-live/critic-r2-live-iphone-14-portrait.json",
-        "bytes": 762
-      },
-      {
-        "name": "critic-r2-live/critic-r2-live-iphone-14-portrait.png",
-        "bytes": 18334
-      },
-      {
-        "name": "critic-r2-live/critic-r2-live-pixel-7-landscape.json",
-        "bytes": 1496
-      },
-      {
-        "name": "critic-r2-live/critic-r2-live-pixel-7-landscape.png",
-        "bytes": 17811
-      },
-      {
-        "name": "critic-r2-references.webp",
-        "bytes": 156422
-      },
-      {
-        "name": "critic-r2-report.md",
-        "bytes": 1932
-      },
-      {
-        "name": "critic-review.txt",
-        "bytes": 1808
-      },
-      {
-        "name": "ledger-summary.json",
-        "bytes": 216
-      },
-      {
-        "name": "licences/Jersey10-OFL.txt",
-        "bytes": 4395
-      },
-      {
-        "name": "licences/Tiny5-OFL.txt",
-        "bytes": 4389
-      },
-      {
-        "name": "lint.txt",
-        "bytes": 41
-      },
-      {
-        "name": "panel-text-pairs.txt",
-        "bytes": 1802
-      },
-      {
-        "name": "process/logo_large.process.json",
-        "bytes": 1000
-      },
-      {
-        "name": "process/logo_small.process.json",
-        "bytes": 994
-      },
-      {
-        "name": "process/logo_wordmark.process.json",
-        "bytes": 1009
-      },
-      {
-        "name": "typecheck.txt",
-        "bytes": 50
-      },
-      {
-        "name": "ui-kit-sheet.png",
-        "bytes": 110034
-      },
-      {
-        "name": "ui-kit-sheet@1x.png",
-        "bytes": 85694
-      },
-      {
-        "name": "unit-tests.txt",
-        "bytes": 238
       }
     ]
   }

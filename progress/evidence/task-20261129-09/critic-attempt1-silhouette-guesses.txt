@@ -1,0 +1,18 @@
+Blind silhouette guesses recorded before opening critic-silhouette-key.txt
+A: Burger Special (round item rotating upright)
+B: Cendol (cup/mug; low confidence, indistinguishable from Teh Tarik)
+C: Keropok Lekor (long stick bundle rotating)
+D: Roti Canai (round disc flattening; low confidence, indistinguishable from Golden Roti)
+E: Satay (three skewers)
+F: Roti John (long sandwich tumbling end-over-end)
+G: Teh Tarik (cup/mug; low confidence, indistinguishable from Cendol)
+H: Durian (round ball with small spikes/stem)
+I: Nasi Lemak (triangle)
+J: Cili padi (curved chilli)
+K: Golden Roti (round disc flattening; low confidence, indistinguishable from Roti Canai)
+L: Apam Balik (folded half-disc; low confidence, indistinguishable from Golden Apam Balik)
+M: Bomb (round ball with fuse/spark projection)
+N: Golden Apam Balik (folded half-disc; low confidence, indistinguishable from Apam Balik)
+O: Roti Telur (square packet)
+
+The three paired guesses B/G, D/K and L/N are assignments by elimination, not identification from silhouette or animation. Each member of a pair has materially the same silhouette and motion as the other.

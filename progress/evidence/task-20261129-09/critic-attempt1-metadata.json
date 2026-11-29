@@ -1,0 +1,691 @@
+[
+  {
+    "sheet": "item_apam_balik",
+    "frameWidth": 24,
+    "frameHeight": 24,
+    "frames": 8,
+    "fps": 16,
+    "loop": true,
+    "anchor": {
+      "x": 12.0,
+      "y": 12.0
+    },
+    "squashFrames": [
+      3,
+      4,
+      5
+    ]
+  },
+  {
+    "sheet": "item_burger_special",
+    "frameWidth": 24,
+    "frameHeight": 24,
+    "frames": 8,
+    "fps": 20,
+    "loop": true,
+    "anchor": {
+      "x": 12.0,
+      "y": 12.0
+    },
+    "squashFrames": [
+      0,
+      4
+    ]
+  },
+  {
+    "sheet": "item_cendol",
+    "frameWidth": 24,
+    "frameHeight": 24,
+    "frames": 6,
+    "fps": 12,
+    "loop": true,
+    "anchor": {
+      "x": 12.0,
+      "y": 12.0
+    },
+    "squashFrames": []
+  },
+  {
+    "sheet": "item_golden_apam_balik",
+    "frameWidth": 24,
+    "frameHeight": 24,
+    "frames": 8,
+    "fps": 16,
+    "loop": true,
+    "anchor": {
+      "x": 12.0,
+      "y": 12.0
+    },
+    "squashFrames": [
+      3,
+      4,
+      5
+    ]
+  },
+  {
+    "sheet": "item_golden_roti",
+    "frameWidth": 24,
+    "frameHeight": 24,
+    "frames": 8,
+    "fps": 16,
+    "loop": true,
+    "anchor": {
+      "x": 12.0,
+      "y": 12.0
+    },
+    "squashFrames": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  {
+    "sheet": "item_keropok_lekor",
+    "frameWidth": 24,
+    "frameHeight": 24,
+    "frames": 8,
+    "fps": 18,
+    "loop": true,
+    "anchor": {
+      "x": 12.0,
+      "y": 12.0
+    },
+    "squashFrames": [
+      1,
+      5
+    ]
+  },
+  {
+    "sheet": "item_nasi_lemak",
+    "frameWidth": 24,
+    "frameHeight": 24,
+    "frames": 6,
+    "fps": 12,
+    "loop": true,
+    "anchor": {
+      "x": 12.0,
+      "y": 12.0
+    },
+    "squashFrames": [
+      2,
+      5
+    ]
+  },
+  {
+    "sheet": "item_roti_canai",
+    "frameWidth": 24,
+    "frameHeight": 24,
+    "frames": 8,
+    "fps": 16,
+    "loop": true,
+    "anchor": {
+      "x": 12.0,
+      "y": 12.0
+    },
+    "squashFrames": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  {
+    "sheet": "item_roti_john",
+    "frameWidth": 32,
+    "frameHeight": 24,
+    "frames": 8,
+    "fps": 14,
+    "loop": true,
+    "anchor": {
+      "x": 16.0,
+      "y": 12.0
+    },
+    "squashFrames": [
+      0,
+      4
+    ]
+  },
+  {
+    "sheet": "item_roti_telur",
+    "frameWidth": 24,
+    "frameHeight": 24,
+    "frames": 8,
+    "fps": 16,
+    "loop": true,
+    "anchor": {
+      "x": 12.0,
+      "y": 12.0
+    },
+    "squashFrames": [
+      3,
+      4,
+      5
+    ]
+  },
+  {
+    "sheet": "item_satay",
+    "frameWidth": 24,
+    "frameHeight": 24,
+    "frames": 8,
+    "fps": 20,
+    "loop": true,
+    "anchor": {
+      "x": 12.0,
+      "y": 12.0
+    },
+    "squashFrames": [
+      0,
+      4
+    ]
+  },
+  {
+    "sheet": "item_teh_tarik",
+    "frameWidth": 24,
+    "frameHeight": 24,
+    "frames": 6,
+    "fps": 12,
+    "loop": true,
+    "anchor": {
+      "x": 12.0,
+      "y": 12.0
+    },
+    "squashFrames": []
+  },
+  {
+    "sheet": "hazard_bomb",
+    "frameWidth": 24,
+    "frameHeight": 24,
+    "frames": 8,
+    "fps": 16,
+    "loop": true,
+    "anchor": {
+      "x": 12.0,
+      "y": 12.0
+    },
+    "squashFrames": []
+  },
+  {
+    "sheet": "hazard_cili_padi",
+    "frameWidth": 24,
+    "frameHeight": 24,
+    "frames": 4,
+    "fps": 16,
+    "loop": true,
+    "anchor": {
+      "x": 12.0,
+      "y": 12.0
+    },
+    "squashFrames": [
+      1,
+      3
+    ]
+  },
+  {
+    "sheet": "hazard_durian",
+    "frameWidth": 24,
+    "frameHeight": 24,
+    "frames": 4,
+    "fps": 10,
+    "loop": true,
+    "anchor": {
+      "x": 12.0,
+      "y": 12.0
+    },
+    "squashFrames": []
+  },
+  {
+    "sheet": "icon_apam_balik",
+    "frameWidth": 16,
+    "frameHeight": 16,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": {
+      "x": 8,
+      "y": 8
+    },
+    "squashFrames": []
+  },
+  {
+    "sheet": "icon_bomb",
+    "frameWidth": 16,
+    "frameHeight": 16,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": {
+      "x": 8,
+      "y": 8
+    },
+    "squashFrames": []
+  },
+  {
+    "sheet": "icon_burger_special",
+    "frameWidth": 16,
+    "frameHeight": 16,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": {
+      "x": 8,
+      "y": 8
+    },
+    "squashFrames": []
+  },
+  {
+    "sheet": "icon_cendol",
+    "frameWidth": 16,
+    "frameHeight": 16,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": {
+      "x": 8,
+      "y": 8
+    },
+    "squashFrames": []
+  },
+  {
+    "sheet": "icon_cili_padi",
+    "frameWidth": 16,
+    "frameHeight": 16,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": {
+      "x": 8,
+      "y": 8
+    },
+    "squashFrames": []
+  },
+  {
+    "sheet": "icon_durian",
+    "frameWidth": 16,
+    "frameHeight": 16,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": {
+      "x": 8,
+      "y": 8
+    },
+    "squashFrames": []
+  },
+  {
+    "sheet": "icon_golden_apam_balik",
+    "frameWidth": 16,
+    "frameHeight": 16,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": {
+      "x": 8,
+      "y": 8
+    },
+    "squashFrames": []
+  },
+  {
+    "sheet": "icon_golden_roti",
+    "frameWidth": 16,
+    "frameHeight": 16,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": {
+      "x": 8,
+      "y": 8
+    },
+    "squashFrames": []
+  },
+  {
+    "sheet": "icon_keropok_lekor",
+    "frameWidth": 16,
+    "frameHeight": 16,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": {
+      "x": 8,
+      "y": 8
+    },
+    "squashFrames": []
+  },
+  {
+    "sheet": "icon_nasi_lemak",
+    "frameWidth": 16,
+    "frameHeight": 16,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": {
+      "x": 8,
+      "y": 8
+    },
+    "squashFrames": []
+  },
+  {
+    "sheet": "icon_roti_canai",
+    "frameWidth": 16,
+    "frameHeight": 16,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": {
+      "x": 8,
+      "y": 8
+    },
+    "squashFrames": []
+  },
+  {
+    "sheet": "icon_roti_john",
+    "frameWidth": 16,
+    "frameHeight": 16,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": {
+      "x": 8,
+      "y": 8
+    },
+    "squashFrames": []
+  },
+  {
+    "sheet": "icon_roti_telur",
+    "frameWidth": 16,
+    "frameHeight": 16,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": {
+      "x": 8,
+      "y": 8
+    },
+    "squashFrames": []
+  },
+  {
+    "sheet": "icon_satay",
+    "frameWidth": 16,
+    "frameHeight": 16,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": {
+      "x": 8,
+      "y": 8
+    },
+    "squashFrames": []
+  },
+  {
+    "sheet": "icon_teh_tarik",
+    "frameWidth": 16,
+    "frameHeight": 16,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": {
+      "x": 8,
+      "y": 8
+    },
+    "squashFrames": []
+  },
+  {
+    "sheet": "vfx_catch_puff",
+    "frameWidth": 24,
+    "frameHeight": 16,
+    "frames": 4,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 12,
+      "y": 12
+    },
+    "squashFrames": [],
+    "oneShot": true
+  },
+  {
+    "sheet": "vfx_confetti",
+    "frameWidth": 8,
+    "frameHeight": 8,
+    "frames": 6,
+    "fps": 16,
+    "loop": true,
+    "anchor": {
+      "x": 4,
+      "y": 4
+    },
+    "squashFrames": []
+  },
+  {
+    "sheet": "vfx_explosion",
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 8,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 32,
+      "y": 32
+    },
+    "squashFrames": [],
+    "oneShot": true
+  },
+  {
+    "sheet": "vfx_perfect_burst",
+    "frameWidth": 32,
+    "frameHeight": 32,
+    "frames": 6,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 16,
+      "y": 16
+    },
+    "squashFrames": [],
+    "oneShot": true
+  },
+  {
+    "sheet": "vfx_puddle_cendol_idle",
+    "frameWidth": 40,
+    "frameHeight": 8,
+    "frames": 2,
+    "fps": 4,
+    "loop": true,
+    "anchor": {
+      "x": 20,
+      "y": 4
+    },
+    "squashFrames": []
+  },
+  {
+    "sheet": "vfx_puddle_cendol_spread",
+    "frameWidth": 40,
+    "frameHeight": 8,
+    "frames": 4,
+    "fps": 12,
+    "loop": true,
+    "anchor": {
+      "x": 20,
+      "y": 4
+    },
+    "squashFrames": [],
+    "oneShot": true
+  },
+  {
+    "sheet": "vfx_puddle_teh_idle",
+    "frameWidth": 40,
+    "frameHeight": 8,
+    "frames": 2,
+    "fps": 4,
+    "loop": true,
+    "anchor": {
+      "x": 20,
+      "y": 4
+    },
+    "squashFrames": []
+  },
+  {
+    "sheet": "vfx_puddle_teh_spread",
+    "frameWidth": 40,
+    "frameHeight": 8,
+    "frames": 4,
+    "fps": 12,
+    "loop": true,
+    "anchor": {
+      "x": 20,
+      "y": 4
+    },
+    "squashFrames": [],
+    "oneShot": true
+  },
+  {
+    "sheet": "vfx_rain_drop",
+    "frameWidth": 4,
+    "frameHeight": 8,
+    "frames": 3,
+    "fps": 12,
+    "loop": true,
+    "anchor": {
+      "x": 2,
+      "y": 4
+    },
+    "squashFrames": []
+  },
+  {
+    "sheet": "vfx_rain_splash",
+    "frameWidth": 8,
+    "frameHeight": 4,
+    "frames": 4,
+    "fps": 12,
+    "loop": true,
+    "anchor": {
+      "x": 4,
+      "y": 3
+    },
+    "squashFrames": [],
+    "oneShot": true
+  },
+  {
+    "sheet": "vfx_run_dust",
+    "frameWidth": 12,
+    "frameHeight": 8,
+    "frames": 4,
+    "fps": 16,
+    "loop": true,
+    "anchor": {
+      "x": 6,
+      "y": 7
+    },
+    "squashFrames": []
+  },
+  {
+    "sheet": "vfx_soot_cloud",
+    "frameWidth": 32,
+    "frameHeight": 32,
+    "frames": 6,
+    "fps": 12,
+    "loop": true,
+    "anchor": {
+      "x": 16,
+      "y": 16
+    },
+    "squashFrames": []
+  },
+  {
+    "sheet": "vfx_sparkle_trail",
+    "frameWidth": 8,
+    "frameHeight": 8,
+    "frames": 4,
+    "fps": 16,
+    "loop": true,
+    "anchor": {
+      "x": 4,
+      "y": 4
+    },
+    "squashFrames": []
+  },
+  {
+    "sheet": "vfx_splat_dough",
+    "frameWidth": 32,
+    "frameHeight": 16,
+    "frames": 6,
+    "fps": 16,
+    "loop": true,
+    "anchor": {
+      "x": 16,
+      "y": 11.5
+    },
+    "squashFrames": [],
+    "oneShot": true
+  },
+  {
+    "sheet": "vfx_splat_generic",
+    "frameWidth": 32,
+    "frameHeight": 16,
+    "frames": 6,
+    "fps": 16,
+    "loop": true,
+    "anchor": {
+      "x": 16,
+      "y": 11.5
+    },
+    "squashFrames": [],
+    "oneShot": true
+  },
+  {
+    "sheet": "vfx_splat_glass",
+    "frameWidth": 32,
+    "frameHeight": 16,
+    "frames": 6,
+    "fps": 16,
+    "loop": true,
+    "anchor": {
+      "x": 16,
+      "y": 12
+    },
+    "squashFrames": [],
+    "oneShot": true
+  },
+  {
+    "sheet": "vfx_splat_rice",
+    "frameWidth": 32,
+    "frameHeight": 16,
+    "frames": 6,
+    "fps": 16,
+    "loop": true,
+    "anchor": {
+      "x": 16,
+      "y": 11.5
+    },
+    "squashFrames": [],
+    "oneShot": true
+  },
+  {
+    "sheet": "vfx_steam",
+    "frameWidth": 16,
+    "frameHeight": 24,
+    "frames": 6,
+    "fps": 12,
+    "loop": true,
+    "anchor": {
+      "x": 8,
+      "y": 23
+    },
+    "squashFrames": []
+  },
+  {
+    "sheet": "vfx_stun_stars",
+    "frameWidth": 24,
+    "frameHeight": 12,
+    "frames": 4,
+    "fps": 10,
+    "loop": true,
+    "anchor": {
+      "x": 12,
+      "y": 6
+    },
+    "squashFrames": []
+  }
+]
