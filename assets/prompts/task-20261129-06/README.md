@@ -17,7 +17,7 @@ Process settings (all: `--kind character --frame-size 48x64 --key magenta --key-
 | ali_hurt | 5 @ 12, no loop | hurt_a.take1 + hurt_b.take1 | 7 | none | soot, frizzled hair, smoke cough |
 | ali_slip | 6 @ 12, no loop | slip_a.take1 + slip_b.take1 | 7 | 1-5 | cell 3 of slip_b cut with `--shift 2:56` (tray crossed the cell edge); slip_b.take2 was worse and is unused |
 | ali_stumble | 4 @ 14, no loop | stumble.take1 | 7 | 2 | red stool |
-| ali_stun | 4 @ 10, loop | stun.take1 | 7 | 2,3 | stars change the silhouette height |
+| ali_stun | 4 @ 10, loop | stun.take2 | 7 | none | attempt 2: spiky durian stuck on the head (DESIGN 6.1 "phase 3, durian, stars circling"; take 1 had no durian). The three gold stars are redrawn in code by `scripts/art/ali_stun_stars.py` (the model's stars were 6-12 px specks the palette lock turned dark): orbit ellipse 40x12 px, 30 degrees per frame so 4 frames loop seamlessly, 7x7 sparkle in gold-2 with outline ink; run it after `process.py`. Rarest colours are merged to stay at 24 per frame |
 | ali_faint | 6 @ 10, no loop | faint_a.take2 + faint_b.take1 | 7 | 1-5 | take 1 of faint_a had an arm cut off at the cell edge |
 | ali_celebrate | 6 @ 10, loop | celebrate_a.take1 + celebrate_b.take1 | 7 | 0,3,4,5 | |
 | ali_portrait | 1 frame, 32x32 | portrait.take1 | fit | n/a | `--fit contain --margin 0`, from the anchor face crop |
