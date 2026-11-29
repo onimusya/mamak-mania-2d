@@ -184,6 +184,13 @@ class Check8Outline(CheckCase):
         frames = [synth.frame(ring="wood-3", fill="wood-1") for _ in range(synth.FRAMES)]
         self.assertEqual(self.failed(self.sheet(frames)), set())
 
+    def test_seamless_tile_is_exempt_because_its_edges_are_seams(self):
+        frames = [synth.frame(ring="dough-1", fill="dough-3") for _ in range(synth.FRAMES)]
+        meta = synth.good_meta()
+        self.assertEqual(self.failed(self.sheet(frames, meta)), {8})
+        meta["tile"] = True
+        self.assertEqual(self.failed(self.sheet(frames, meta, name="ui_tile_test")), set())
+
     def test_ninety_percent_threshold(self):
         frames = synth.good_frames()
         # 56 edge pixels per frame; 7 light ones leave 87.5%, 4 leave 92.9%.

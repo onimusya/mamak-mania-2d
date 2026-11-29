@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Summarise assets/ledger.csv per task (rows, billed rows, zero-cost rows, exact total, by model).
-Usage: python scripts/assets/ledger-summary.py TASK_ID [--out summary.json]
+Usage: python scripts/assets/ledger-summary.py TASK_ID [--cap USD] [--out summary.json]
 """
 from __future__ import annotations
 import argparse
@@ -13,6 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 ap = argparse.ArgumentParser()
 ap.add_argument("task")
+ap.add_argument("--cap", default="20", help="the task cap in USD from DESIGN section 16 (default 20, task 04)")
 ap.add_argument("--out", type=Path)
 a = ap.parse_args()
 rows = [r for r in csv.DictReader((ROOT / "assets" / "ledger.csv").open(encoding="utf-8")) if r["task"] == a.task]
@@ -29,7 +30,7 @@ out = {
     "billedRows": sum(1 for r in rows if Decimal(r["est_cost_usd"]) > 0),
     "zeroCostRows": sum(1 for r in rows if Decimal(r["est_cost_usd"]) == 0),
     "totalUsd": str(total),
-    "capUsd": "20",
+    "capUsd": a.cap,
     "byModelUsd": {k: str(v) for k, v in sorted(by_model.items())},
 }
 text = json.dumps(out, indent=2)

@@ -1,0 +1,1259 @@
+{
+  "requirement": "text vs panel at least 4.5:1 (DESIGN section 14)",
+  "records": [
+    {
+      "context": "sheet background (night-2)",
+      "font": "tiny5",
+      "size": 8,
+      "text": "PANELS: 9-slice 20x20, 6 px corners (songket, steel, steel dark, marble, receipt)",
+      "textColour": "steel-1",
+      "textRgb": [
+        242,
+        245,
+        247
+      ],
+      "backgroundRgb": [
+        34,
+        43,
+        82
+      ],
+      "ratio": 12.49,
+      "exempt": false
+    },
+    {
+      "context": "panel songket (maroon-1)",
+      "font": "jersey10",
+      "size": 16,
+      "text": "SETTINGS",
+      "textColour": "gold-2",
+      "textRgb": [
+        255,
+        212,
+        71
+      ],
+      "backgroundRgb": [
+        140,
+        42,
+        60
+      ],
+      "ratio": 5.88,
+      "exempt": false
+    },
+    {
+      "context": "panel songket (maroon-1)",
+      "font": "jersey10",
+      "size": 24,
+      "text": "001250",
+      "textColour": "gold-1",
+      "textRgb": [
+        255,
+        243,
+        166
+      ],
+      "backgroundRgb": [
+        140,
+        42,
+        60
+      ],
+      "ratio": 7.41,
+      "exempt": false
+    },
+    {
+      "context": "panel songket (maroon-1)",
+      "font": "tiny5",
+      "size": 12,
+      "text": "Roti Canai x12",
+      "textColour": "gold-1",
+      "textRgb": [
+        255,
+        243,
+        166
+      ],
+      "backgroundRgb": [
+        140,
+        42,
+        60
+      ],
+      "ratio": 7.41,
+      "exempt": false
+    },
+    {
+      "context": "panel songket (maroon-1)",
+      "font": "tiny5",
+      "size": 8,
+      "text": "BEST 004800  LV 6",
+      "textColour": "gold-1",
+      "textRgb": [
+        255,
+        243,
+        166
+      ],
+      "backgroundRgb": [
+        140,
+        42,
+        60
+      ],
+      "ratio": 7.41,
+      "exempt": false
+    },
+    {
+      "context": "panel steel (steel-2)",
+      "font": "jersey10",
+      "size": 16,
+      "text": "SETTINGS",
+      "textColour": "text-dark",
+      "textRgb": [
+        59,
+        36,
+        22
+      ],
+      "backgroundRgb": [
+        197,
+        206,
+        214
+      ],
+      "ratio": 9.09,
+      "exempt": false
+    },
+    {
+      "context": "panel steel (steel-2)",
+      "font": "jersey10",
+      "size": 24,
+      "text": "001250",
+      "textColour": "text-dark",
+      "textRgb": [
+        59,
+        36,
+        22
+      ],
+      "backgroundRgb": [
+        197,
+        206,
+        214
+      ],
+      "ratio": 9.09,
+      "exempt": false
+    },
+    {
+      "context": "panel steel (steel-2)",
+      "font": "tiny5",
+      "size": 12,
+      "text": "Roti Canai x12",
+      "textColour": "text-dark",
+      "textRgb": [
+        59,
+        36,
+        22
+      ],
+      "backgroundRgb": [
+        197,
+        206,
+        214
+      ],
+      "ratio": 9.09,
+      "exempt": false
+    },
+    {
+      "context": "panel steel (steel-2)",
+      "font": "tiny5",
+      "size": 8,
+      "text": "BEST 004800  LV 6",
+      "textColour": "text-dark",
+      "textRgb": [
+        59,
+        36,
+        22
+      ],
+      "backgroundRgb": [
+        197,
+        206,
+        214
+      ],
+      "ratio": 9.09,
+      "exempt": false
+    },
+    {
+      "context": "panel steel dark (steel-4)",
+      "font": "jersey10",
+      "size": 16,
+      "text": "SETTINGS",
+      "textColour": "gold-1",
+      "textRgb": [
+        255,
+        243,
+        166
+      ],
+      "backgroundRgb": [
+        86,
+        97,
+        110
+      ],
+      "ratio": 5.59,
+      "exempt": false
+    },
+    {
+      "context": "panel steel dark (steel-4)",
+      "font": "jersey10",
+      "size": 24,
+      "text": "001250",
+      "textColour": "text-light",
+      "textRgb": [
+        255,
+        246,
+        224
+      ],
+      "backgroundRgb": [
+        86,
+        97,
+        110
+      ],
+      "ratio": 5.86,
+      "exempt": false
+    },
+    {
+      "context": "panel steel dark (steel-4)",
+      "font": "tiny5",
+      "size": 12,
+      "text": "Roti Canai x12",
+      "textColour": "text-light",
+      "textRgb": [
+        255,
+        246,
+        224
+      ],
+      "backgroundRgb": [
+        86,
+        97,
+        110
+      ],
+      "ratio": 5.86,
+      "exempt": false
+    },
+    {
+      "context": "panel steel dark (steel-4)",
+      "font": "tiny5",
+      "size": 8,
+      "text": "BEST 004800  LV 6",
+      "textColour": "text-light",
+      "textRgb": [
+        255,
+        246,
+        224
+      ],
+      "backgroundRgb": [
+        86,
+        97,
+        110
+      ],
+      "ratio": 5.86,
+      "exempt": false
+    },
+    {
+      "context": "panel marble (cream-1)",
+      "font": "jersey10",
+      "size": 16,
+      "text": "SETTINGS",
+      "textColour": "text-dark",
+      "textRgb": [
+        59,
+        36,
+        22
+      ],
+      "backgroundRgb": [
+        255,
+        241,
+        214
+      ],
+      "ratio": 12.97,
+      "exempt": false
+    },
+    {
+      "context": "panel marble (cream-1)",
+      "font": "jersey10",
+      "size": 24,
+      "text": "001250",
+      "textColour": "text-dark",
+      "textRgb": [
+        59,
+        36,
+        22
+      ],
+      "backgroundRgb": [
+        255,
+        241,
+        214
+      ],
+      "ratio": 12.97,
+      "exempt": false
+    },
+    {
+      "context": "panel marble (cream-1)",
+      "font": "tiny5",
+      "size": 12,
+      "text": "Roti Canai x12",
+      "textColour": "text-dark",
+      "textRgb": [
+        59,
+        36,
+        22
+      ],
+      "backgroundRgb": [
+        255,
+        241,
+        214
+      ],
+      "ratio": 12.97,
+      "exempt": false
+    },
+    {
+      "context": "panel marble (cream-1)",
+      "font": "tiny5",
+      "size": 8,
+      "text": "BEST 004800  LV 6",
+      "textColour": "text-dark",
+      "textRgb": [
+        59,
+        36,
+        22
+      ],
+      "backgroundRgb": [
+        255,
+        241,
+        214
+      ],
+      "ratio": 12.97,
+      "exempt": false
+    },
+    {
+      "context": "panel receipt (cream-1)",
+      "font": "tiny5",
+      "size": 8,
+      "text": "RESTORAN MAMAK 24 JAM",
+      "textColour": "text-dark",
+      "textRgb": [
+        59,
+        36,
+        22
+      ],
+      "backgroundRgb": [
+        255,
+        241,
+        214
+      ],
+      "ratio": 12.97,
+      "exempt": false
+    },
+    {
+      "context": "panel receipt (cream-1)",
+      "font": "jersey10",
+      "size": 12,
+      "text": "RESIT",
+      "textColour": "text-dark",
+      "textRgb": [
+        59,
+        36,
+        22
+      ],
+      "backgroundRgb": [
+        255,
+        241,
+        214
+      ],
+      "ratio": 12.97,
+      "exempt": false
+    },
+    {
+      "context": "panel receipt (cream-1)",
+      "font": "tiny5",
+      "size": 8,
+      "text": "ROTI CANAI      X12",
+      "textColour": "text-dark",
+      "textRgb": [
+        59,
+        36,
+        22
+      ],
+      "backgroundRgb": [
+        255,
+        241,
+        214
+      ],
+      "ratio": 12.97,
+      "exempt": false
+    },
+    {
+      "context": "panel receipt (cream-1)",
+      "font": "jersey10",
+      "size": 8,
+      "text": "JUMLAH",
+      "textColour": "text-dark",
+      "textRgb": [
+        59,
+        36,
+        22
+      ],
+      "backgroundRgb": [
+        255,
+        241,
+        214
+      ],
+      "ratio": 12.97,
+      "exempt": false
+    },
+    {
+      "context": "panel receipt (cream-1)",
+      "font": "jersey10",
+      "size": 12,
+      "text": "004800",
+      "textColour": "text-dark",
+      "textRgb": [
+        59,
+        36,
+        22
+      ],
+      "backgroundRgb": [
+        255,
+        241,
+        214
+      ],
+      "ratio": 12.97,
+      "exempt": false
+    },
+    {
+      "context": "sheet background (night-2)",
+      "font": "tiny5",
+      "size": 8,
+      "text": "BUTTONS: normal, hover, pressed, focused, disabled (9-slice, body 32x24 inside a 38x30 frame)",
+      "textColour": "steel-1",
+      "textRgb": [
+        242,
+        245,
+        247
+      ],
+      "backgroundRgb": [
+        34,
+        43,
+        82
+      ],
+      "ratio": 12.49,
+      "exempt": false
+    },
+    {
+      "context": "button primary normal",
+      "font": "jersey10",
+      "size": 12,
+      "text": "PLAY",
+      "textColour": "gold-1",
+      "textRgb": [
+        255,
+        243,
+        166
+      ],
+      "backgroundRgb": [
+        138,
+        36,
+        51
+      ],
+      "ratio": 7.82,
+      "exempt": false
+    },
+    {
+      "context": "button primary hover",
+      "font": "jersey10",
+      "size": 12,
+      "text": "PLAY",
+      "textColour": "gold-1",
+      "textRgb": [
+        255,
+        243,
+        166
+      ],
+      "backgroundRgb": [
+        138,
+        36,
+        51
+      ],
+      "ratio": 7.82,
+      "exempt": false
+    },
+    {
+      "context": "button primary pressed",
+      "font": "jersey10",
+      "size": 12,
+      "text": "PLAY",
+      "textColour": "gold-1",
+      "textRgb": [
+        255,
+        243,
+        166
+      ],
+      "backgroundRgb": [
+        94,
+        26,
+        42
+      ],
+      "ratio": 11.24,
+      "exempt": false
+    },
+    {
+      "context": "button primary focused",
+      "font": "jersey10",
+      "size": 12,
+      "text": "PLAY",
+      "textColour": "gold-1",
+      "textRgb": [
+        255,
+        243,
+        166
+      ],
+      "backgroundRgb": [
+        138,
+        36,
+        51
+      ],
+      "ratio": 7.82,
+      "exempt": false
+    },
+    {
+      "context": "button primary disabled",
+      "font": "jersey10",
+      "size": 12,
+      "text": "PLAY",
+      "textColour": "steel-2",
+      "textRgb": [
+        197,
+        206,
+        214
+      ],
+      "backgroundRgb": [
+        107,
+        65,
+        42
+      ],
+      "ratio": 5.46,
+      "exempt": true
+    },
+    {
+      "context": "button secondary normal",
+      "font": "jersey10",
+      "size": 12,
+      "text": "SETTINGS",
+      "textColour": "text-dark",
+      "textRgb": [
+        59,
+        36,
+        22
+      ],
+      "backgroundRgb": [
+        197,
+        206,
+        214
+      ],
+      "ratio": 9.09,
+      "exempt": false
+    },
+    {
+      "context": "button secondary hover",
+      "font": "jersey10",
+      "size": 12,
+      "text": "SETTINGS",
+      "textColour": "text-dark",
+      "textRgb": [
+        59,
+        36,
+        22
+      ],
+      "backgroundRgb": [
+        242,
+        245,
+        247
+      ],
+      "ratio": 13.23,
+      "exempt": false
+    },
+    {
+      "context": "button secondary pressed",
+      "font": "jersey10",
+      "size": 12,
+      "text": "SETTINGS",
+      "textColour": "text-dark",
+      "textRgb": [
+        59,
+        36,
+        22
+      ],
+      "backgroundRgb": [
+        140,
+        153,
+        166
+      ],
+      "ratio": 4.98,
+      "exempt": false
+    },
+    {
+      "context": "button secondary focused",
+      "font": "jersey10",
+      "size": 12,
+      "text": "SETTINGS",
+      "textColour": "text-dark",
+      "textRgb": [
+        59,
+        36,
+        22
+      ],
+      "backgroundRgb": [
+        197,
+        206,
+        214
+      ],
+      "ratio": 9.09,
+      "exempt": false
+    },
+    {
+      "context": "button secondary disabled",
+      "font": "jersey10",
+      "size": 12,
+      "text": "SETTINGS",
+      "textColour": "steel-4",
+      "textRgb": [
+        86,
+        97,
+        110
+      ],
+      "backgroundRgb": [
+        197,
+        206,
+        214
+      ],
+      "ratio": 3.96,
+      "exempt": true
+    },
+    {
+      "context": "button danger normal",
+      "font": "jersey10",
+      "size": 12,
+      "text": "RESET DATA",
+      "textColour": "gold-1",
+      "textRgb": [
+        255,
+        243,
+        166
+      ],
+      "backgroundRgb": [
+        94,
+        26,
+        42
+      ],
+      "ratio": 11.24,
+      "exempt": false
+    },
+    {
+      "context": "button danger hover",
+      "font": "jersey10",
+      "size": 12,
+      "text": "RESET DATA",
+      "textColour": "gold-1",
+      "textRgb": [
+        255,
+        243,
+        166
+      ],
+      "backgroundRgb": [
+        140,
+        42,
+        60
+      ],
+      "ratio": 7.41,
+      "exempt": false
+    },
+    {
+      "context": "button danger pressed",
+      "font": "jersey10",
+      "size": 12,
+      "text": "RESET DATA",
+      "textColour": "gold-1",
+      "textRgb": [
+        255,
+        243,
+        166
+      ],
+      "backgroundRgb": [
+        43,
+        27,
+        23
+      ],
+      "ratio": 14.64,
+      "exempt": false
+    },
+    {
+      "context": "button danger focused",
+      "font": "jersey10",
+      "size": 12,
+      "text": "RESET DATA",
+      "textColour": "gold-1",
+      "textRgb": [
+        255,
+        243,
+        166
+      ],
+      "backgroundRgb": [
+        94,
+        26,
+        42
+      ],
+      "ratio": 11.24,
+      "exempt": false
+    },
+    {
+      "context": "button danger disabled",
+      "font": "jersey10",
+      "size": 12,
+      "text": "RESET DATA",
+      "textColour": "steel-2",
+      "textRgb": [
+        197,
+        206,
+        214
+      ],
+      "backgroundRgb": [
+        58,
+        42,
+        42
+      ],
+      "ratio": 8.53,
+      "exempt": true
+    },
+    {
+      "context": "sheet background (night-2)",
+      "font": "tiny5",
+      "size": 8,
+      "text": "CONTROLS: toggle off/on, radio off/on, slider track + knob (settings screen)",
+      "textColour": "steel-1",
+      "textRgb": [
+        242,
+        245,
+        247
+      ],
+      "backgroundRgb": [
+        34,
+        43,
+        82
+      ],
+      "ratio": 12.49,
+      "exempt": false
+    },
+    {
+      "context": "marble panel (cream-1)",
+      "font": "jersey10",
+      "size": 12,
+      "text": "MUSIC",
+      "textColour": "text-dark",
+      "textRgb": [
+        59,
+        36,
+        22
+      ],
+      "backgroundRgb": [
+        255,
+        241,
+        214
+      ],
+      "ratio": 12.97,
+      "exempt": false
+    },
+    {
+      "context": "marble panel (cream-1)",
+      "font": "tiny5",
+      "size": 12,
+      "text": "70%",
+      "textColour": "text-dark",
+      "textRgb": [
+        59,
+        36,
+        22
+      ],
+      "backgroundRgb": [
+        255,
+        241,
+        214
+      ],
+      "ratio": 12.97,
+      "exempt": false
+    },
+    {
+      "context": "marble panel (cream-1)",
+      "font": "jersey10",
+      "size": 12,
+      "text": "SCREEN SHAKE",
+      "textColour": "text-dark",
+      "textRgb": [
+        59,
+        36,
+        22
+      ],
+      "backgroundRgb": [
+        255,
+        241,
+        214
+      ],
+      "ratio": 12.97,
+      "exempt": false
+    },
+    {
+      "context": "marble panel (cream-1)",
+      "font": "jersey10",
+      "size": 12,
+      "text": "BUTTON SIZE",
+      "textColour": "text-dark",
+      "textRgb": [
+        59,
+        36,
+        22
+      ],
+      "backgroundRgb": [
+        255,
+        241,
+        214
+      ],
+      "ratio": 12.97,
+      "exempt": false
+    },
+    {
+      "context": "marble panel (cream-1)",
+      "font": "tiny5",
+      "size": 12,
+      "text": "NORMAL",
+      "textColour": "text-dark",
+      "textRgb": [
+        59,
+        36,
+        22
+      ],
+      "backgroundRgb": [
+        255,
+        241,
+        214
+      ],
+      "ratio": 12.97,
+      "exempt": false
+    },
+    {
+      "context": "marble panel (cream-1)",
+      "font": "tiny5",
+      "size": 12,
+      "text": "LARGE",
+      "textColour": "text-dark",
+      "textRgb": [
+        59,
+        36,
+        22
+      ],
+      "backgroundRgb": [
+        255,
+        241,
+        214
+      ],
+      "ratio": 12.97,
+      "exempt": false
+    },
+    {
+      "context": "sheet background (night-2)",
+      "font": "tiny5",
+      "size": 8,
+      "text": "ICONS 16x16 (every frame; on steel and on night): heart, chef, meter, flame, pause, play, settings, music, sfx, voice, home, retry, trophy, crown, lock, star, arrows, jump, dive, close, check, dots",
+      "textColour": "steel-1",
+      "textRgb": [
+        242,
+        245,
+        247
+      ],
+      "backgroundRgb": [
+        34,
+        43,
+        82
+      ],
+      "ratio": 12.49,
+      "exempt": false
+    },
+    {
+      "context": "sheet background (night-2)",
+      "font": "tiny5",
+      "size": 8,
+      "text": "TOUCH BUTTONS (normal / pressed): left, right, jump 64, dive, pause 24; cursor 16 + 2x",
+      "textColour": "steel-1",
+      "textRgb": [
+        242,
+        245,
+        247
+      ],
+      "backgroundRgb": [
+        34,
+        43,
+        82
+      ],
+      "ratio": 12.49,
+      "exempt": false
+    },
+    {
+      "context": "sheet background (night-2)",
+      "font": "tiny5",
+      "size": 8,
+      "text": "CALLOUTS (display font, 2 px outline, one scheme per word)",
+      "textColour": "steel-1",
+      "textRgb": [
+        242,
+        245,
+        247
+      ],
+      "backgroundRgb": [
+        34,
+        43,
+        82
+      ],
+      "ratio": 12.49,
+      "exempt": false
+    },
+    {
+      "context": "sheet background (night-2)",
+      "font": "tiny5",
+      "size": 8,
+      "text": "LOGOS: large 320x120, small 120x40, wordmark 160x24",
+      "textColour": "steel-1",
+      "textRgb": [
+        242,
+        245,
+        247
+      ],
+      "backgroundRgb": [
+        34,
+        43,
+        82
+      ],
+      "ratio": 12.49,
+      "exempt": false
+    },
+    {
+      "context": "sheet background (night-2)",
+      "font": "tiny5",
+      "size": 8,
+      "text": "FONTS: Jersey 10 (display) and Tiny5 (body) at 8, 12, 16, 24 px, on night and on cream",
+      "textColour": "steel-1",
+      "textRgb": [
+        242,
+        245,
+        247
+      ],
+      "backgroundRgb": [
+        34,
+        43,
+        82
+      ],
+      "ratio": 12.49,
+      "exempt": false
+    },
+    {
+      "context": "font sample on night-1",
+      "font": "jersey10",
+      "size": 8,
+      "text": "8 MANTAP! Roti Canai RM1.50 001250",
+      "textColour": "text-light",
+      "textRgb": [
+        255,
+        246,
+        224
+      ],
+      "backgroundRgb": [
+        20,
+        26,
+        51
+      ],
+      "ratio": 15.92,
+      "exempt": false
+    },
+    {
+      "context": "font sample on night-1",
+      "font": "jersey10",
+      "size": 12,
+      "text": "12 MANTAP! Roti Canai RM1.50 001250",
+      "textColour": "text-light",
+      "textRgb": [
+        255,
+        246,
+        224
+      ],
+      "backgroundRgb": [
+        20,
+        26,
+        51
+      ],
+      "ratio": 15.92,
+      "exempt": false
+    },
+    {
+      "context": "font sample on night-1",
+      "font": "jersey10",
+      "size": 16,
+      "text": "16 MANTAP! Roti Canai RM1.50 001250",
+      "textColour": "text-light",
+      "textRgb": [
+        255,
+        246,
+        224
+      ],
+      "backgroundRgb": [
+        20,
+        26,
+        51
+      ],
+      "ratio": 15.92,
+      "exempt": false
+    },
+    {
+      "context": "font sample on night-1",
+      "font": "jersey10",
+      "size": 24,
+      "text": "24 MANTAP! Roti Canai RM1.50 001250",
+      "textColour": "text-light",
+      "textRgb": [
+        255,
+        246,
+        224
+      ],
+      "backgroundRgb": [
+        20,
+        26,
+        51
+      ],
+      "ratio": 15.92,
+      "exempt": false
+    },
+    {
+      "context": "font sample on night-1",
+      "font": "tiny5",
+      "size": 8,
+      "text": "8 MANTAP! Roti Canai RM1.50 001250",
+      "textColour": "text-light",
+      "textRgb": [
+        255,
+        246,
+        224
+      ],
+      "backgroundRgb": [
+        20,
+        26,
+        51
+      ],
+      "ratio": 15.92,
+      "exempt": false
+    },
+    {
+      "context": "font sample on night-1",
+      "font": "tiny5",
+      "size": 12,
+      "text": "12 MANTAP! Roti Canai RM1.50 001250",
+      "textColour": "text-light",
+      "textRgb": [
+        255,
+        246,
+        224
+      ],
+      "backgroundRgb": [
+        20,
+        26,
+        51
+      ],
+      "ratio": 15.92,
+      "exempt": false
+    },
+    {
+      "context": "font sample on night-1",
+      "font": "tiny5",
+      "size": 16,
+      "text": "16 MANTAP! Roti Canai RM1.50 001250",
+      "textColour": "text-light",
+      "textRgb": [
+        255,
+        246,
+        224
+      ],
+      "backgroundRgb": [
+        20,
+        26,
+        51
+      ],
+      "ratio": 15.92,
+      "exempt": false
+    },
+    {
+      "context": "font sample on night-1",
+      "font": "tiny5",
+      "size": 24,
+      "text": "24 MANTAP! Roti Canai RM1.50 001250",
+      "textColour": "text-light",
+      "textRgb": [
+        255,
+        246,
+        224
+      ],
+      "backgroundRgb": [
+        20,
+        26,
+        51
+      ],
+      "ratio": 15.92,
+      "exempt": false
+    },
+    {
+      "context": "font sample on cream-1",
+      "font": "jersey10",
+      "size": 8,
+      "text": "8 MANTAP! Roti Canai RM1.50 001250",
+      "textColour": "text-dark",
+      "textRgb": [
+        59,
+        36,
+        22
+      ],
+      "backgroundRgb": [
+        255,
+        241,
+        214
+      ],
+      "ratio": 12.97,
+      "exempt": false
+    },
+    {
+      "context": "font sample on cream-1",
+      "font": "jersey10",
+      "size": 12,
+      "text": "12 MANTAP! Roti Canai RM1.50 001250",
+      "textColour": "text-dark",
+      "textRgb": [
+        59,
+        36,
+        22
+      ],
+      "backgroundRgb": [
+        255,
+        241,
+        214
+      ],
+      "ratio": 12.97,
+      "exempt": false
+    },
+    {
+      "context": "font sample on cream-1",
+      "font": "jersey10",
+      "size": 16,
+      "text": "16 MANTAP! Roti Canai RM1.50 001250",
+      "textColour": "text-dark",
+      "textRgb": [
+        59,
+        36,
+        22
+      ],
+      "backgroundRgb": [
+        255,
+        241,
+        214
+      ],
+      "ratio": 12.97,
+      "exempt": false
+    },
+    {
+      "context": "font sample on cream-1",
+      "font": "jersey10",
+      "size": 24,
+      "text": "24 MANTAP! Roti Canai RM1.50 001250",
+      "textColour": "text-dark",
+      "textRgb": [
+        59,
+        36,
+        22
+      ],
+      "backgroundRgb": [
+        255,
+        241,
+        214
+      ],
+      "ratio": 12.97,
+      "exempt": false
+    },
+    {
+      "context": "font sample on cream-1",
+      "font": "tiny5",
+      "size": 8,
+      "text": "8 MANTAP! Roti Canai RM1.50 001250",
+      "textColour": "text-dark",
+      "textRgb": [
+        59,
+        36,
+        22
+      ],
+      "backgroundRgb": [
+        255,
+        241,
+        214
+      ],
+      "ratio": 12.97,
+      "exempt": false
+    },
+    {
+      "context": "font sample on cream-1",
+      "font": "tiny5",
+      "size": 12,
+      "text": "12 MANTAP! Roti Canai RM1.50 001250",
+      "textColour": "text-dark",
+      "textRgb": [
+        59,
+        36,
+        22
+      ],
+      "backgroundRgb": [
+        255,
+        241,
+        214
+      ],
+      "ratio": 12.97,
+      "exempt": false
+    },
+    {
+      "context": "font sample on cream-1",
+      "font": "tiny5",
+      "size": 16,
+      "text": "16 MANTAP! Roti Canai RM1.50 001250",
+      "textColour": "text-dark",
+      "textRgb": [
+        59,
+        36,
+        22
+      ],
+      "backgroundRgb": [
+        255,
+        241,
+        214
+      ],
+      "ratio": 12.97,
+      "exempt": false
+    },
+    {
+      "context": "font sample on cream-1",
+      "font": "tiny5",
+      "size": 24,
+      "text": "24 MANTAP! Roti Canai RM1.50 001250",
+      "textColour": "text-dark",
+      "textRgb": [
+        59,
+        36,
+        22
+      ],
+      "backgroundRgb": [
+        255,
+        241,
+        214
+      ],
+      "ratio": 12.97,
+      "exempt": false
+    }
+  ]
+}

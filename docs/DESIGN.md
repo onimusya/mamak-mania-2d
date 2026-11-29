@@ -260,13 +260,13 @@ Each item also has a 16x16 icon for the HUD and How to play.
 Panels open with a bounce: scale 0.95 -> 1.02 -> 1.0 over 150 ms (instant fade when reduced motion is on).
 
 ### 9.2 Buttons
-- Primary: red signboard (`red-2`) with gold display text and a dark outline, steel frame.
+- Primary: red signboard with gold display text and a dark outline, steel frame. The face is `red-3` with a `red-2` highlight band, because `gold-1` text on a `red-2` face measures 4.49:1 (task 11).
 - Secondary: steel. Danger (reset data): maroon.
 - States: normal; hover (lift 1 px, lighter); pressed (down 1 px, darker); focused (2 px gold ring, slow pulse); disabled (50% desaturated).
 - Minimum hit area: 48 CSS px on touch devices.
 
 ### 9.3 Typography
-- Two pixel fonts: a **display** font for titles, numbers and callouts, and a **body** font for UI text. Candidates (task 11 verifies the licence and commits the licence file): Pixelify Sans (OFL), Jersey 10 (OFL), Silkscreen (OFL), Tiny5 (OFL), monogram (CC0).
+- Two pixel fonts: a **display** font for titles, numbers and callouts, and a **body** font for UI text. Candidates were Pixelify Sans (OFL), Jersey 10 (OFL), Silkscreen (OFL), Tiny5 (OFL) and monogram (CC0). Chosen in task 11: **Jersey 10** (display) and **Tiny5** (body), both OFL 1.1 with licence files in `assets/fonts/source/`. Bitmap fonts for the four nominal sizes are in `assets/fonts/bitmap/`; each nominal size maps to the pixel size that renders clean (`assets/fonts/README.md`).
 - Sizes: 8, 12, 16, 24 logical px. Score digits use fixed-width figures.
 - Text always has a 1 px drop shadow (`ink-warm`) or a 1 px outline on busy backgrounds. Contrast at least 4.5:1 against its panel.
 
@@ -450,3 +450,4 @@ Rules: check the provider's current published price before each batch and log ev
   - Weaknesses the full set must fix: it is the darkest and grainiest of the three looks (about twice the single-pixel speckle); the desktop gameplay candidate drew no floor shadow under the items (the phone one did); the title's dark navy labels on slate secondary buttons are a weak spot; satay is the weakest item against the steel counter. No candidate showed a bomb, so hazard clarity in this style is still unproven.
   - Evidence: `progress/evidence/task-20261129-04/style-judging/`.
 - 2026-11-29: reference set review round 1 (task-20261129-04). R04 how-to-play is two pages: R04 is page 1 (controls, food points, bomb, page dots 1/2, Back and Next) and the new R04b is page 2 (perfect, combo, Boss Marah meter rule, lives, bombs, Prev and Back). The new R12b shows the Reset data confirmation (maroon dialog, Cancel focused by default) over the dimmed settings screen. R14 is redrawn over the dimmed results screen. The reference set is now 35 images (R04b and R12b, each desktop and phone, added).
+- 2026-11-29: UI kit, fonts, logos and touch controls built (task-20261129-11). Fonts: Jersey 10 (display) and Tiny5 (body). Primary button face is ed-3, not ed-2, to reach 4.5:1 with gold text. Adds a dark steel panel (ui_panel_steel_dark) for light text on HUD chips, tileable trims (songket lattice, receipt teeth, dashes, marble) beside the 9-slice panels, and the wordmark one-line logo. Sheet JSON may carry 	ile: true; check skips the outline check for tiles.

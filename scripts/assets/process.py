@@ -67,6 +67,7 @@ def build_parser() -> argparse.ArgumentParser:
     ap.add_argument("--squash", type=parse_ints, default=[], help="comma list of frame indices allowed to change height (squashFrames)")
     ap.add_argument("--key", default="auto", help="background key: auto (border colour), magenta, #RRGGBB, R,G,B (default auto)")
     ap.add_argument("--key-tol", type=float, default=0.12, help="OKLab distance counted as background (default 0.12)")
+    ap.add_argument("--key-enclosed", type=int, default=0, metavar="PX", help="also clear key-coloured pockets of at most PX source pixels that do not touch the border, for gaps between letters (default 0 = off)")
     ap.add_argument("--margin", type=int, default=1, help="transparent margin above and below the content in px (default 1)")
     ap.add_argument("--margin-x", type=int, help="left and right margin in px (default 0 for characters, else --margin)")
     ap.add_argument("--content-size", type=parse_size, help="box the content must fit in, WxH (e.g. 48x56 so Ali's tray top sits near y = 8)")
@@ -113,7 +114,7 @@ def main(argv: list[str] | None = None) -> int:
         ap.error(f"output exists (use --overwrite to replace): {', '.join(existing)}")
     opts = Options(
         name=args.name, kind=kind, frame_size=args.frame_size, frames=args.frames, fps=args.fps, loop=args.loop,
-        key=args.key, key_tol=args.key_tol, margin=args.margin, margin_x=args.margin_x, content_size=args.content_size, fit=args.fit, align=args.align, scale=args.scale,
+        key=args.key, key_tol=args.key_tol, key_enclosed=args.key_enclosed, margin=args.margin, margin_x=args.margin_x, content_size=args.content_size, fit=args.fit, align=args.align, scale=args.scale,
         outline=not args.no_outline, ground=args.ground, normalize_height=args.normalize_height,
         squash=args.squash, max_colours=args.max_colours,
     )

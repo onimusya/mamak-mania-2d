@@ -1,0 +1,33 @@
+{
+  "frameWidth": 38,
+  "frameHeight": 30,
+  "frames": 5,
+  "fps": 1,
+  "loop": false,
+  "anchor": {
+    "x": 19.0,
+    "y": 15.0
+  },
+  "squashFrames": [],
+  "nineSlice": {
+    "left": 9,
+    "right": 9,
+    "top": 9,
+    "bottom": 9
+  },
+  "states": [
+    "normal",
+    "hover",
+    "pressed",
+    "focused",
+    "disabled"
+  ],
+  "body": {
+    "x": 3,
+    "y": 3,
+    "w": 32,
+    "h": 24
+  },
+  "textColour": "gold-1",
+  "textNote": "danger: gold-1 on maroon"
+}

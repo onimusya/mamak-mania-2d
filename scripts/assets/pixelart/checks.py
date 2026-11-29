@@ -209,6 +209,8 @@ def check_colour_count(s: Sheet) -> CheckResult:
 def check_outline(s: Sheet) -> CheckResult:
     if s.kind not in OUTLINE_KINDS:
         return CheckResult(8, NA)
+    if s.meta is not None and s.meta.get("tile") is True:
+        return CheckResult(8, NA)  # seamless tile or trim: its edges are seams, not a silhouette
     shares, problems = [], []
     for i, f in enumerate(s.frames()):
         opaque = f[..., 3] > 0

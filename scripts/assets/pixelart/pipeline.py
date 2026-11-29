@@ -46,6 +46,7 @@ class Options:
     loop: bool = True
     key: str = "auto"  # background key colour: auto, none, magenta, #RRGGBB
     key_tol: float = 0.12
+    key_enclosed: int = 0  # also clear key-coloured pockets of at most this many px that do not touch the border (gaps between letters)
     margin: int = 1  # transparent margin kept above and below the content (px)
     margin_x: int | None = None  # left and right margin; default 0 for characters (wide strides), else `margin`
     content_size: tuple[int, int] | None = None  # box the content must fit in, e.g. 48x56 for Ali (tray top near y = 8)
@@ -222,8 +223,8 @@ def process_image(rgb: np.ndarray, opts: Options, palette: Palette | None = None
     return _process_sprites(rgb, opts, palette, started)
 
 
-def _native(rgb: np.ndarray, key: str, key_tol: float, report: dict):
-    opaque, key_colour = bg.source_opacity(rgb, key, key_tol)
+def _native(rgb: np.ndarray, key: str, key_tol: float, report: dict, enclosed: int = 0):
+    opaque, key_colour = bg.source_opacity(rgb, key, key_tol, enclosed)
     report["key"] = list(key_colour) if key_colour else None
     report["sourceOpaqueShare"] = round(float(opaque.mean()), 4)
     if not opaque.any():
@@ -242,7 +243,7 @@ def _process_sprites(rgb: np.ndarray, opts: Options, palette: Palette, started: 
     report: dict = {"name": opts.name, "kind": opts.kind, "warnings": []}
     if opts.key == "none":
         raise PipelineError("sprites need a background key (auto, magenta, #RRGGBB); use kind background for opaque art")
-    native, nopaque = _native(rgb, opts.key, opts.key_tol, report)
+    native, nopaque = _native(rgb, opts.key, opts.key_tol, report, opts.key_enclosed)
     nidx = palette.nearest(native).astype(np.int16)
     nidx[~nopaque] = -1
     chroma = np.hypot(palette.lab[:, 1], palette.lab[:, 2])

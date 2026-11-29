@@ -7,8 +7,8 @@ Source of truth for all art and audio. Specs, folder layout, naming, sheet forma
 | `reference/` | Reference screens R01-R16 (true logical size + @3x previews) and the contact sheet |
 | `sprites/` | Character, item and VFX sheets with JSON; `_preview/` animated GIFs for critics |
 | `backgrounds/` | Layered backgrounds for the Mamak interior, title exterior and Pasar Malam street |
-| `ui/` | Panels, buttons, icons, logo, cursor, callouts, touch buttons |
-| `fonts/` | Pixel fonts with their licence files, generated bitmap fonts |
+| `ui/` | Panels, buttons, icons, logo, cursor, callouts, touch buttons (README inside: file table, how to assemble, measured text contrast) |
+| `fonts/` | Jersey 10 and Tiny5 with their OFL files (`source/`), Phaser bitmap fonts at 8, 12, 16, 24 px (`bitmap/`), `fonts.json` |
 | `audio/` | Music, SFX and voices with a README of sources, voices and loudness |
 | `prompts/` | One JSON per generated asset: provider, model, prompt, parameters, seed, date, cost |
 | `ledger.csv` | Every generation call with its estimated cost. Total must stay at or below $100 (audio included) |
@@ -42,6 +42,7 @@ The kind comes from the name (`item_`, `hazard_`, `vfx_`, `icon_`, `ui_`, `logo_
 | `--scale S` | Fixed native pixels per output pixel instead of fit-to-box |
 | `--fit exact` | Fill the frame (9-slice panels) instead of keeping the aspect |
 | `--key` | `auto` (border colour), `magenta`, `#RRGGBB`, `R,G,B` |
+| `--key-enclosed PX` | Also clear key-coloured pockets of at most PX source pixels that do not touch the border (gaps between letters). Bigger key-like areas stay, so a pink badge survives |
 | `--normalize-height true/false` | Level silhouette heights across frames (on for ground characters; changes of more than 15% are refused and reported) |
 | `--ground true/false` | Writes `ground` into the JSON: check 4 applies. Default: characters except `jump_up`, `fall`, `dive`, `faint`, `celebrate` |
 | `--no-outline`, `--max-colours N` | Skip the outline pass; override the per-frame colour limit |
@@ -71,6 +72,7 @@ Prints one line per check with problems indented under it, exits 1 if any sheet 
 | 8 | Outline | character, item, hazard, icon, ui | at least 90% of silhouette edge pixels are `ink-warm`, `ink-cool`, `shadow`, or not lighter than the darkest opaque pixel within 5x5 plus 0.04 OKLab lightness and below L 0.55 |
 | 9 | Reference | `*.desktop/.phone/.portrait.png` | size equals the logical size (640x360, 794x360, 195x332, or `--logical WxH`) and the image is not a whole-number block enlargement (grid check at scale 1) |
 
+Sheet JSON with `"tile": true` (seamless tiles and trims) makes check 8 n/a, because the edges of a tile are seams, not a silhouette.
 A sheet that passes still needs a critic verdict from its animated preview.
 
 ### 4. Preview

@@ -1,0 +1,52 @@
+{
+  "ok": true,
+  "input": "C:\\Projects\\Web\\mamak-mania-2d\\.worktrees\\task-20261129-11\\assets\\_raw\\task-20261129-11-prep\\logo_small_prep.png",
+  "png": "C:\\Projects\\Web\\mamak-mania-2d\\.worktrees\\task-20261129-11\\assets\\ui\\logo_small.png",
+  "json": "C:\\Projects\\Web\\mamak-mania-2d\\.worktrees\\task-20261129-11\\assets\\ui\\logo_small.json",
+  "name": "logo_small",
+  "kind": "logo",
+  "warnings": [],
+  "key": [
+    255,
+    0,
+    255
+  ],
+  "sourceOpaqueShare": 0.4828,
+  "grid": {
+    "x": null,
+    "y": null
+  },
+  "nativeSize": [
+    1536,
+    1024
+  ],
+  "cuts": [
+    0,
+    1536
+  ],
+  "contentNative": [
+    [
+      1488,
+      604
+    ]
+  ],
+  "nativePerTargetPixel": 15.1,
+  "frames": [
+    {
+      "contentTarget": [
+        99,
+        40
+      ],
+      "nativePerPixel": [
+        15.03,
+        15.1
+      ],
+      "colours": 32
+    }
+  ],
+  "strayPixelsRemoved": 0,
+  "outlinePixelsSet": 349,
+  "coloursMerged": 9,
+  "align": "centre",
+  "seconds": 1.35
+}

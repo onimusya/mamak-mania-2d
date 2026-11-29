@@ -1,0 +1,18 @@
+{
+    "id":  "logo_wordmark",
+    "task":  "task-20261129-11",
+    "purpose":  "one-line MAMAK MANIA wordmark for the loading screen and HUD corners",
+    "kind":  "logo",
+    "logical_size":  "160x24",
+    "provider":  "openai",
+    "model":  "gpt-image-2",
+    "parameters":  {
+                       "size":  "1536x512",
+                       "n":  1,
+                       "quality":  "high"
+                   },
+    "seed":  null,
+    "cli":  "media-gen image generate --provider openai --model gpt-image-2 --size 1536x512 --quality high --prompt \u003cprompt\u003e --output assets/_raw/task-20261129-11/logo_small_take1.png --json",
+    "prompt":  "A compact game title logo for a small HUD, centred, filling about 90% of the image width. ONE single line of very chunky, fat, rounded block capital letters spelling exactly MAMAK MANIA (two words, a clear gap between them). The letters look like golden flaky roti canai dough: layered golden-yellow dough with diagonal flaky streaks, light cream highlights on the top-left edges, a darker caramel-brown shade on the bottom-right edges, and a thick dark brown outline. At the far left and far right ends, one small green pandan leaf spray each. No steam, no badge, no other decoration. Spell the words exactly: MAMAK MANIA. No other text. Flat front view. The background is one perfectly flat solid magenta (#FF00FF) colour with nothing else on it: no ground line, no shadow, no gradient, no border. No watermark, no signature.\nArt style: polished, cosy indie-game pixel art with a distinct Malaysian identity, in the style of a modern 16-bit-era farming sim. The picture is a small game graphic enlarged with nearest-neighbour scaling, so every art pixel is a crisp square block of the same size. No anti-aliasing, no blur, no smooth gradients, no film grain or noise texture, no painterly texture, no 3D rendering, no photorealism. Warm saturated colours; 1-pixel outlines in dark brown, never pure black; 3 to 4 shading tones per material with light from the top-left; chunky rounded shapes. Clean flat areas stay clean (no speckle).",
+    "date":  "2026-11-29"
+}

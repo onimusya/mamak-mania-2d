@@ -1,0 +1,13 @@
+{
+  "frameWidth": 150,
+  "frameHeight": 28,
+  "frames": 1,
+  "fps": 1,
+  "loop": false,
+  "anchor": {
+    "x": 75.0,
+    "y": 14.0
+  },
+  "squashFrames": [],
+  "callout": true
+}

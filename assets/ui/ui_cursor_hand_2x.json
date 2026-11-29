@@ -1,0 +1,21 @@
+{
+  "frameWidth": 32,
+  "frameHeight": 32,
+  "frames": 2,
+  "fps": 1,
+  "loop": false,
+  "anchor": {
+    "x": 10,
+    "y": 0
+  },
+  "squashFrames": [],
+  "states": [
+    "normal",
+    "pressed"
+  ],
+  "hotspot": {
+    "x": 10,
+    "y": 0
+  },
+  "note": "each art pixel doubled, for CSS cursor: url(...) 10 0"
+}

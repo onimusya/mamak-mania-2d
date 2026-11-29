@@ -1,0 +1,24 @@
+{
+  "frameWidth": 20,
+  "frameHeight": 20,
+  "frames": 1,
+  "fps": 1,
+  "loop": false,
+  "anchor": {
+    "x": 10.0,
+    "y": 10.0
+  },
+  "squashFrames": [],
+  "nineSlice": {
+    "left": 6,
+    "right": 6,
+    "top": 6,
+    "bottom": 6
+  },
+  "face": "steel-2",
+  "textColours": [
+    "text-dark",
+    "ink-warm",
+    "ink-cool"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "frameWidth": 4,
+  "frameHeight": 1,
+  "frames": 1,
+  "fps": 1,
+  "loop": false,
+  "anchor": {
+    "x": 2.0,
+    "y": 0.5
+  },
+  "squashFrames": [],
+  "tile": true,
+  "note": "dashed separator, tile horizontally"
+}

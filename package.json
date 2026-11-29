@@ -20,6 +20,9 @@
     "assets:process": "python scripts/assets/process.py",
     "assets:check": "python scripts/assets/check.py",
     "assets:preview": "python scripts/assets/preview.py",
+    "assets:ui": "python scripts/assets/uikit/build_ui.py",
+    "assets:fonts": "python scripts/assets/fonts/make_bitmap_fonts.py",
+    "assets:kit": "python scripts/assets/uikit/kit_sheet.py",
     "test:assets": "python -m unittest discover -s tests/assets -p \"test_*.py\""
   },
   "dependencies": {

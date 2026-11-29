@@ -1,0 +1,14 @@
+{
+  "frameWidth": 8,
+  "frameHeight": 5,
+  "frames": 1,
+  "fps": 1,
+  "loop": false,
+  "anchor": {
+    "x": 4.0,
+    "y": 2.5
+  },
+  "squashFrames": [],
+  "tile": true,
+  "note": "tile horizontally along the inside of ui_panel_songket (y = 6)"
+}

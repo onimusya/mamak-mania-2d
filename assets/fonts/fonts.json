@@ -1,0 +1,153 @@
+{
+  "format": "BMFont XML (Phaser: this.load.bitmapFont(key, png, xml)); white glyphs, binary alpha, tint at runtime",
+  "fonts": {
+    "jersey10": {
+      "role": "display",
+      "face": "Jersey 10",
+      "licence": "SIL OFL 1.1",
+      "licenceFile": "assets/fonts/source/jersey10/OFL.txt",
+      "copyright": "Copyright 2023 The Soft Type Project Authors",
+      "source": "https://github.com/google/fonts/tree/main/ofl/jersey10 (upstream https://github.com/scfried/soft-type-jersey)",
+      "sizes": {
+        "8": {
+          "id": "jersey10-8",
+          "nominalSize": 8,
+          "ppem": 14,
+          "lineHeight": 16,
+          "base": 12,
+          "capHeight": 8,
+          "digitAdvance": 6,
+          "glyphs": 101,
+          "atlas": [
+            128,
+            64
+          ],
+          "png": "bitmap/jersey10-8.png",
+          "xml": "bitmap/jersey10-8.xml"
+        },
+        "12": {
+          "id": "jersey10-12",
+          "nominalSize": 12,
+          "ppem": 18.667,
+          "lineHeight": 20,
+          "base": 15,
+          "capHeight": 10,
+          "digitAdvance": 8,
+          "glyphs": 101,
+          "atlas": [
+            128,
+            128
+          ],
+          "png": "bitmap/jersey10-12.png",
+          "xml": "bitmap/jersey10-12.xml"
+        },
+        "16": {
+          "id": "jersey10-16",
+          "nominalSize": 16,
+          "ppem": 28,
+          "lineHeight": 31,
+          "base": 23,
+          "capHeight": 15,
+          "digitAdvance": 12,
+          "glyphs": 101,
+          "atlas": [
+            256,
+            128
+          ],
+          "png": "bitmap/jersey10-16.png",
+          "xml": "bitmap/jersey10-16.xml"
+        },
+        "24": {
+          "id": "jersey10-24",
+          "nominalSize": 24,
+          "ppem": 37.333,
+          "lineHeight": 40,
+          "base": 30,
+          "capHeight": 20,
+          "digitAdvance": 16,
+          "glyphs": 101,
+          "atlas": [
+            256,
+            256
+          ],
+          "png": "bitmap/jersey10-24.png",
+          "xml": "bitmap/jersey10-24.xml"
+        }
+      }
+    },
+    "tiny5": {
+      "role": "body",
+      "face": "Tiny5",
+      "licence": "SIL OFL 1.1",
+      "licenceFile": "assets/fonts/source/tiny5/OFL.txt",
+      "copyright": "Copyright 2022-2024 The Tiny5 Project Authors",
+      "source": "https://github.com/google/fonts/tree/main/ofl/tiny5 (upstream https://github.com/Gissio/font_tiny5)",
+      "sizes": {
+        "8": {
+          "id": "tiny5-8",
+          "nominalSize": 8,
+          "ppem": 8,
+          "lineHeight": 9,
+          "base": 7,
+          "capHeight": 5,
+          "digitAdvance": 4,
+          "glyphs": 101,
+          "atlas": [
+            128,
+            32
+          ],
+          "png": "bitmap/tiny5-8.png",
+          "xml": "bitmap/tiny5-8.xml"
+        },
+        "12": {
+          "id": "tiny5-12",
+          "nominalSize": 12,
+          "ppem": 14,
+          "lineHeight": 17,
+          "base": 13,
+          "capHeight": 9,
+          "digitAdvance": 7,
+          "glyphs": 101,
+          "atlas": [
+            128,
+            64
+          ],
+          "png": "bitmap/tiny5-12.png",
+          "xml": "bitmap/tiny5-12.xml"
+        },
+        "16": {
+          "id": "tiny5-16",
+          "nominalSize": 16,
+          "ppem": 16,
+          "lineHeight": 18,
+          "base": 14,
+          "capHeight": 10,
+          "digitAdvance": 8,
+          "glyphs": 101,
+          "atlas": [
+            256,
+            64
+          ],
+          "png": "bitmap/tiny5-16.png",
+          "xml": "bitmap/tiny5-16.xml"
+        },
+        "24": {
+          "id": "tiny5-24",
+          "nominalSize": 24,
+          "ppem": 24,
+          "lineHeight": 27,
+          "base": 21,
+          "capHeight": 15,
+          "digitAdvance": 12,
+          "glyphs": 101,
+          "atlas": [
+            256,
+            128
+          ],
+          "png": "bitmap/tiny5-24.png",
+          "xml": "bitmap/tiny5-24.xml"
+        }
+      }
+    }
+  }
+}

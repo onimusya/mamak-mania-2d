@@ -1,0 +1,14 @@
+{
+  "frameWidth": 32,
+  "frameHeight": 32,
+  "frames": 1,
+  "fps": 1,
+  "loop": false,
+  "anchor": {
+    "x": 16.0,
+    "y": 16.0
+  },
+  "squashFrames": [],
+  "tile": true,
+  "note": "seamless marble veins for the marble panel interior"
+}

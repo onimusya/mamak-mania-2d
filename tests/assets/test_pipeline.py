@@ -82,6 +82,16 @@ class BackgroundRemoval(unittest.TestCase):
         self.assertFalse(mask[6, 6])
         self.assertFalse(mask[8, 8])
 
+    def test_small_enclosed_pockets_are_removed_on_request_but_big_ones_stay(self):
+        rgb = np.full((40, 40, 3), MAGENTA, dtype=np.uint8)
+        rgb[4:36, 4:36] = (200, 120, 40)
+        rgb[8:10, 8:10] = MAGENTA  # 4 px pocket: a gap between letters
+        rgb[16:30, 16:30] = MAGENTA  # 196 px pocket: a pink badge fill
+        mask = bg.background_mask(rgb, (255, 0, 255), enclosed=50)
+        self.assertTrue(mask[8, 8])
+        self.assertFalse(mask[20, 20])
+        self.assertFalse(bg.background_mask(rgb, (255, 0, 255))[8, 8])
+
     def test_auto_key_uses_the_border_colour(self):
         rgb = np.full((10, 10, 3), (0, 255, 0), dtype=np.uint8)
         rgb[3:7, 3:7] = (10, 10, 10)
