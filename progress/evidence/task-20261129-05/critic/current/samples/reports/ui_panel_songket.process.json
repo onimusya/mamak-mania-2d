@@ -1,0 +1,61 @@
+{
+  "ok": true,
+  "input": "c:\\Projects\\Web\\mamak-mania-2d\\assets\\_raw\\task-20261129-05\\sample-ui-panel.png",
+  "png": "progress\\evidence\\task-20261129-05\\critic\\current\\samples\\ui\\ui_panel_songket.png",
+  "json": "progress\\evidence\\task-20261129-05\\critic\\current\\samples\\ui\\ui_panel_songket.json",
+  "name": "ui_panel_songket",
+  "kind": "ui",
+  "warnings": [],
+  "key": [
+    255,
+    0,
+    255
+  ],
+  "sourceOpaqueShare": 0.5969,
+  "grid": {
+    "x": {
+      "scale": 5.043,
+      "offset": 0.247,
+      "coherence": 0.501,
+      "edges": 685
+    },
+    "y": {
+      "scale": 4.981,
+      "offset": 0.93,
+      "coherence": 0.719,
+      "edges": 472
+    }
+  },
+  "nativeSize": [
+    204,
+    207
+  ],
+  "cuts": [
+    0,
+    204
+  ],
+  "contentNative": [
+    [
+      187,
+      133
+    ]
+  ],
+  "frames": [
+    {
+      "contentTarget": [
+        96,
+        64
+      ],
+      "nativePerPixel": [
+        1.948,
+        2.078
+      ],
+      "colours": 23
+    }
+  ],
+  "strayPixelsRemoved": 0,
+  "outlinePixelsSet": 5,
+  "coloursMerged": 0,
+  "align": "centre",
+  "seconds": 0.73
+}

@@ -1,0 +1,13 @@
+﻿python : ...................................................
+At line:1 char:1
++ python -m unittest discover -s tests/assets -p "test_*.py" 2>&1 | Out ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (.................................:String 
+   ) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+----------------------------------------------------------------------
+Ran 51 tests in 10.925s
+
+OK
+

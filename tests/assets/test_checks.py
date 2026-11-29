@@ -93,6 +93,15 @@ class Check3Size(CheckCase):
         self.assertIn(3, self.failed(self.sheet(meta=meta)))
 
 
+    def test_non_finite_numbers_in_the_json_are_caught(self):
+        # json.loads accepts the non-standard NaN and Infinity tokens; preview cannot render such a sheet.
+        for key, value in (("fps", float("nan")), ("fps", float("inf")), ("anchor", {"x": float("nan"), "y": 1})):
+            with self.subTest(key=key, value=value):
+                meta = synth.good_meta()
+                meta[key] = value
+                self.assertBreaksOnly(self.sheet(meta=meta), 3)
+
+
 class Check4Baseline(CheckCase):
     def test_feet_on_a_different_row_are_caught(self):
         frames = synth.good_frames()

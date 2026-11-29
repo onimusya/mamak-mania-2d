@@ -1,0 +1,71 @@
+{
+  "1": {
+    "exit": 1,
+    "failed": [
+      1
+    ],
+    "stdout": "FAIL  progress\\evidence\\task-20261129-05\\critic\\current\\own-synthetic\\characters\\case1.png  (character)\n  [FAIL] 1. alpha is binary (0 or 255)\n         - 1 pixels have alpha other than 0 or 255 (e.g. [128])\n  [ok  ] 2. every opaque colour is in the master palette\n  [ok  ] 3. image size equals frame size x frame count\n  [ok  ] 4. ground animations keep the feet baseline on one row\n  [ok  ] 5. silhouette height varies at most 2 px between frames (squash frames excepted)\n  [ok  ] 6. no stray single pixels (sparkle VFX excepted)\n  [ok  ] 7. colour count per frame within the limit\n  [ok  ] 8. at least 90% of silhouette edge pixels use an outline or darkest-shade colour\n  [n/a ] 9. reference screens are true pixel art at their logical size (grid check at scale 1)\n0/1 sheets passed\n"
+  },
+  "2": {
+    "exit": 1,
+    "failed": [
+      2
+    ],
+    "stdout": "FAIL  progress\\evidence\\task-20261129-05\\critic\\current\\own-synthetic\\characters\\case2.png  (character)\n  [ok  ] 1. alpha is binary (0 or 255)\n  [FAIL] 2. every opaque colour is in the master palette\n         - 1 colours outside the master palette, e.g. #010203 x1\n  [ok  ] 3. image size equals frame size x frame count\n  [ok  ] 4. ground animations keep the feet baseline on one row\n  [ok  ] 5. silhouette height varies at most 2 px between frames (squash frames excepted)\n  [ok  ] 6. no stray single pixels (sparkle VFX excepted)\n  [ok  ] 7. colour count per frame within the limit\n  [ok  ] 8. at least 90% of silhouette edge pixels use an outline or darkest-shade colour\n  [n/a ] 9. reference screens are true pixel art at their logical size (grid check at scale 1)\n0/1 sheets passed\n"
+  },
+  "3": {
+    "exit": 1,
+    "failed": [
+      3
+    ],
+    "stdout": "FAIL  progress\\evidence\\task-20261129-05\\critic\\current\\own-synthetic\\characters\\case3.png  (character)\n  [ok  ] 1. alpha is binary (0 or 255)\n  [ok  ] 2. every opaque colour is in the master palette\n  [FAIL] 3. image size equals frame size x frame count\n         - image is 48x24; JSON says 24x23 x 2 frames = 48x23\n  [ok  ] 4. ground animations keep the feet baseline on one row\n  [ok  ] 5. silhouette height varies at most 2 px between frames (squash frames excepted)\n  [ok  ] 6. no stray single pixels (sparkle VFX excepted)\n  [ok  ] 7. colour count per frame within the limit\n  [ok  ] 8. at least 90% of silhouette edge pixels use an outline or darkest-shade colour\n  [n/a ] 9. reference screens are true pixel art at their logical size (grid check at scale 1)\n0/1 sheets passed\n"
+  },
+  "4": {
+    "exit": 1,
+    "failed": [
+      4
+    ],
+    "stdout": "FAIL  progress\\evidence\\task-20261129-05\\critic\\current\\own-synthetic\\characters\\case4.png  (character)\n  [ok  ] 1. alpha is binary (0 or 255)\n  [ok  ] 2. every opaque colour is in the master palette\n  [ok  ] 3. image size equals frame size x frame count\n  [FAIL] 4. ground animations keep the feet baseline on one row\n         - feet baseline differs: bottom rows per frame [20, 19]\n  [ok  ] 5. silhouette height varies at most 2 px between frames (squash frames excepted)\n  [ok  ] 6. no stray single pixels (sparkle VFX excepted)\n  [ok  ] 7. colour count per frame within the limit\n  [ok  ] 8. at least 90% of silhouette edge pixels use an outline or darkest-shade colour\n  [n/a ] 9. reference screens are true pixel art at their logical size (grid check at scale 1)\n0/1 sheets passed\n"
+  },
+  "5": {
+    "exit": 1,
+    "failed": [
+      5
+    ],
+    "stdout": "FAIL  progress\\evidence\\task-20261129-05\\critic\\current\\own-synthetic\\characters\\case5.png  (character)\n  [ok  ] 1. alpha is binary (0 or 255)\n  [ok  ] 2. every opaque colour is in the master palette\n  [ok  ] 3. image size equals frame size x frame count\n  [ok  ] 4. ground animations keep the feet baseline on one row\n  [FAIL] 5. silhouette height varies at most 2 px between frames (squash frames excepted)\n         - silhouette heights [18, 21] differ by 3 px (limit 2, squash frames [] excepted)\n  [ok  ] 6. no stray single pixels (sparkle VFX excepted)\n  [ok  ] 7. colour count per frame within the limit\n  [ok  ] 8. at least 90% of silhouette edge pixels use an outline or darkest-shade colour\n  [n/a ] 9. reference screens are true pixel art at their logical size (grid check at scale 1)\n0/1 sheets passed\n"
+  },
+  "6": {
+    "exit": 1,
+    "failed": [
+      5,
+      6
+    ],
+    "stdout": "FAIL  progress\\evidence\\task-20261129-05\\critic\\current\\own-synthetic\\characters\\case6.png  (character)\n  [ok  ] 1. alpha is binary (0 or 255)\n  [ok  ] 2. every opaque colour is in the master palette\n  [ok  ] 3. image size equals frame size x frame count\n  [ok  ] 4. ground animations keep the feet baseline on one row\n  [FAIL] 5. silhouette height varies at most 2 px between frames (squash frames excepted)\n         - silhouette heights [21, 18] differ by 3 px (limit 2, squash frames [] excepted)\n  [FAIL] 6. no stray single pixels (sparkle VFX excepted)\n         - 1 single-pixel islands: frame 0 at (0,0)\n  [ok  ] 7. colour count per frame within the limit\n  [ok  ] 8. at least 90% of silhouette edge pixels use an outline or darkest-shade colour\n  [n/a ] 9. reference screens are true pixel art at their logical size (grid check at scale 1)\n0/1 sheets passed\n"
+  },
+  "7": {
+    "exit": 1,
+    "failed": [
+      7
+    ],
+    "stdout": "FAIL  progress\\evidence\\task-20261129-05\\critic\\current\\own-synthetic\\characters\\case7.png  (character)\n  [ok  ] 1. alpha is binary (0 or 255)\n  [ok  ] 2. every opaque colour is in the master palette\n  [ok  ] 3. image size equals frame size x frame count\n  [ok  ] 4. ground animations keep the feet baseline on one row\n  [ok  ] 5. silhouette height varies at most 2 px between frames (squash frames excepted)\n  [ok  ] 6. no stray single pixels (sparkle VFX excepted)\n  [FAIL] 7. colour count per frame within the limit\n         - over the 24-colour limit for character: frame 0: 26\n  [ok  ] 8. at least 90% of silhouette edge pixels use an outline or darkest-shade colour\n  [n/a ] 9. reference screens are true pixel art at their logical size (grid check at scale 1)\n0/1 sheets passed\n"
+  },
+  "8": {
+    "exit": 1,
+    "failed": [
+      8
+    ],
+    "stdout": "FAIL  progress\\evidence\\task-20261129-05\\critic\\current\\own-synthetic\\characters\\case8.png  (character)\n  [ok  ] 1. alpha is binary (0 or 255)\n  [ok  ] 2. every opaque colour is in the master palette\n  [ok  ] 3. image size equals frame size x frame count\n  [ok  ] 4. ground animations keep the feet baseline on one row\n  [ok  ] 5. silhouette height varies at most 2 px between frames (squash frames excepted)\n  [ok  ] 6. no stray single pixels (sparkle VFX excepted)\n  [ok  ] 7. colour count per frame within the limit\n  [FAIL] 8. at least 90% of silhouette edge pixels use an outline or darkest-shade colour\n         - frame 0: 0.0% of 64 edge pixels use an outline or darkest shade\n         - frame 1: 0.0% of 64 edge pixels use an outline or darkest shade\n  [n/a ] 9. reference screens are true pixel art at their logical size (grid check at scale 1)\n0/1 sheets passed\n"
+  },
+  "9": {
+    "exit": 1,
+    "failed": [
+      9
+    ],
+    "stdout": "FAIL  progress\\evidence\\task-20261129-05\\critic\\current\\own-synthetic\\reference\\R99-own.desktop.png  (reference)\n  [ok  ] 1. alpha is binary (0 or 255)\n  [ok  ] 2. every opaque colour is in the master palette\n  [n/a ] 3. image size equals frame size x frame count\n  [n/a ] 4. ground animations keep the feet baseline on one row\n  [n/a ] 5. silhouette height varies at most 2 px between frames (squash frames excepted)\n  [n/a ] 6. no stray single pixels (sparkle VFX excepted)\n  [n/a ] 7. colour count per frame within the limit\n  [n/a ] 8. at least 90% of silhouette edge pixels use an outline or darkest-shade colour\n  [FAIL] 9. reference screens are true pixel art at their logical size (grid check at scale 1)\n         - image is a 2x nearest-neighbour enlargement (blocks align at offset 0,0); the grid check fails at scale 1\n0/1 sheets passed\n"
+  },
+  "good": {
+    "exit": 0,
+    "failed": [],
+    "stdout": "PASS  progress\\evidence\\task-20261129-05\\critic\\current\\own-synthetic\\characters\\own_good.png  (character)\n  [ok  ] 1. alpha is binary (0 or 255)\n  [ok  ] 2. every opaque colour is in the master palette\n  [ok  ] 3. image size equals frame size x frame count\n  [ok  ] 4. ground animations keep the feet baseline on one row\n  [ok  ] 5. silhouette height varies at most 2 px between frames (squash frames excepted)\n  [ok  ] 6. no stray single pixels (sparkle VFX excepted)\n  [ok  ] 7. colour count per frame within the limit\n  [ok  ] 8. at least 90% of silhouette edge pixels use an outline or darkest-shade colour\n  [n/a ] 9. reference screens are true pixel art at their logical size (grid check at scale 1)\n1/1 sheets passed\n"
+  }
+}

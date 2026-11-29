@@ -1,0 +1,30 @@
+{
+  "ledgerRows": 4,
+  "ledgerUsd": 0.856,
+  "gifFrames": 20,
+  "gifTotalMs": 1430,
+  "gifFps": 13.986013986013987,
+  "gifDurationsMs": [
+    70,
+    70,
+    70,
+    80,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    80,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    80,
+    70,
+    70
+  ],
+  "gifComment": "mamak-preview frames=4 fps=14 cycles=5"
+}

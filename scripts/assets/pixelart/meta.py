@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import math
 import re
 from pathlib import Path
 
@@ -70,13 +71,14 @@ def validate_meta(meta: object) -> list[str]:
     for key in ("frameWidth", "frameHeight", "frames"):
         if not isinstance(meta[key], int) or isinstance(meta[key], bool) or meta[key] < 1:
             problems.append(f"'{key}' must be a positive integer")
-    if not isinstance(meta["fps"], (int, float)) or isinstance(meta["fps"], bool) or meta["fps"] <= 0:
-        problems.append("'fps' must be a positive number")
+    if not isinstance(meta["fps"], (int, float)) or isinstance(meta["fps"], bool) or not math.isfinite(meta["fps"]) or meta["fps"] <= 0:
+        problems.append("'fps' must be a finite positive number")
     if not isinstance(meta["loop"], bool):
         problems.append("'loop' must be true or false")
     anchor = meta["anchor"]
-    if not (isinstance(anchor, dict) and all(isinstance(anchor.get(k), (int, float)) for k in ("x", "y"))):
-        problems.append("'anchor' must be {x, y} numbers")
+    if not (isinstance(anchor, dict)
+            and all(isinstance(anchor.get(k), (int, float)) and math.isfinite(anchor[k]) for k in ("x", "y"))):
+        problems.append("'anchor' must be {x, y} finite numbers")
     squash = meta["squashFrames"]
     if not (isinstance(squash, list) and all(isinstance(i, int) for i in squash)):
         problems.append("'squashFrames' must be a list of frame indices")

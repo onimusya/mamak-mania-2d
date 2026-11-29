@@ -1,0 +1,5 @@
+﻿pixelwright commit=3dd847e license=LICENSE first=MIT License
+proper-pixel-art commit=acc40ed license=LICENSE first=MIT License
+pixel-perfect commit=46771d3 license=LICENSE first=MIT License
+perfectPixel commit=72096de license= first=NO LICENSE FILE
+pixel-art-lab commit=61eade8 license= first=NO LICENSE FILE

@@ -1,0 +1,116 @@
+{
+  "sheets": [
+    {
+      "file": "progress\\evidence\\task-20261129-05\\critic\\current\\own-synthetic\\characters\\case7.png",
+      "kind": "character",
+      "ok": false,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 26,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              48,
+              24
+            ],
+            "frames": 2
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "bottomRows": [
+              20,
+              20
+            ]
+          }
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "heights": [
+              18,
+              18
+            ],
+            "squashFrames": [],
+            "spread": 0
+          }
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "strays": 0
+          }
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "fail",
+          "problems": [
+            "over the 24-colour limit for character: frame 0: 26"
+          ],
+          "detail": {
+            "limit": 24,
+            "perFrame": [
+              26,
+              2
+            ]
+          }
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "sharePerFrame": [
+              1.0,
+              1.0
+            ],
+            "required": 0.9
+          }
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    }
+  ],
+  "passed": 0,
+  "failed": 1
+}
