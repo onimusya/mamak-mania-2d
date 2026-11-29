@@ -153,3 +153,13 @@ pm run progress (scripts/progress/update.mjs, idempotent, --check); critic tools
 - Commits: 59fdef7 builder fix; critic failure commit from this review
 - Biggest remaining gap: four of 15 silhouettes were still misidentified in two swapped pairs; Roti John also spins flat instead of tumbling end over end.
 - Next: correct both silhouette pairs and Roti John's movement, regenerate evidence, and return the task to testing.
+
+## 2026-11-29 · task-20261129-09 · Items, hazards, VFX and item icons
+- Status: done (critic PASS on attempt 4)
+- Builder: wf-coder (claude-sonnet-5.5) · Critic: wf-code-reviewer (gpt-5.6-sol, fresh context) · Judges: n/a · Setup and finalize: wf-coder (claude-haiku-5.5, claude-sonnet-5.5)
+- What was done: 15 item and hazard sheets, 15 16x16 icons and 19 code-drawn VFX sheets for Mamak and Pasar Malam modes. Attempts 1 to 3 failed on silhouette identity, Roti Canai spin, bomb frame counts and one-shot loop flags; attempt 4 fixed roti silhouettes, the Keropok Lekor and Roti John pair, and gave Roti John an end-over-end tumble. The critic ran the checker (49/49 sheets), inspected every frame, named all 15 silhouettes correctly in a blind test, and checked real-background composites at 640x360 and 2250x1020.
+- Evidence: `progress/evidence/task-20261129-09/critic-attempt4-*`, review in `.agents/tasks/task-20261129-09/review.md`
+- Commits: 3268915 critic PASS attempt 4, 7d67314 builder fix attempt 4 (before rebase; final shas in master history)
+- Ledger total: $0.856 of the $8 cap (4 rows)
+- Biggest remaining gap: no blocker for this asset task. Gameplay integration must wire these sheets into the running game and validate them in live motion.
+- Next: wire items, hazards, VFX and icons into the gameplay scene.
