@@ -4,7 +4,7 @@ Panels, buttons, controls, icons, touch buttons, cursor, callout word art and lo
 
 How it is made:
 - Panels, buttons, controls, icons, touch buttons, cursor and callouts are drawn in code, pixel by pixel from master palette names: `python scripts/assets/uikit/build_ui.py`. The sources are `scripts/assets/uikit/widgets.py`, `icons.py` and `callouts.py`. Nothing is generated, so these cost $0 and can be regenerated exactly.
-- The three logos start from gpt-image-2 art on magenta (`assets/prompts/task-20261129-11/`), go through the task 05 pipeline and are finished by `python scripts/assets/uikit/build_logos.py --raw assets/_raw/task-20261129-11`. The raw files are git-ignored.
+- The three logos start from gpt-image-2 art on magenta (`assets/prompts/task-20261129-11/`), go through the task 05 pipeline and are finished by `python scripts/assets/uikit/build_logos.py --raw assets/_raw/task-20261129-11`. The steam curls on `logo_large` and `logo_small` are code-drawn by `scripts/assets/uikit/logo_steam.py` (cream-1 body, dough-3 edge, only on transparent pixels, safe to run twice). The raw files are git-ignored.
 - Fonts are in `assets/fonts/` (see its README). The UI kit sheet that shows everything together is `progress/evidence/task-20261129-11/ui-kit-sheet.png`, made by `python scripts/assets/uikit/kit_sheet.py` from these real files.
 
 ## Files

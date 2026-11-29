@@ -2,7 +2,7 @@
 
 Raw generations are gpt-image-2 on flat magenta (assets/_raw/task-20261129-11, git-ignored; prompts in assets/prompts/task-20261129-11).
 Prep steps, all on the raw image:
-  1. delete small detached blobs (steam curls: they sit on the key colour and break up when keyed),
+  1. delete small detached blobs (generated steam curls sit on the key colour and break up when keyed; logo_steam.py draws them back in code),
   2. recolour the "24 JAM" badge fill (nearly the key colour) to neon-pink so keying does not eat it,
   3. for the compact mark, paint the badge out.
 Then scripts/assets/process.py keys, snaps, locks to the master palette and writes the sheet + JSON.
@@ -21,6 +21,8 @@ from scipy import ndimage
 REPO = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(REPO / "scripts" / "assets"))
 from pixelart.palette import srgb_to_oklab  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from logo_steam import add_steam  # noqa: E402
 
 KEY = (255, 0, 255)
 NEON_PINK = (255, 95, 162)
@@ -113,6 +115,7 @@ def main() -> None:
     run_process(args.work / "logo_wordmark_prep.png", "logo_wordmark", "160x24", args.out_dir, args.report_dir, [])
     for name in ("logo_large", "logo_small", "logo_wordmark"):
         drop_specks(args.out_dir / f"{name}.png")
+    add_steam(args.out_dir)  # generated steam does not survive keying, so the large and small logos get code-drawn curls
     print("logos written to", args.out_dir)
 
 
