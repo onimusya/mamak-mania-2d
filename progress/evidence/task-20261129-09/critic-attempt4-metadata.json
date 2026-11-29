@@ -1,0 +1,256 @@
+{
+  "result": "PASS",
+  "requiredSheets": 31,
+  "icons": 15,
+  "errors": [],
+  "sheets": [
+    {
+      "name": "item_roti_canai",
+      "size": "24x24",
+      "frames": 8,
+      "fps": 16,
+      "loop": true,
+      "distinctFrames": 8
+    },
+    {
+      "name": "item_roti_telur",
+      "size": "24x24",
+      "frames": 8,
+      "fps": 16,
+      "loop": true,
+      "distinctFrames": 8
+    },
+    {
+      "name": "item_nasi_lemak",
+      "size": "24x24",
+      "frames": 6,
+      "fps": 12,
+      "loop": true,
+      "distinctFrames": 6
+    },
+    {
+      "name": "item_satay",
+      "size": "24x24",
+      "frames": 8,
+      "fps": 20,
+      "loop": true,
+      "distinctFrames": 8
+    },
+    {
+      "name": "item_teh_tarik",
+      "size": "24x24",
+      "frames": 6,
+      "fps": 12,
+      "loop": true,
+      "distinctFrames": 3
+    },
+    {
+      "name": "item_golden_roti",
+      "size": "24x24",
+      "frames": 8,
+      "fps": 16,
+      "loop": true,
+      "distinctFrames": 8
+    },
+    {
+      "name": "hazard_bomb",
+      "size": "24x24",
+      "frames": 4,
+      "fps": 16,
+      "loop": true,
+      "distinctFrames": 4
+    },
+    {
+      "name": "item_apam_balik",
+      "size": "24x24",
+      "frames": 8,
+      "fps": 16,
+      "loop": true,
+      "distinctFrames": 8
+    },
+    {
+      "name": "item_keropok_lekor",
+      "size": "24x24",
+      "frames": 8,
+      "fps": 18,
+      "loop": true,
+      "distinctFrames": 8
+    },
+    {
+      "name": "item_roti_john",
+      "size": "32x24",
+      "frames": 8,
+      "fps": 14,
+      "loop": true,
+      "distinctFrames": 8
+    },
+    {
+      "name": "item_burger_special",
+      "size": "24x24",
+      "frames": 8,
+      "fps": 20,
+      "loop": true,
+      "distinctFrames": 8
+    },
+    {
+      "name": "item_cendol",
+      "size": "24x24",
+      "frames": 6,
+      "fps": 12,
+      "loop": true,
+      "distinctFrames": 3
+    },
+    {
+      "name": "item_golden_apam_balik",
+      "size": "24x24",
+      "frames": 8,
+      "fps": 16,
+      "loop": true,
+      "distinctFrames": 8
+    },
+    {
+      "name": "hazard_durian",
+      "size": "24x24",
+      "frames": 4,
+      "fps": 10,
+      "loop": true,
+      "distinctFrames": 4
+    },
+    {
+      "name": "hazard_cili_padi",
+      "size": "24x24",
+      "frames": 4,
+      "fps": 16,
+      "loop": true,
+      "distinctFrames": 4
+    },
+    {
+      "name": "vfx_catch_puff",
+      "size": "24x16",
+      "frames": 4,
+      "fps": 20,
+      "loop": false,
+      "distinctFrames": 4
+    },
+    {
+      "name": "vfx_perfect_burst",
+      "size": "32x32",
+      "frames": 6,
+      "fps": 20,
+      "loop": false,
+      "distinctFrames": 6
+    },
+    {
+      "name": "vfx_splat_dough",
+      "size": "32x16",
+      "frames": 6,
+      "fps": 16,
+      "loop": false,
+      "distinctFrames": 6
+    },
+    {
+      "name": "vfx_splat_rice",
+      "size": "32x16",
+      "frames": 6,
+      "fps": 16,
+      "loop": false,
+      "distinctFrames": 6
+    },
+    {
+      "name": "vfx_splat_glass",
+      "size": "32x16",
+      "frames": 6,
+      "fps": 16,
+      "loop": false,
+      "distinctFrames": 5
+    },
+    {
+      "name": "vfx_splat_generic",
+      "size": "32x16",
+      "frames": 6,
+      "fps": 16,
+      "loop": false,
+      "distinctFrames": 6
+    },
+    {
+      "name": "vfx_explosion",
+      "size": "64x64",
+      "frames": 8,
+      "fps": 20,
+      "loop": false,
+      "distinctFrames": 8
+    },
+    {
+      "name": "vfx_soot_cloud",
+      "size": "32x32",
+      "frames": 6,
+      "fps": 12,
+      "loop": true,
+      "distinctFrames": 6
+    },
+    {
+      "name": "vfx_steam",
+      "size": "16x24",
+      "frames": 6,
+      "fps": 12,
+      "loop": true,
+      "distinctFrames": 6
+    },
+    {
+      "name": "vfx_sparkle_trail",
+      "size": "8x8",
+      "frames": 4,
+      "fps": 16,
+      "loop": true,
+      "distinctFrames": 4
+    },
+    {
+      "name": "vfx_puddle_teh_spread",
+      "size": "40x8",
+      "frames": 4,
+      "fps": 12,
+      "loop": false,
+      "distinctFrames": 4
+    },
+    {
+      "name": "vfx_puddle_teh_idle",
+      "size": "40x8",
+      "frames": 2,
+      "fps": 4,
+      "loop": true,
+      "distinctFrames": 2
+    },
+    {
+      "name": "vfx_puddle_cendol_spread",
+      "size": "40x8",
+      "frames": 4,
+      "fps": 12,
+      "loop": false,
+      "distinctFrames": 4
+    },
+    {
+      "name": "vfx_puddle_cendol_idle",
+      "size": "40x8",
+      "frames": 2,
+      "fps": 4,
+      "loop": true,
+      "distinctFrames": 2
+    },
+    {
+      "name": "vfx_rain_drop",
+      "size": "4x8",
+      "frames": 3,
+      "fps": 12,
+      "loop": true,
+      "distinctFrames": 3
+    },
+    {
+      "name": "vfx_rain_splash",
+      "size": "8x4",
+      "frames": 4,
+      "fps": 12,
+      "loop": false,
+      "distinctFrames": 4
+    }
+  ]
+}

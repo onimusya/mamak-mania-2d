@@ -1,0 +1,17 @@
+Fresh silhouette-only guesses recorded before opening the key
+Seed: 614729
+1. hazard_bomb
+2. item_golden_apam_balik
+3. item_roti_john
+4. item_roti_canai
+5. item_keropok_lekor
+6. item_cendol
+7. item_burger_special
+8. hazard_durian
+9. item_roti_telur
+10. hazard_cili_padi
+11. item_apam_balik
+12. item_golden_roti
+13. item_satay
+14. item_nasi_lemak
+15. item_teh_tarik

@@ -1,0 +1,34 @@
+{
+  "verdict": "PASS",
+  "attempt": 4,
+  "sheetChecks": {
+    "passed": 49,
+    "total": 49
+  },
+  "silhouetteTest": {
+    "seed": 614729,
+    "correct": 15,
+    "total": 15
+  },
+  "frameInspection": {
+    "itemsAndHazards": 15,
+    "vfx": 19,
+    "icons": 15
+  },
+  "metadata": {
+    "requiredAnimatedSheetsVerified": 31,
+    "iconsVerified": 15,
+    "errors": 0
+  },
+  "readability": {
+    "logicalSize": "640x360",
+    "iphone14EvidenceSize": "2250x1020",
+    "scenes": ["mamak", "pasar", "pasar-rain"]
+  },
+  "ledger": {
+    "rows": 4,
+    "totalUsd": 0.856,
+    "capUsd": 8
+  },
+  "biggestRemainingGap": "No blocker remains for this asset task. Later gameplay integration must wire these sheets into the running game and validate them in live motion."
+}

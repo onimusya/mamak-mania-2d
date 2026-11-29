@@ -1163,6 +1163,94 @@
       "alt": "Screenshot of critic-attempt3-vfx-all-frames from task-20261129-09"
     },
     {
+      "file": "evidence/task-20261129-09/critic-attempt4-icons-all.png",
+      "task": "task-20261129-09",
+      "screen": "critic-attempt4-icons-all",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-attempt4-icons-all from task-20261129-09"
+    },
+    {
+      "file": "evidence/task-20261129-09/critic-attempt4-items-all-frames.png",
+      "task": "task-20261129-09",
+      "screen": "critic-attempt4-items-all-frames",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-attempt4-items-all-frames from task-20261129-09"
+    },
+    {
+      "file": "evidence/task-20261129-09/critic-attempt4-items-all-frames-grey.png",
+      "task": "task-20261129-09",
+      "screen": "critic-attempt4-items-all-frames-grey",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-attempt4-items-all-frames-grey from task-20261129-09"
+    },
+    {
+      "file": "evidence/task-20261129-09/critic-attempt4-readability-mamak-1x.png",
+      "task": "task-20261129-09",
+      "screen": "critic-attempt4-readability-mamak-1x",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-attempt4-readability-mamak-1x from task-20261129-09"
+    },
+    {
+      "file": "evidence/task-20261129-09/critic-attempt4-readability-mamak-iphone14.png",
+      "task": "task-20261129-09",
+      "screen": "critic-attempt4-readability-mamak-iphone14",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-attempt4-readability-mamak-iphone14 from task-20261129-09"
+    },
+    {
+      "file": "evidence/task-20261129-09/critic-attempt4-readability-pasar-1x.png",
+      "task": "task-20261129-09",
+      "screen": "critic-attempt4-readability-pasar-1x",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-attempt4-readability-pasar-1x from task-20261129-09"
+    },
+    {
+      "file": "evidence/task-20261129-09/critic-attempt4-readability-pasar-iphone14.png",
+      "task": "task-20261129-09",
+      "screen": "critic-attempt4-readability-pasar-iphone14",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-attempt4-readability-pasar-iphone14 from task-20261129-09"
+    },
+    {
+      "file": "evidence/task-20261129-09/critic-attempt4-readability-pasar-rain-1x.png",
+      "task": "task-20261129-09",
+      "screen": "critic-attempt4-readability-pasar-rain-1x",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-attempt4-readability-pasar-rain-1x from task-20261129-09"
+    },
+    {
+      "file": "evidence/task-20261129-09/critic-attempt4-readability-pasar-rain-iphone14.png",
+      "task": "task-20261129-09",
+      "screen": "critic-attempt4-readability-pasar-rain-iphone14",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-attempt4-readability-pasar-rain-iphone14 from task-20261129-09"
+    },
+    {
+      "file": "evidence/task-20261129-09/critic-attempt4-silhouette-blind.png",
+      "task": "task-20261129-09",
+      "screen": "critic-attempt4-silhouette-blind",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-attempt4-silhouette-blind from task-20261129-09"
+    },
+    {
+      "file": "evidence/task-20261129-09/critic-attempt4-vfx-all-frames.png",
+      "task": "task-20261129-09",
+      "screen": "critic-attempt4-vfx-all-frames",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-attempt4-vfx-all-frames from task-20261129-09"
+    },
+    {
       "file": "evidence/task-20261129-09/gif-contact-sheet.png",
       "task": "task-20261129-09",
       "screen": "gif-contact-sheet",
@@ -2622,13 +2710,23 @@
   "verdicts": [
     {
       "task": "task-20261129-09",
+      "critic": "wf-code-reviewer (fresh context), attempt 4",
+      "result": "PASS",
+      "gap": "No blocker remains for this asset task. Later gameplay integration must wire these sheets into the running game and validate them in live motion.",
+      "commit": "",
+      "evidence": "evidence/task-20261129-09/critic-attempt4-review-summary.json",
+      "source": "manual",
+      "attempt": 8
+    },
+    {
+      "task": "task-20261129-09",
       "critic": "wf-code-reviewer",
       "result": "FAIL",
       "gap": "Four of 15 silhouettes are still misidentified in two swapped pairs; Roti John also spins flat instead of tumbling end over end.",
       "commit": "",
       "evidence": "evidence/task-20261129-09/critic-attempt3-review-summary.json",
       "source": "manual",
-      "attempt": 6
+      "attempt": 7
     },
     {
       "task": "task-20261129-09",
@@ -2638,7 +2736,7 @@
       "commit": "",
       "evidence": "evidence/task-20261129-09/critic-attempt2-review-summary.json",
       "source": "manual",
-      "attempt": 5
+      "attempt": 6
     },
     {
       "task": "task-20261129-09",
@@ -2648,6 +2746,16 @@
       "commit": "",
       "evidence": "evidence/task-20261129-09/critic-attempt1-review-summary.json",
       "source": "manual",
+      "attempt": 5
+    },
+    {
+      "task": "task-20261129-09",
+      "critic": "wf-code-reviewer, fresh context",
+      "result": "PASS",
+      "gap": "No blocker remains for this asset task. Later gameplay integration must wire these sheets into the running game and validate them in live motion.",
+      "commit": "",
+      "evidence": "evidence/task-20261129-09/critic-attempt4-check.txt",
+      "source": "docs/tasks/task-20261129-09",
       "attempt": 4
     },
     {
@@ -2847,8 +2955,8 @@
   "nextGaps": [
     {
       "task": "task-20261129-09",
-      "text": "Four of 15 silhouettes are still misidentified in two swapped pairs; Roti John also spins flat instead of tumbling end over end.",
-      "source": "verdict FAIL"
+      "text": "No blocker remains for this asset task. Later gameplay integration must wire these sheets into the running game and validate them in live motion.",
+      "source": "verdict PASS"
     },
     {
       "task": "task-20261129-05",
@@ -4941,6 +5049,74 @@
       },
       {
         "name": "critic-attempt3-vfx-all-frames.png",
+        "bytes": 50390
+      },
+      {
+        "name": "critic-attempt4-check.txt",
+        "bytes": 65120
+      },
+      {
+        "name": "critic-attempt4-icons-all.png",
+        "bytes": 8837
+      },
+      {
+        "name": "critic-attempt4-items-all-frames-grey.png",
+        "bytes": 54619
+      },
+      {
+        "name": "critic-attempt4-items-all-frames.png",
+        "bytes": 59245
+      },
+      {
+        "name": "critic-attempt4-ledger.json",
+        "bytes": 118
+      },
+      {
+        "name": "critic-attempt4-metadata.json",
+        "bytes": 4793
+      },
+      {
+        "name": "critic-attempt4-readability-mamak-1x.png",
+        "bytes": 99827
+      },
+      {
+        "name": "critic-attempt4-readability-mamak-iphone14.png",
+        "bytes": 177450
+      },
+      {
+        "name": "critic-attempt4-readability-pasar-1x.png",
+        "bytes": 85897
+      },
+      {
+        "name": "critic-attempt4-readability-pasar-iphone14.png",
+        "bytes": 146660
+      },
+      {
+        "name": "critic-attempt4-readability-pasar-rain-1x.png",
+        "bytes": 89032
+      },
+      {
+        "name": "critic-attempt4-readability-pasar-rain-iphone14.png",
+        "bytes": 152607
+      },
+      {
+        "name": "critic-attempt4-review-summary.json",
+        "bytes": 759
+      },
+      {
+        "name": "critic-attempt4-silhouette-blind.png",
+        "bytes": 9504
+      },
+      {
+        "name": "critic-attempt4-silhouette-guesses.txt",
+        "bytes": 365
+      },
+      {
+        "name": "critic-attempt4-silhouette-key.json",
+        "bytes": 398
+      },
+      {
+        "name": "critic-attempt4-vfx-all-frames.png",
         "bytes": 50390
       },
       {
