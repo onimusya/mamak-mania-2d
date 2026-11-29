@@ -53,8 +53,24 @@
       "caption": "GitHub Pages 404 at the first critic pass, before the deploy branch fix"
     }
   ],
-  "verdicts": [],
+  "verdicts": [
+    {
+      "task": "task-20261129-06",
+      "critic": "wf-code-reviewer",
+      "result": "PASS",
+      "gap": "No blocker remains for task 06. Runtime scene integration of these approved sheets is intentionally deferred to later tasks.",
+      "commit": "",
+      "evidence": "evidence/task-20261129-06/critic-notes.md",
+      "source": "manual"
+    }
+  ],
   "tests": [],
   "blockers": [],
-  "nextGaps": []
+  "nextGaps": [
+    {
+      "task": "task-20261129-06",
+      "text": "Sheets are not yet in a running scene; runtime integration is deferred to later tasks.",
+      "source": "manual"
+    }
+  ]
 }

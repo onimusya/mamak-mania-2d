@@ -79,3 +79,14 @@ pm run progress (scripts/progress/update.mjs, idempotent, --check); critic tools
 - Commits: c0a9f21 feat: pipeline, checker, previews, research; 0706bd7, 54be247, f3aa468, ee3c02d fixes from the critic's failed rounds; plus the finalize commit.
 - Biggest remaining gap: fine, grid-free source art remains lossy when reduced to game resolution. Later asset tasks should prompt for chunkier source pixels and inspect the generated previews.
 - Next: asset tasks that need sprites (06 onward) run their sheets through `scripts/assets/pixelart` and request chunkier source pixels.
+
+## 2026-11-29 · task-20261129-06 · Ali sprite sheets
+- Status: done (critic PASS in round 3)
+- Builder: wf-coder (claude-sonnet-5.5), three runs: the initial build, attempt 2 (durian in stun) and attempt 3 (idle rebuilt in code). Planner: wf-planner (claude-sonnet-5.5). Critic: wf-code-reviewer (gpt-5.6-terra, fresh context): round 1 FAIL (stun had no durian), round 2 FAIL (idle boiled between frames), round 3 PASS. Judges: n/a. Finalize: wf-coder (claude-haiku-5.5).
+- What was done: 14 Ali animation sheets from DESIGN 6.1 (idle, run, jump_up, fall, land, dive, slide, getup, hurt, slip, stumble, stun, faint, celebrate) at 48x64 plus a 32x32 portrait, 15 sheets in `assets/sprites/characters/`, all 9 `check` checks pass. Method in `docs/research/sprite-consistency.md`: anchor sheet edited from reference crops, pose boards per chunk, cleanup at a fixed scale. Idle is built in code from one canonical frame (`scripts/art/ali_idle_loop.py`) and stun gets code-drawn circling stars (`scripts/art/ali_stun_stars.py`).
+- Critic rounds: 3 (2 FAIL, 1 PASS).
+- Ledger: $5.52 for this task (24 `image edit` rows in `assets/ledger.csv`), cap $14.
+- Evidence: `progress/evidence/task-20261129-06/` (`critic/` holds the critic's final captures and checks, `critic-notes.md` is the review, `contact-sheet.png`, `check-report.json`, `ledger-total.json`, `review/`, `compare/`, `reports/`); GIF previews in `assets/sprites/_preview/`.
+- Commits: cf04a63 feat: Ali sprite sheets; 51b635d fix: durian and stars in stun (critic round 1); 6d3127a fix: stable idle loop (critic round 2); adf2f47 docs: start and research; plus the finalize commit.
+- Biggest remaining gap: the sheets are not yet in a running scene. Runtime integration is left to later tasks. The belly slide, dive, slip and faint frames are shrunk by up to 10% to fit 48 px, and small faces at 48x64 read weakly (blink, hurt mouth).
+- Next: tasks 07 and 08 reuse the sprite method in `docs/research/sprite-consistency.md`.
