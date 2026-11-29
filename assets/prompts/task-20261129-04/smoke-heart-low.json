@@ -1,0 +1,23 @@
+{
+    "id":  "smoke-heart-low",
+    "task":  "task-20261129-04",
+    "purpose":  "connectivity check after repeated \"fetch failed\" on R11 phone (not a reference image, not used)",
+    "provider":  "openai",
+    "model":  "gpt-image-2",
+    "parameters":  {
+                       "size":  "1024x1024",
+                       "n":  1,
+                       "quality":  "low"
+                   },
+    "seed":  null,
+    "cli":  "media-gen image generate --provider openai --model gpt-image-2 --size 1024x1024 --quality low --prompt \u003cprompt\u003e --output assets/_raw/task-20261129-04/tools/smoke/heart-low.png --json",
+    "prompt":  "NOT CAPTURED. The exact text was typed on the command line during the run and was not saved. The ledger note describes it as a low-quality 1024x1024 red heart (a one-line prompt for a red pixel heart). The output file heart-low.png (657283 bytes) still exists in the git-ignored raw folder.",
+    "date":  "2026-11-29T08:59:00+08:00",
+    "est_cost_usd":  0.01,
+    "price_source":  "https://developers.openai.com/api/docs/guides/image-generation (gpt-image-2 low 1024x1024, about $0.006)",
+    "raw_output":  "assets/_raw/task-20261129-04/tools/smoke/heart-low.png",
+    "notes":  "Added in review round 1 (finding CONNECTIVITY_PROMPT_NOT_SAVED). The prompt text is unrecoverable; this record states that instead of inventing one.",
+    "result":  {
+                   "ok":  true
+               }
+}

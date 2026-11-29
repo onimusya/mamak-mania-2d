@@ -1,6 +1,6 @@
 {
-  "images": 31,
-  "passed": 31,
+  "images": 35,
+  "passed": 35,
   "palette": 88,
   "results": [
     {
@@ -78,7 +78,7 @@
         360
       ],
       "coloursUsed": 75,
-      "isolatedPixelPct": 9.59
+      "isolatedPixelPct": 5.49
     },
     {
       "file": "R04-how-to-play.phone.png",
@@ -88,8 +88,30 @@
         794,
         360
       ],
-      "coloursUsed": 82,
-      "isolatedPixelPct": 7.216
+      "coloursUsed": 72,
+      "isolatedPixelPct": 7.432
+    },
+    {
+      "file": "R04b-how-to-play-p2.desktop.png",
+      "ok": true,
+      "problems": [],
+      "size": [
+        640,
+        360
+      ],
+      "coloursUsed": 71,
+      "isolatedPixelPct": 7.812
+    },
+    {
+      "file": "R04b-how-to-play-p2.phone.png",
+      "ok": true,
+      "problems": [],
+      "size": [
+        794,
+        360
+      ],
+      "coloursUsed": 73,
+      "isolatedPixelPct": 5.726
     },
     {
       "file": "R05-gameplay-early.desktop.png",
@@ -268,6 +290,28 @@
       "isolatedPixelPct": 6.881
     },
     {
+      "file": "R12b-settings-reset-confirm.desktop.png",
+      "ok": true,
+      "problems": [],
+      "size": [
+        640,
+        360
+      ],
+      "coloursUsed": 67,
+      "isolatedPixelPct": 3.618
+    },
+    {
+      "file": "R12b-settings-reset-confirm.phone.png",
+      "ok": true,
+      "problems": [],
+      "size": [
+        794,
+        360
+      ],
+      "coloursUsed": 65,
+      "isolatedPixelPct": 3.799
+    },
+    {
       "file": "R13-rotate-prompt.portrait.png",
       "ok": true,
       "problems": [],
@@ -286,8 +330,8 @@
         640,
         360
       ],
-      "coloursUsed": 78,
-      "isolatedPixelPct": 6.121
+      "coloursUsed": 75,
+      "isolatedPixelPct": 7.63
     },
     {
       "file": "R14-pasar-unlock.phone.png",
@@ -297,8 +341,8 @@
         794,
         360
       ],
-      "coloursUsed": 85,
-      "isolatedPixelPct": 6.629
+      "coloursUsed": 75,
+      "isolatedPixelPct": 6.925
     },
     {
       "file": "R15-gameplay-pasar.desktop.png",

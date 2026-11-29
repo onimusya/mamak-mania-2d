@@ -1,0 +1,37 @@
+{
+  "id": "ref-R14-pasar-unlock.phone.take3",
+  "task": "task-20261129-04",
+  "purpose": "reference screen R01-R16 (work item 3)",
+  "screen": "R14",
+  "file": "R14-pasar-unlock.phone.take3",
+  "variant": "phone",
+  "logical_size": [
+    794,
+    360
+  ],
+  "provider": "openai",
+  "model": "gpt-image-2",
+  "parameters": {
+    "size": "1760x800",
+    "n": 1,
+    "quality": "high"
+  },
+  "seed": null,
+  "cli": "media-gen image generate --provider openai --model gpt-image-2 --size 1760x800 --quality high --prompt <prompt> --output assets/_raw/task-20261129-04/ref/R14-pasar-unlock.phone.take3.png --json",
+  "prompt": "The Pasar Malam unlock popup of 'Mamak Mania', shown over the results screen. Behind the popup is the results screen: a tall cream thermal paper receipt with zigzag torn edges, its header 'RESTORAN MAMAK MANIA 24 JAM' and 'RESIT' visible at the top above the popup, with receipt lines and a 'JUMLAH 002400' total partly hidden behind the popup, a red 'NEW BEST!' rubber stamp at its lower right, and under it a red 'RETRY' button and a light-steel 'MENU' button. Ali jumps for joy with his tray raised at the left of the receipt and Anneh Rajan claps at its right. The whole results screen is dimmed by a 55% dark navy overlay so it is clearly in the background. In the centre, over the lower two thirds of the receipt, a smaller modal panel with a maroon body and a gold songket lattice border. At its top a gold ribbon plate reading 'PASAR MALAM UNLOCKED!'. Inside the panel a charming pixel picture of a night-market street: stalls under blue, orange and striped tarps, hanging warm bulbs, with a small banner 'APAM BALIK', and a happy crowd of small silhouettes. Gold and pink confetti falls over the whole screen. Below the picture two buttons: a red primary 'PLAY NOW' and a light-steel 'LATER'.\n\nWide-screen layout: the central 81% of the width is the standard 16:9 screen and holds all the content; the remaining strip at each side only extends the background scene (more of the same set). This is a menu screen: draw NO game HUD, no hearts, no coin or score counters, no gamepad, no D-pad, no round or square touch buttons and no corner icons anywhere, apart from the buttons and chips named below.\n\nCharacters (keep them exactly like this on every screen):\n- Ali, the player: a young trainee waiter of about 18 with messy black hair, a white short-sleeve shirt, a red apron that is slightly too big, a chequered red-and-white towel over one shoulder, black trousers and sandals. He holds a round steel tray flat above his head with one hand.\n- Anneh Rajan, the thrower: the mamak restaurant owner and roti master in his 40s, with a thick moustache, a warm proud smile, a white vest-style shirt with rolled sleeves and a blue-and-white checked kain pelikat sarong. A lovable showman, drawn with respect, never as a caricature.\n\nExtra-wide 2.2:1 landscape format.\n\nUI kit (identical on every screen): panels and buttons are riveted brushed-steel plates with a 1-pixel light top-left edge and dark bottom-right edge and a round rivet in each corner; the primary button is a red signboard with gold lettering inside a steel frame; secondary buttons are light steel plates with dark brown lettering; modal frames are maroon with a gold songket lattice border; hearts are red pixel hearts. All lettering is one chunky pixel font with a 1-pixel dark drop shadow, all capitals, high contrast against its plate.\n\nArt style: polished, cosy indie-game pixel art with a distinct Malaysian identity, the same look on every screen of this game. The picture is one 794x360-pixel game screen enlarged with nearest-neighbour scaling, so every art pixel is a crisp square block of the same size, about 794 art pixels across the full width. No anti-aliasing, no blur, no smooth gradients, no film grain or noise texture, no painterly texture, no 3D rendering, no photorealism. Warm saturated colours against cool night blues; 1-pixel outlines in dark brown or dark navy, never pure black; 3 to 4 shading tones per material with light from the top-left; chunky rounded shapes; cute characters with big expressive eyes and friendly faces. Clean flat areas stay clean (no speckle).\n\nText: only the words given in quotes, spelled exactly, in the same chunky pixel font with a 1-pixel dark drop shadow; no other writing anywhere, no gibberish text, no brand names or logos. No religious symbols, no alcohol, no pork, no smoking, no real landmarks. The image is the game screen itself, full-bleed from edge to edge, with no watermark, signature or frame around it.",
+  "date": "2026-11-29T09:30:48+08:00",
+  "est_cost_usd": 0.214,
+  "price_source": "https://developers.openai.com/api/docs/guides/image-generation (gpt-image-2 high: $0.211 1024x1024, $0.165 1536x1024; text input $5/M)",
+  "estimate": "gpt-image-2 high at the highest published per-image price ($0.211) as an upper bound, plus ~900 prompt tokens at $5/M",
+  "raw_output": "assets/_raw/task-20261129-04/ref/R14-pasar-unlock.phone.take3.png",
+  "notes": "review round 1: R04 split into two pages with page dots, R04b rules page with Boss Marah meter, R12b reset confirmation, R14 over the results screen",
+  "result": {
+    "ok": true,
+    "durationMs": 62668,
+    "format": "PNG",
+    "pixelSize": [
+      1760,
+      800
+    ]
+  }
+}
