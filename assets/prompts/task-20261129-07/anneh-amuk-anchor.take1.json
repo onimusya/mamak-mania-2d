@@ -1,0 +1,17 @@
+{
+  "id": "anneh-amuk-anchor.take1",
+  "task": "task-20261129-07",
+  "kind": "image edit",
+  "provider": "openai",
+  "model": "gpt-image-2",
+  "parameters": {
+    "size": "1536x1024",
+    "n": 1
+  },
+  "seed": null,
+  "output": "assets/_raw/task-20261129-07/anneh_amuk_anchor.take1.png",
+  "prompt": "This image is a reference board of one game character, Anneh Rajan, a warm, proud mamak restaurant owner and roti master in his 40s. Left: his approved full-body model drawing. Middle: his approved face. Top right: a rough reference of his \"chef amuk\" state from an approved game screen. Create ONE clean character model sheet of exactly the same man, in exactly the same pixel-art style, in his CHEF AMUK state, on a perfectly flat solid magenta (#FF00FF) background filling the whole image: no scenery, no floor, no shadow, no props, no text, no letters, no labels, no frames.\nCHEF AMUK means he is comically overwhelmed by too many orders. It is NOT anger and NOT aggression. Take from the rough reference ONLY these two things: his face and neck and forearms turn a bright flushed tomato red (chilli red with a darker red shade), and white steam puffs blow out of both ears. Do NOT copy its snarl: his expression is flustered panic and comic overload, with wide round eyes with small white highlights, eyebrows raised high and tilted up in the middle like a worried person (never a V-shaped angry frown), a wobbly open mouth like a startled \"aiyo!\", the thick moustache bristling slightly, a couple of blue-white sweat drops flying off his head, a few hair strands sticking up. He looks funny and lovable, never threatening.\nLayout of the model sheet (1536x1024): on the left half, a large full-body Anneh facing right in three-quarter view, feet on one level line, panicking: both arms flung up and flapping beside his head with open hands, knees slightly bent, steam puffs at both ears, about 900 px tall. On the right, a large head-and-shoulders close-up of the same flustered red face with steam from the ear and sweat drops. Leave clear magenta space between the drawings.\nCostume lock, identical to the approved drawing: short wavy black hair swept back, thick black moustache, white collared shirt with sleeves rolled to the elbows (open collar, one chest pocket), blue-and-white chequered kain pelikat sarong tied at the waist, brown sandals, no cap, no apron, the same stocky friendly build with a round belly, the same head size (about one third of the body height). Only the skin of his face, neck and forearms is red now. No religious symbols, no text, no brands.\nArt style: polished cosy indie-game pixel art, exactly the style of the approved drawing. A small game graphic enlarged with nearest-neighbour scaling, so every art pixel is a crisp square block of the same size, about 8 px. No anti-aliasing, no blur, no smooth gradients, no noise texture, no painterly texture, no 3D rendering. Warm saturated colours; 1-pixel dark brown or dark navy outlines, never pure black; 3 to 4 shading tones per material with light from the top-left; flat areas stay clean.",
+  "notes": "amuk anchor model sheet take 1: edit of reference board (approved anchor stand and face, R07 colour and steam reference); patched CLI copy",
+  "date": "2026-11-29",
+  "input_image": "c:\\Projects\\Web\\mamak-mania-2d\\assets\\_raw\\task-20261129-07\\boards\\anneh_amuk_ref_board.png"
+}

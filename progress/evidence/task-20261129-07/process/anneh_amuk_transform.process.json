@@ -1,0 +1,132 @@
+{
+  "ok": true,
+  "input": "C:\\Projects\\Web\\mamak-mania-2d\\assets\\_raw\\task-20261129-07\\built\\anneh_amuk_transform.src.png",
+  "png": "C:\\Projects\\Web\\mamak-mania-2d\\.worktrees\\task-20261129-07\\assets\\sprites\\characters\\anneh_amuk_transform.png",
+  "json": "C:\\Projects\\Web\\mamak-mania-2d\\.worktrees\\task-20261129-07\\assets\\sprites\\characters\\anneh_amuk_transform.json",
+  "name": "anneh_amuk_transform",
+  "kind": "character",
+  "warnings": [],
+  "key": [
+    255,
+    0,
+    255
+  ],
+  "sourceOpaqueShare": 0.3412,
+  "grid": {
+    "x": null,
+    "y": null
+  },
+  "nativeSize": [
+    2304,
+    480
+  ],
+  "cuts": [
+    0,
+    384,
+    768,
+    1152,
+    1536,
+    1920,
+    2304
+  ],
+  "contentNative": [
+    [
+      244,
+      420
+    ],
+    [
+      266,
+      422
+    ],
+    [
+      277,
+      427
+    ],
+    [
+      247,
+      421
+    ],
+    [
+      282,
+      349
+    ],
+    [
+      288,
+      383
+    ]
+  ],
+  "nativePerTargetPixel": 6.0,
+  "frames": [
+    {
+      "contentTarget": [
+        41,
+        70
+      ],
+      "nativePerPixel": [
+        5.951,
+        6.0
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        44,
+        70
+      ],
+      "nativePerPixel": [
+        6.045,
+        6.029
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        46,
+        71
+      ],
+      "nativePerPixel": [
+        6.022,
+        6.014
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        41,
+        70
+      ],
+      "nativePerPixel": [
+        6.024,
+        6.014
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        47,
+        58
+      ],
+      "nativePerPixel": [
+        6.0,
+        6.017
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        48,
+        64
+      ],
+      "nativePerPixel": [
+        6.0,
+        5.984
+      ],
+      "colours": 24
+    }
+  ],
+  "strayPixelsRemoved": 2,
+  "outlinePixelsSet": 1284,
+  "coloursMerged": 169,
+  "align": "bottom",
+  "seconds": 1.13
+}

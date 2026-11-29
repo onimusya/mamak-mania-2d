@@ -1,0 +1,17 @@
+{
+  "id": "anneh-anchor.take1",
+  "task": "task-20261129-07",
+  "kind": "image edit",
+  "provider": "openai",
+  "model": "gpt-image-2",
+  "parameters": {
+    "size": "1536x1024",
+    "n": 1
+  },
+  "seed": null,
+  "output": "assets/_raw/task-20261129-07/anneh_anchor.take1.png",
+  "prompt": "This image is a reference board of one game character, Anneh Rajan, a warm, proud mamak restaurant owner and roti master in his 40s, cut from approved game screens: clapping happily, flipping roti dough, a face close-up, and two throwing poses. Ignore the backgrounds, confetti, signs, tiles and furniture in the tiles. Create ONE clean character model sheet of exactly this same character, in exactly this same pixel-art style, on a perfectly flat solid magenta (#FF00FF) background filling the whole image: no scenery, no floor, no shadow, no props, no text, no letters, no labels, no frames.\nLayout of the model sheet (1536x1024): on the left half, a large full-body Anneh standing, facing right in three-quarter view, feet on one level line, a showman posture with one hand on his hip and the other hand open and raised in a friendly welcome, about 900 px tall. In the middle, a full-body Anneh mid-stride walking to the right, relaxed, arms swinging, about 800 px tall. On the right, a large head-and-shoulders close-up of his face, warm smile showing teeth, kind eyes with small white highlights. Leave clear magenta space between the three drawings.\nCostume lock, identical in all three drawings: short wavy black hair swept back, thick black moustache, medium warm brown skin (same tone as the references), warm friendly smile, white collared shirt with the sleeves rolled to the elbows (open collar, one chest pocket), a blue-and-white chequered kain pelikat sarong tied at the waist, brown sandals, no cap, no apron. Stocky friendly build with a round belly; head large and chunky, roughly one third of the body height like the references. He is lovable and proud, a respectful portrait, not a caricature. No religious symbols, no text, no brands.\nArt style: polished cosy indie-game pixel art. A small game graphic enlarged with nearest-neighbour scaling, so every art pixel is a crisp square block of the same size, about 8 px. No anti-aliasing, no blur, no smooth gradients, no noise texture, no painterly texture, no 3D rendering. Warm saturated colours; 1-pixel dark brown or dark navy outlines, never pure black; 3 to 4 shading tones per material with light from the top-left; flat areas stay clean.",
+  "notes": "anchor model sheet take 1: edit of reference board (R10 clap, R02 flip, R10 face, R05 and R06 throws); patched CLI copy (upload MIME fix)",
+  "date": "2026-11-29",
+  "input_image": "c:\\Projects\\Web\\mamak-mania-2d\\assets\\_raw\\task-20261129-07\\boards\\anneh_ref_board.png"
+}

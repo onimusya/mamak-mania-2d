@@ -1,0 +1,84 @@
+{
+  "ok": true,
+  "input": "C:\\Projects\\Web\\mamak-mania-2d\\assets\\_raw\\task-20261129-07\\built\\anneh_throw.src.png",
+  "png": "C:\\Projects\\Web\\mamak-mania-2d\\.worktrees\\task-20261129-07\\assets\\sprites\\characters\\anneh_throw.png",
+  "json": "C:\\Projects\\Web\\mamak-mania-2d\\.worktrees\\task-20261129-07\\assets\\sprites\\characters\\anneh_throw.json",
+  "name": "anneh_throw",
+  "kind": "character",
+  "warnings": [],
+  "key": [
+    255,
+    0,
+    255
+  ],
+  "sourceOpaqueShare": 0.2723,
+  "grid": {
+    "x": null,
+    "y": null
+  },
+  "nativeSize": [
+    1152,
+    480
+  ],
+  "cuts": [
+    0,
+    384,
+    768,
+    1152
+  ],
+  "contentNative": [
+    [
+      343,
+      355
+    ],
+    [
+      319,
+      332
+    ],
+    [
+      219,
+      379
+    ]
+  ],
+  "nativePerTargetPixel": 6.0,
+  "frames": [
+    {
+      "contentTarget": [
+        57,
+        59
+      ],
+      "nativePerPixel": [
+        6.018,
+        6.017
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        53,
+        55
+      ],
+      "nativePerPixel": [
+        6.019,
+        6.036
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        36,
+        63
+      ],
+      "nativePerPixel": [
+        6.083,
+        6.016
+      ],
+      "colours": 24
+    }
+  ],
+  "strayPixelsRemoved": 0,
+  "outlinePixelsSet": 538,
+  "coloursMerged": 80,
+  "align": "bottom",
+  "seconds": 0.55
+}

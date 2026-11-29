@@ -1,0 +1,100 @@
+{
+  "ok": true,
+  "input": "C:\\Projects\\Web\\mamak-mania-2d\\assets\\_raw\\task-20261129-07\\built\\anneh_amuk_idle.src.png",
+  "png": "C:\\Projects\\Web\\mamak-mania-2d\\.worktrees\\task-20261129-07\\assets\\sprites\\characters\\anneh_amuk_idle.png",
+  "json": "C:\\Projects\\Web\\mamak-mania-2d\\.worktrees\\task-20261129-07\\assets\\sprites\\characters\\anneh_amuk_idle.json",
+  "name": "anneh_amuk_idle",
+  "kind": "character",
+  "warnings": [],
+  "key": [
+    255,
+    0,
+    255
+  ],
+  "sourceOpaqueShare": 0.3595,
+  "grid": {
+    "x": null,
+    "y": null
+  },
+  "nativeSize": [
+    1536,
+    480
+  ],
+  "cuts": [
+    0,
+    384,
+    768,
+    1152,
+    1536
+  ],
+  "contentNative": [
+    [
+      295,
+      409
+    ],
+    [
+      287,
+      409
+    ],
+    [
+      297,
+      409
+    ],
+    [
+      281,
+      409
+    ]
+  ],
+  "nativePerTargetPixel": 6.0,
+  "frames": [
+    {
+      "contentTarget": [
+        49,
+        68
+      ],
+      "nativePerPixel": [
+        6.02,
+        6.015
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        48,
+        68
+      ],
+      "nativePerPixel": [
+        5.979,
+        6.015
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        49,
+        68
+      ],
+      "nativePerPixel": [
+        6.061,
+        6.015
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        47,
+        68
+      ],
+      "nativePerPixel": [
+        5.979,
+        6.015
+      ],
+      "colours": 24
+    }
+  ],
+  "strayPixelsRemoved": 0,
+  "outlinePixelsSet": 959,
+  "coloursMerged": 105,
+  "align": "bottom",
+  "seconds": 0.78
+}

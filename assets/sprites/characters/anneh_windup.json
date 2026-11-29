@@ -1,0 +1,31 @@
+{
+  "frameWidth": 64,
+  "frameHeight": 80,
+  "frames": 3,
+  "fps": 12,
+  "loop": false,
+  "anchor": {
+    "x": 32.0,
+    "y": 79
+  },
+  "squashFrames": [
+    0,
+    2
+  ],
+  "ground": true,
+  "hand": [
+    {
+      "x": 8,
+      "y": 43
+    },
+    {
+      "x": 10,
+      "y": 27
+    },
+    {
+      "x": 14,
+      "y": 14
+    }
+  ],
+  "releaseFrame": null
+}

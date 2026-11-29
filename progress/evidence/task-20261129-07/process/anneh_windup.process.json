@@ -1,0 +1,84 @@
+{
+  "ok": true,
+  "input": "C:\\Projects\\Web\\mamak-mania-2d\\assets\\_raw\\task-20261129-07\\built\\anneh_windup.src.png",
+  "png": "C:\\Projects\\Web\\mamak-mania-2d\\.worktrees\\task-20261129-07\\assets\\sprites\\characters\\anneh_windup.png",
+  "json": "C:\\Projects\\Web\\mamak-mania-2d\\.worktrees\\task-20261129-07\\assets\\sprites\\characters\\anneh_windup.json",
+  "name": "anneh_windup",
+  "kind": "character",
+  "warnings": [],
+  "key": [
+    255,
+    0,
+    255
+  ],
+  "sourceOpaqueShare": 0.3005,
+  "grid": {
+    "x": null,
+    "y": null
+  },
+  "nativeSize": [
+    1152,
+    480
+  ],
+  "cuts": [
+    0,
+    384,
+    768,
+    1152
+  ],
+  "contentNative": [
+    [
+      319,
+      391
+    ],
+    [
+      298,
+      362
+    ],
+    [
+      316,
+      421
+    ]
+  ],
+  "nativePerTargetPixel": 6.0,
+  "frames": [
+    {
+      "contentTarget": [
+        53,
+        65
+      ],
+      "nativePerPixel": [
+        6.019,
+        6.015
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        49,
+        60
+      ],
+      "nativePerPixel": [
+        6.082,
+        6.033
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        53,
+        70
+      ],
+      "nativePerPixel": [
+        5.962,
+        6.014
+      ],
+      "colours": 24
+    }
+  ],
+  "strayPixelsRemoved": 0,
+  "outlinePixelsSet": 548,
+  "coloursMerged": 85,
+  "align": "bottom",
+  "seconds": 0.75
+}

@@ -1,0 +1,100 @@
+{
+  "ok": true,
+  "input": "C:\\Projects\\Web\\mamak-mania-2d\\assets\\_raw\\task-20261129-07\\built\\anneh_pant.src.png",
+  "png": "C:\\Projects\\Web\\mamak-mania-2d\\.worktrees\\task-20261129-07\\assets\\sprites\\characters\\anneh_pant.png",
+  "json": "C:\\Projects\\Web\\mamak-mania-2d\\.worktrees\\task-20261129-07\\assets\\sprites\\characters\\anneh_pant.json",
+  "name": "anneh_pant",
+  "kind": "character",
+  "warnings": [],
+  "key": [
+    255,
+    0,
+    255
+  ],
+  "sourceOpaqueShare": 0.3469,
+  "grid": {
+    "x": null,
+    "y": null
+  },
+  "nativeSize": [
+    1536,
+    480
+  ],
+  "cuts": [
+    0,
+    384,
+    768,
+    1152,
+    1536
+  ],
+  "contentNative": [
+    [
+      261,
+      376
+    ],
+    [
+      261,
+      376
+    ],
+    [
+      259,
+      373
+    ],
+    [
+      260,
+      377
+    ]
+  ],
+  "nativePerTargetPixel": 6.0,
+  "frames": [
+    {
+      "contentTarget": [
+        44,
+        63
+      ],
+      "nativePerPixel": [
+        5.932,
+        5.968
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        44,
+        63
+      ],
+      "nativePerPixel": [
+        5.932,
+        5.968
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        43,
+        62
+      ],
+      "nativePerPixel": [
+        6.023,
+        6.016
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        43,
+        63
+      ],
+      "nativePerPixel": [
+        6.047,
+        5.984
+      ],
+      "colours": 24
+    }
+  ],
+  "strayPixelsRemoved": 0,
+  "outlinePixelsSet": 602,
+  "coloursMerged": 115,
+  "align": "bottom",
+  "seconds": 0.79
+}

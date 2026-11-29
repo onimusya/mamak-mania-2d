@@ -1,0 +1,132 @@
+{
+  "ok": true,
+  "input": "C:\\Projects\\Web\\mamak-mania-2d\\assets\\_raw\\task-20261129-07\\built\\anneh_idle_flip.src.png",
+  "png": "C:\\Projects\\Web\\mamak-mania-2d\\.worktrees\\task-20261129-07\\assets\\sprites\\characters\\anneh_idle_flip.png",
+  "json": "C:\\Projects\\Web\\mamak-mania-2d\\.worktrees\\task-20261129-07\\assets\\sprites\\characters\\anneh_idle_flip.json",
+  "name": "anneh_idle_flip",
+  "kind": "character",
+  "warnings": [],
+  "key": [
+    255,
+    0,
+    255
+  ],
+  "sourceOpaqueShare": 0.2801,
+  "grid": {
+    "x": null,
+    "y": null
+  },
+  "nativeSize": [
+    2304,
+    480
+  ],
+  "cuts": [
+    0,
+    384,
+    768,
+    1152,
+    1536,
+    1920,
+    2304
+  ],
+  "contentNative": [
+    [
+      233,
+      341
+    ],
+    [
+      272,
+      383
+    ],
+    [
+      252,
+      450
+    ],
+    [
+      307,
+      450
+    ],
+    [
+      263,
+      365
+    ],
+    [
+      284,
+      370
+    ]
+  ],
+  "nativePerTargetPixel": 6.0,
+  "frames": [
+    {
+      "contentTarget": [
+        39,
+        57
+      ],
+      "nativePerPixel": [
+        5.974,
+        5.982
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        45,
+        64
+      ],
+      "nativePerPixel": [
+        6.044,
+        5.984
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        42,
+        75
+      ],
+      "nativePerPixel": [
+        6.0,
+        6.0
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        51,
+        75
+      ],
+      "nativePerPixel": [
+        6.02,
+        6.0
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        44,
+        61
+      ],
+      "nativePerPixel": [
+        5.977,
+        5.984
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        48,
+        62
+      ],
+      "nativePerPixel": [
+        5.917,
+        5.968
+      ],
+      "colours": 24
+    }
+  ],
+  "strayPixelsRemoved": 1,
+  "outlinePixelsSet": 1155,
+  "coloursMerged": 177,
+  "align": "bottom",
+  "seconds": 1.17
+}

@@ -1,0 +1,84 @@
+{
+  "ok": true,
+  "input": "C:\\Projects\\Web\\mamak-mania-2d\\assets\\_raw\\task-20261129-07\\built\\anneh_react_drop.src.png",
+  "png": "C:\\Projects\\Web\\mamak-mania-2d\\.worktrees\\task-20261129-07\\assets\\sprites\\characters\\anneh_react_drop.png",
+  "json": "C:\\Projects\\Web\\mamak-mania-2d\\.worktrees\\task-20261129-07\\assets\\sprites\\characters\\anneh_react_drop.json",
+  "name": "anneh_react_drop",
+  "kind": "character",
+  "warnings": [],
+  "key": [
+    255,
+    0,
+    255
+  ],
+  "sourceOpaqueShare": 0.3976,
+  "grid": {
+    "x": null,
+    "y": null
+  },
+  "nativeSize": [
+    1152,
+    480
+  ],
+  "cuts": [
+    0,
+    384,
+    768,
+    1152
+  ],
+  "contentNative": [
+    [
+      292,
+      449
+    ],
+    [
+      277,
+      441
+    ],
+    [
+      271,
+      436
+    ]
+  ],
+  "nativePerTargetPixel": 6.5,
+  "frames": [
+    {
+      "contentTarget": [
+        45,
+        69
+      ],
+      "nativePerPixel": [
+        6.489,
+        6.507
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        43,
+        68
+      ],
+      "nativePerPixel": [
+        6.442,
+        6.485
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        42,
+        67
+      ],
+      "nativePerPixel": [
+        6.452,
+        6.507
+      ],
+      "colours": 24
+    }
+  ],
+  "strayPixelsRemoved": 0,
+  "outlinePixelsSet": 503,
+  "coloursMerged": 81,
+  "align": "bottom",
+  "seconds": 0.58
+}

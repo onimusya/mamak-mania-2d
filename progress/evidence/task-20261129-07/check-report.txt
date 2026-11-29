@@ -1,0 +1,101 @@
+PASS  assets\sprites\characters\anneh_amuk_idle.png  (character)
+  [ok  ] 1. alpha is binary (0 or 255)
+  [ok  ] 2. every opaque colour is in the master palette
+  [ok  ] 3. image size equals frame size x frame count
+  [ok  ] 4. ground animations keep the feet baseline on one row
+  [ok  ] 5. silhouette height varies at most 2 px between frames (squash frames excepted)
+  [ok  ] 6. no stray single pixels (sparkle VFX excepted)
+  [ok  ] 7. colour count per frame within the limit
+  [ok  ] 8. at least 90% of silhouette edge pixels use an outline or darkest-shade colour
+  [n/a ] 9. reference screens are true pixel art at their logical size (grid check at scale 1)
+PASS  assets\sprites\characters\anneh_amuk_transform.png  (character)
+  [ok  ] 1. alpha is binary (0 or 255)
+  [ok  ] 2. every opaque colour is in the master palette
+  [ok  ] 3. image size equals frame size x frame count
+  [ok  ] 4. ground animations keep the feet baseline on one row
+  [ok  ] 5. silhouette height varies at most 2 px between frames (squash frames excepted)
+  [ok  ] 6. no stray single pixels (sparkle VFX excepted)
+  [ok  ] 7. colour count per frame within the limit
+  [ok  ] 8. at least 90% of silhouette edge pixels use an outline or darkest-shade colour
+  [n/a ] 9. reference screens are true pixel art at their logical size (grid check at scale 1)
+PASS  assets\sprites\characters\anneh_happy.png  (character)
+  [ok  ] 1. alpha is binary (0 or 255)
+  [ok  ] 2. every opaque colour is in the master palette
+  [ok  ] 3. image size equals frame size x frame count
+  [ok  ] 4. ground animations keep the feet baseline on one row
+  [ok  ] 5. silhouette height varies at most 2 px between frames (squash frames excepted)
+  [ok  ] 6. no stray single pixels (sparkle VFX excepted)
+  [ok  ] 7. colour count per frame within the limit
+  [ok  ] 8. at least 90% of silhouette edge pixels use an outline or darkest-shade colour
+  [n/a ] 9. reference screens are true pixel art at their logical size (grid check at scale 1)
+PASS  assets\sprites\characters\anneh_idle_flip.png  (character)
+  [ok  ] 1. alpha is binary (0 or 255)
+  [ok  ] 2. every opaque colour is in the master palette
+  [ok  ] 3. image size equals frame size x frame count
+  [ok  ] 4. ground animations keep the feet baseline on one row
+  [ok  ] 5. silhouette height varies at most 2 px between frames (squash frames excepted)
+  [ok  ] 6. no stray single pixels (sparkle VFX excepted)
+  [ok  ] 7. colour count per frame within the limit
+  [ok  ] 8. at least 90% of silhouette edge pixels use an outline or darkest-shade colour
+  [n/a ] 9. reference screens are true pixel art at their logical size (grid check at scale 1)
+PASS  assets\sprites\characters\anneh_pant.png  (character)
+  [ok  ] 1. alpha is binary (0 or 255)
+  [ok  ] 2. every opaque colour is in the master palette
+  [ok  ] 3. image size equals frame size x frame count
+  [ok  ] 4. ground animations keep the feet baseline on one row
+  [ok  ] 5. silhouette height varies at most 2 px between frames (squash frames excepted)
+  [ok  ] 6. no stray single pixels (sparkle VFX excepted)
+  [ok  ] 7. colour count per frame within the limit
+  [ok  ] 8. at least 90% of silhouette edge pixels use an outline or darkest-shade colour
+  [n/a ] 9. reference screens are true pixel art at their logical size (grid check at scale 1)
+PASS  assets\sprites\characters\anneh_rapid_throw.png  (character)
+  [ok  ] 1. alpha is binary (0 or 255)
+  [ok  ] 2. every opaque colour is in the master palette
+  [ok  ] 3. image size equals frame size x frame count
+  [ok  ] 4. ground animations keep the feet baseline on one row
+  [ok  ] 5. silhouette height varies at most 2 px between frames (squash frames excepted)
+  [ok  ] 6. no stray single pixels (sparkle VFX excepted)
+  [ok  ] 7. colour count per frame within the limit
+  [ok  ] 8. at least 90% of silhouette edge pixels use an outline or darkest-shade colour
+  [n/a ] 9. reference screens are true pixel art at their logical size (grid check at scale 1)
+PASS  assets\sprites\characters\anneh_react_drop.png  (character)
+  [ok  ] 1. alpha is binary (0 or 255)
+  [ok  ] 2. every opaque colour is in the master palette
+  [ok  ] 3. image size equals frame size x frame count
+  [ok  ] 4. ground animations keep the feet baseline on one row
+  [ok  ] 5. silhouette height varies at most 2 px between frames (squash frames excepted)
+  [ok  ] 6. no stray single pixels (sparkle VFX excepted)
+  [ok  ] 7. colour count per frame within the limit
+  [ok  ] 8. at least 90% of silhouette edge pixels use an outline or darkest-shade colour
+  [n/a ] 9. reference screens are true pixel art at their logical size (grid check at scale 1)
+PASS  assets\sprites\characters\anneh_throw.png  (character)
+  [ok  ] 1. alpha is binary (0 or 255)
+  [ok  ] 2. every opaque colour is in the master palette
+  [ok  ] 3. image size equals frame size x frame count
+  [ok  ] 4. ground animations keep the feet baseline on one row
+  [ok  ] 5. silhouette height varies at most 2 px between frames (squash frames excepted)
+  [ok  ] 6. no stray single pixels (sparkle VFX excepted)
+  [ok  ] 7. colour count per frame within the limit
+  [ok  ] 8. at least 90% of silhouette edge pixels use an outline or darkest-shade colour
+  [n/a ] 9. reference screens are true pixel art at their logical size (grid check at scale 1)
+PASS  assets\sprites\characters\anneh_walk.png  (character)
+  [ok  ] 1. alpha is binary (0 or 255)
+  [ok  ] 2. every opaque colour is in the master palette
+  [ok  ] 3. image size equals frame size x frame count
+  [ok  ] 4. ground animations keep the feet baseline on one row
+  [ok  ] 5. silhouette height varies at most 2 px between frames (squash frames excepted)
+  [ok  ] 6. no stray single pixels (sparkle VFX excepted)
+  [ok  ] 7. colour count per frame within the limit
+  [ok  ] 8. at least 90% of silhouette edge pixels use an outline or darkest-shade colour
+  [n/a ] 9. reference screens are true pixel art at their logical size (grid check at scale 1)
+PASS  assets\sprites\characters\anneh_windup.png  (character)
+  [ok  ] 1. alpha is binary (0 or 255)
+  [ok  ] 2. every opaque colour is in the master palette
+  [ok  ] 3. image size equals frame size x frame count
+  [ok  ] 4. ground animations keep the feet baseline on one row
+  [ok  ] 5. silhouette height varies at most 2 px between frames (squash frames excepted)
+  [ok  ] 6. no stray single pixels (sparkle VFX excepted)
+  [ok  ] 7. colour count per frame within the limit
+  [ok  ] 8. at least 90% of silhouette edge pixels use an outline or darkest-shade colour
+  [n/a ] 9. reference screens are true pixel art at their logical size (grid check at scale 1)
+10/10 sheets passed
