@@ -345,8 +345,8 @@
       "id": "task-20261129-10",
       "number": 10,
       "title": "Environments and title art",
-      "folder": "testing",
-      "statusField": "testing",
+      "folder": "done",
+      "statusField": "done",
       "statusMatchesFolder": true,
       "phase": "1 Foundation (includes the Pasar Malam street)",
       "builder": "wf-coder (loads the `media-generation` skill)",
@@ -356,8 +356,8 @@
       "budget": "$10",
       "created": "2026-11-29",
       "started": "2026-11-29",
-      "finished": "",
-      "file": "docs/tasks/testing/task-20261129-10.md"
+      "finished": "2026-11-29",
+      "file": "docs/tasks/done/task-20261129-10.md"
     },
     {
       "id": "task-20261129-11",
@@ -669,11 +669,147 @@
   "taskCounts": {
     "pending": 21,
     "in-progress": 0,
-    "testing": 1,
-    "done": 5,
+    "testing": 0,
+    "done": 6,
     "failed": 0
   },
   "screenshots": [
+    {
+      "file": "evidence/task-20261129-10/critic-composites/critic-frame-strip-mamak.png",
+      "task": "task-20261129-10",
+      "screen": "critic-composites-critic-frame-strip-mamak",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-composites-critic-frame-strip-mamak from task-20261129-10"
+    },
+    {
+      "file": "evidence/task-20261129-10/critic-composites/critic-frame-strip-pasar.png",
+      "task": "task-20261129-10",
+      "screen": "critic-composites-critic-frame-strip-pasar",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-composites-critic-frame-strip-pasar from task-20261129-10"
+    },
+    {
+      "file": "evidence/task-20261129-10/critic-composites/critic-frame-strip-pasar_rain.png",
+      "task": "task-20261129-10",
+      "screen": "critic-composites-critic-frame-strip-pasar-rain",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-composites-critic-frame-strip-pasar-rain from task-20261129-10"
+    },
+    {
+      "file": "evidence/task-20261129-10/critic-composites/critic-frame-strip-title.png",
+      "task": "task-20261129-10",
+      "screen": "critic-composites-critic-frame-strip-title",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-composites-critic-frame-strip-title from task-20261129-10"
+    },
+    {
+      "file": "evidence/task-20261129-10/critic-composites/critic-overlay-frame-strips.png",
+      "task": "task-20261129-10",
+      "screen": "critic-composites-critic-overlay-frame-strips",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-composites-critic-overlay-frame-strips from task-20261129-10"
+    },
+    {
+      "file": "evidence/task-20261129-10/critic-composites/mamak-640.png",
+      "task": "task-20261129-10",
+      "screen": "critic-composites-mamak-640",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-composites-mamak-640 from task-20261129-10"
+    },
+    {
+      "file": "evidence/task-20261129-10/critic-composites/mamak-794.png",
+      "task": "task-20261129-10",
+      "screen": "critic-composites-mamak-794",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-composites-mamak-794 from task-20261129-10"
+    },
+    {
+      "file": "evidence/task-20261129-10/critic-composites/mamak-863.png",
+      "task": "task-20261129-10",
+      "screen": "critic-composites-mamak-863",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-composites-mamak-863 from task-20261129-10"
+    },
+    {
+      "file": "evidence/task-20261129-10/critic-composites/pasar-640.png",
+      "task": "task-20261129-10",
+      "screen": "critic-composites-pasar-640",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-composites-pasar-640 from task-20261129-10"
+    },
+    {
+      "file": "evidence/task-20261129-10/critic-composites/pasar-794.png",
+      "task": "task-20261129-10",
+      "screen": "critic-composites-pasar-794",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-composites-pasar-794 from task-20261129-10"
+    },
+    {
+      "file": "evidence/task-20261129-10/critic-composites/pasar-863.png",
+      "task": "task-20261129-10",
+      "screen": "critic-composites-pasar-863",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-composites-pasar-863 from task-20261129-10"
+    },
+    {
+      "file": "evidence/task-20261129-10/critic-composites/pasar_rain-640.png",
+      "task": "task-20261129-10",
+      "screen": "critic-composites-pasar-rain-640",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-composites-pasar-rain-640 from task-20261129-10"
+    },
+    {
+      "file": "evidence/task-20261129-10/critic-composites/pasar_rain-794.png",
+      "task": "task-20261129-10",
+      "screen": "critic-composites-pasar-rain-794",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-composites-pasar-rain-794 from task-20261129-10"
+    },
+    {
+      "file": "evidence/task-20261129-10/critic-composites/pasar_rain-863.png",
+      "task": "task-20261129-10",
+      "screen": "critic-composites-pasar-rain-863",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-composites-pasar-rain-863 from task-20261129-10"
+    },
+    {
+      "file": "evidence/task-20261129-10/critic-composites/title-640.png",
+      "task": "task-20261129-10",
+      "screen": "critic-composites-title-640",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-composites-title-640 from task-20261129-10"
+    },
+    {
+      "file": "evidence/task-20261129-10/critic-composites/title-794.png",
+      "task": "task-20261129-10",
+      "screen": "critic-composites-title-794",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-composites-title-794 from task-20261129-10"
+    },
+    {
+      "file": "evidence/task-20261129-10/critic-composites/title-863.png",
+      "task": "task-20261129-10",
+      "screen": "critic-composites-title-863",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-composites-title-863 from task-20261129-10"
+    },
     {
       "file": "evidence/task-20261129-10/item-probe-mamak.png",
       "task": "task-20261129-10",
@@ -4173,6 +4309,90 @@
       {
         "name": "check-report.json",
         "bytes": 61119
+      },
+      {
+        "name": "critic-animation.json",
+        "bytes": 2620
+      },
+      {
+        "name": "critic-check.txt",
+        "bytes": 38856
+      },
+      {
+        "name": "critic-composites/critic-frame-strip-mamak.png",
+        "bytes": 179125
+      },
+      {
+        "name": "critic-composites/critic-frame-strip-pasar.png",
+        "bytes": 143099
+      },
+      {
+        "name": "critic-composites/critic-frame-strip-pasar_rain.png",
+        "bytes": 160139
+      },
+      {
+        "name": "critic-composites/critic-frame-strip-title.png",
+        "bytes": 175789
+      },
+      {
+        "name": "critic-composites/critic-overlay-frame-strips.png",
+        "bytes": 291167
+      },
+      {
+        "name": "critic-composites/mamak-640.png",
+        "bytes": 94760
+      },
+      {
+        "name": "critic-composites/mamak-794.png",
+        "bytes": 119379
+      },
+      {
+        "name": "critic-composites/mamak-863.png",
+        "bytes": 127477
+      },
+      {
+        "name": "critic-composites/pasar-640.png",
+        "bytes": 82074
+      },
+      {
+        "name": "critic-composites/pasar-794.png",
+        "bytes": 101135
+      },
+      {
+        "name": "critic-composites/pasar-863.png",
+        "bytes": 108235
+      },
+      {
+        "name": "critic-composites/pasar_rain-640.png",
+        "bytes": 84796
+      },
+      {
+        "name": "critic-composites/pasar_rain-794.png",
+        "bytes": 104524
+      },
+      {
+        "name": "critic-composites/pasar_rain-863.png",
+        "bytes": 112162
+      },
+      {
+        "name": "critic-composites/title-640.png",
+        "bytes": 107877
+      },
+      {
+        "name": "critic-composites/title-794.png",
+        "bytes": 133881
+      },
+      {
+        "name": "critic-composites/title-863.png",
+        "bytes": 141694
+      },
+      {
+        "name": "critic-ledger.json",
+        "bytes": 125
+      },
+      {
+        "name": "critic-render-report.json",
+        "bytes": 3440
       },
       {
         "name": "env-metrics.json",

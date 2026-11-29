@@ -1,0 +1,159 @@
+{
+  "renderer": "independent frame comparison",
+  "animatedSheets": [
+    {
+      "sheet": "bg_mamak_clock_hands",
+      "frames": 12,
+      "fps": 1,
+      "uniqueFrames": 12,
+      "changedPixelsToNextFrame": [
+        22,
+        18,
+        22,
+        22,
+        18,
+        22,
+        22,
+        18,
+        22,
+        16,
+        13,
+        21
+      ]
+    },
+    {
+      "sheet": "bg_mamak_fan",
+      "frames": 4,
+      "fps": 12,
+      "uniqueFrames": 4,
+      "changedPixelsToNextFrame": [
+        581,
+        932,
+        675,
+        1053
+      ]
+    },
+    {
+      "sheet": "bg_mamak_lights",
+      "frames": 4,
+      "fps": 3,
+      "uniqueFrames": 4,
+      "changedPixelsToNextFrame": [
+        659,
+        642,
+        661,
+        678
+      ]
+    },
+    {
+      "sheet": "bg_mamak_tubes",
+      "frames": 4,
+      "fps": 12,
+      "uniqueFrames": 3,
+      "changedPixelsToNextFrame": [
+        1071,
+        1071,
+        1071,
+        1071
+      ]
+    },
+    {
+      "sheet": "bg_mamak_tv",
+      "frames": 4,
+      "fps": 3,
+      "uniqueFrames": 4,
+      "changedPixelsToNextFrame": [
+        1044,
+        1109,
+        962,
+        1135
+      ]
+    },
+    {
+      "sheet": "bg_pasar_bulbs",
+      "frames": 4,
+      "fps": 3,
+      "uniqueFrames": 4,
+      "changedPixelsToNextFrame": [
+        1007,
+        1007,
+        1027,
+        1027
+      ]
+    },
+    {
+      "sheet": "bg_pasar_drips",
+      "frames": 4,
+      "fps": 8,
+      "uniqueFrames": 4,
+      "changedPixelsToNextFrame": [
+        54,
+        54,
+        54,
+        54
+      ]
+    },
+    {
+      "sheet": "bg_pasar_puddles",
+      "frames": 4,
+      "fps": 4,
+      "uniqueFrames": 4,
+      "changedPixelsToNextFrame": [
+        490,
+        514,
+        402,
+        378
+      ]
+    },
+    {
+      "sheet": "bg_pasar_rain",
+      "frames": 4,
+      "fps": 12,
+      "uniqueFrames": 4,
+      "changedPixelsToNextFrame": [
+        1428,
+        1428,
+        1428,
+        1428
+      ]
+    },
+    {
+      "sheet": "bg_steam",
+      "frames": 6,
+      "fps": 8,
+      "uniqueFrames": 6,
+      "changedPixelsToNextFrame": [
+        537,
+        583,
+        646,
+        533,
+        505,
+        337
+      ]
+    },
+    {
+      "sheet": "bg_title_lights",
+      "frames": 4,
+      "fps": 3,
+      "uniqueFrames": 4,
+      "changedPixelsToNextFrame": [
+        1009,
+        1013,
+        1060,
+        1052
+      ]
+    },
+    {
+      "sheet": "bg_title_stars",
+      "frames": 4,
+      "fps": 3,
+      "uniqueFrames": 4,
+      "changedPixelsToNextFrame": [
+        61,
+        62,
+        68,
+        69
+      ]
+    }
+  ]
+}

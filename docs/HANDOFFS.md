@@ -79,3 +79,17 @@ pm run progress (scripts/progress/update.mjs, idempotent, --check); critic tools
 - Commits: c0a9f21 feat: pipeline, checker, previews, research; 0706bd7, 54be247, f3aa468, ee3c02d fixes from the critic's failed rounds; plus the finalize commit.
 - Biggest remaining gap: fine, grid-free source art remains lossy when reduced to game resolution. Later asset tasks should prompt for chunkier source pixels and inspect the generated previews.
 - Next: asset tasks that need sprites (06 onward) run their sheets through `scripts/assets/pixelart` and request chunkier source pixels.
+
+## 2026-11-29 · task-20261129-10 · Environments and title art
+- Status: done (critic PASS on the first critic run; no fail attempts)
+- Builder: wf-coder (claude-sonnet-5.5)
+- Critic: wf-code-reviewer (gpt-5.6-terra), fresh context, PASS. Judges: n/a (no visual A/B judging was required by the task). Setup, finalize and merge: wf-coder (claude-haiku-5.5)
+- What was done:
+  - 29 background sheets in assets/backgrounds/ for the Mamak interior (static layers, fan, lights, tubes, TV, curry steam, clock hands), the title exterior (sky, storefront with sign, stars, string lights) and Pasar Malam (sky, facades, stalls, three crowd rows, road, bulbs, burger steam, dry and rain variants with drips and puddles).
+  - gpt-image-2 generated the base scenes and animation grids; scripts/assets/env_build.py palette-locks them and cuts the layers. All 29 sheets pass scripts/assets/check.py.
+  - Critic re-rendered 12 composites (4 scenes at 640, 794 and 863 px wide) and confirmed each is fully covered to its edges. Mamak play-volume edge share is 0.4293 against reference R05 0.5263; Pasar rain is 0.3948 against R15 0.5457.
+- Evidence: progress/evidence/task-20261129-10/ (critic-check.txt, critic-animation.json, critic-ledger.json, critic-render-report.json, critic-composites/, plus the builder files check-report.json, env-metrics.json, layer-contact-sheet.webp, item probes and composites)
+- Ledger: $1.498 for this task (7 gpt-image-2 calls at $0.214), under the $10 cap.
+- Commits: efb9fce feat(task-20261129-10): environment layers (builder, to testing); this commit: docs(task-20261129-10): critic PASS, move to done
+- Biggest remaining gap: task 09 must validate its real dark bomb sprite over the dark Pasar crowd and night gaps. The sample probe gives a minimum OKLab distance of 0.037 at 4 of 11 Pasar rain positions, and no real item sprite exists yet.
+- Next: task 09 (gameplay items) checks the real bomb sprite against the Pasar crowd and rain layers, using the contact sheet and the item probe method from this task.

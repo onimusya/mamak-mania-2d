@@ -1,0 +1,124 @@
+{
+  "renderer": "scripts/assets/env_composite.py --scene all --frame 0",
+  "files": [
+    {
+      "file": "critic-frame-strip-mamak.png",
+      "width": 3456,
+      "height": 360,
+      "bytes": 179125,
+      "sha256": "095e1e6fd93b2a15cb4e3339e08439772d30ace5436f496137522ae6d07dccdf"
+    },
+    {
+      "file": "critic-frame-strip-pasar.png",
+      "width": 3456,
+      "height": 360,
+      "bytes": 143099,
+      "sha256": "e2fae0b0880df9630bedc0f506cba94f636063db7683eea5b115218a127b6f95"
+    },
+    {
+      "file": "critic-frame-strip-pasar_rain.png",
+      "width": 3456,
+      "height": 360,
+      "bytes": 160139,
+      "sha256": "6fd6f73f4ecdfb9626e67fca6f2dc7169f7926c47d840cc8b4ae36effd1fb546"
+    },
+    {
+      "file": "critic-frame-strip-title.png",
+      "width": 3456,
+      "height": 360,
+      "bytes": 175789,
+      "sha256": "2fa63e93e769c420b47ce819d6dc47cc451afb38c569e0780a0406e6ff8950a2"
+    },
+    {
+      "file": "critic-overlay-frame-strips.png",
+      "width": 13824,
+      "height": 5096,
+      "bytes": 291167,
+      "sha256": "a46b760178090a9df89f144419b637186dddd9bf70bc2366edca9238d696beb0"
+    },
+    {
+      "file": "mamak-640.png",
+      "width": 640,
+      "height": 360,
+      "bytes": 94760,
+      "sha256": "d3a5e5d5ad6e97b17d8a03d9827e9fd5fcafce344109fd62c87aa92bf3ee5488"
+    },
+    {
+      "file": "mamak-794.png",
+      "width": 794,
+      "height": 360,
+      "bytes": 119379,
+      "sha256": "876ba6c9b563fed1aa1042d056a6e89c30549cb21c5594c9c4765478053769c6"
+    },
+    {
+      "file": "mamak-863.png",
+      "width": 863,
+      "height": 360,
+      "bytes": 127477,
+      "sha256": "55f130dcfa81be49612ea6b57c7e6c3cc53cf381dc1677251779a8c722815de9"
+    },
+    {
+      "file": "pasar-640.png",
+      "width": 640,
+      "height": 360,
+      "bytes": 82074,
+      "sha256": "60def0d86e203c884354c5fced21e3898f17f7407e02700c4b17da7e969a3f17"
+    },
+    {
+      "file": "pasar-794.png",
+      "width": 794,
+      "height": 360,
+      "bytes": 101135,
+      "sha256": "658d0d356afbbce0c03f029aa1d597c060e21b00159524251663aafe57ca463b"
+    },
+    {
+      "file": "pasar-863.png",
+      "width": 863,
+      "height": 360,
+      "bytes": 108235,
+      "sha256": "18d6b19a4af3ef69bece018e5f65e773712abcc19b8b70b3fe714d2f24ccddab"
+    },
+    {
+      "file": "pasar_rain-640.png",
+      "width": 640,
+      "height": 360,
+      "bytes": 84796,
+      "sha256": "0fdebdda220c4cd9dc616628b62e428df5ecc8924205de997157ba98f125855c"
+    },
+    {
+      "file": "pasar_rain-794.png",
+      "width": 794,
+      "height": 360,
+      "bytes": 104524,
+      "sha256": "9c7ef14b34c20242d558d5e0b73d098be3235db5980dd42ab0c5ff49489526b3"
+    },
+    {
+      "file": "pasar_rain-863.png",
+      "width": 863,
+      "height": 360,
+      "bytes": 112162,
+      "sha256": "ecf9abeb04550d05b9559ae9cb581e8720226130fa052d8db73f42597af8b425"
+    },
+    {
+      "file": "title-640.png",
+      "width": 640,
+      "height": 360,
+      "bytes": 107877,
+      "sha256": "99668a5570df97c46cd299e3d4bade1272e107f7e76b73bc540b714a3aebfb2f"
+    },
+    {
+      "file": "title-794.png",
+      "width": 794,
+      "height": 360,
+      "bytes": 133881,
+      "sha256": "6abfd4ebab3ad2b8c33f28b047a34a051439403f8e5ac1c5c93b31c637e77c80"
+    },
+    {
+      "file": "title-863.png",
+      "width": 863,
+      "height": 360,
+      "bytes": 141694,
+      "sha256": "1e058bedaeddaa7e064c111cacac07c82e0531c073d9ff202c97ad6f89a6643e"
+    }
+  ]
+}
