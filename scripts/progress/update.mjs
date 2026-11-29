@@ -43,6 +43,15 @@ function readText(file) {
   return buf.toString('utf8');
 }
 
+const TEXT_EXT = /\.(json|txt|md|csv|svg|html|js|mjs|ts|log|yml|yaml)$/i;
+/** File size as committed: text files count LF line endings, so a CRLF checkout (.gitattributes is eol=lf) gives the same number as CI. */
+function committedSize(file) {
+  const buf = readFileSync(file);
+  if (!TEXT_EXT.test(file)) return buf.length;
+  let n = buf.length;
+  for (let i = 0; i + 1 < buf.length; i++) if (buf[i] === 0x0d && buf[i + 1] === 0x0a) n--;
+  return n;
+}
 const posix = (p) => p.split(sep).join('/');
 const clean = (s) => s.replace(/\*\*/g, '').replace(/`/g, '').trim();
 const taskNumber = (id) => Number((/-(\d+)$/.exec(id) ?? [])[1] ?? 0);
@@ -218,7 +227,7 @@ function scanEvidence() {
     evidence[task] = [];
     for (const full of listFiles(dir)) {
       const rel = posix(relative(dir, full));
-      evidence[task].push({ name: rel, bytes: statSync(full).size });
+      evidence[task].push({ name: rel, bytes: committedSize(full) });
       if (IMAGE_EXT.test(rel)) screenshots.push(guessScreenshot(rel, task));
       const t = parseTestFile(task, rel, full);
       if (t) tests.push({ ...t, task, file: `evidence/${task}/${rel}`, source: 'evidence' });

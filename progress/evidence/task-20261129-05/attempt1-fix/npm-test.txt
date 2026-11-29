@@ -1,0 +1,13 @@
+
+> mamak-mania-2d@0.1.0 test
+> vitest run
+
+
+ RUN  v5.1.2 C:/Projects/Web/mamak-mania-2d/.worktrees/task-20261129-05
+
+
+ Test Files  4 passed (4)
+      Tests  11 passed (11)
+   Start at  11:37:36
+   Duration  13.36s (tests 94%, import 5%)
+

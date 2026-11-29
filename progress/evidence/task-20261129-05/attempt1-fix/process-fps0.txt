@@ -1,0 +1,15 @@
+﻿command: python scripts/assets/process.py assets/_raw/task-20261129-05/sample-item.png --name item_invalid_fps --frame-size 24x24 --fps 0 --out-dir <tmp>
+exit code: 2
+files written: (no output folder)
+usage: process.py [-h] --name NAME --frame-size FRAME_SIZE --out-dir OUT_DIR
+                  [--kind {character,item,hazard,vfx,icon,ui,logo,background}]
+                  [--frames FRAMES] [--fps FPS] [--loop LOOP]
+                  [--squash SQUASH] [--key KEY] [--key-tol KEY_TOL]
+                  [--margin MARGIN] [--margin-x MARGIN_X]
+                  [--content-size CONTENT_SIZE] [--fit {contain,exact}]
+                  [--align {bottom,centre}] [--scale SCALE] [--no-outline]
+                  [--ground GROUND] [--normalize-height NORMALIZE_HEIGHT]
+                  [--max-colours MAX_COLOURS] [--report REPORT]
+                  [--design DESIGN] [--overwrite]
+                  input
+process.py: error: --fps must be a positive number

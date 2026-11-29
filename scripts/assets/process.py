@@ -20,6 +20,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import math
 import re
 import sys
 from pathlib import Path
@@ -90,6 +91,22 @@ def main(argv: list[str] | None = None) -> int:
         ap.error("cannot tell the asset kind from the name; pass --kind")
     if args.frames < 1:
         ap.error("--frames must be at least 1")
+    if not math.isfinite(args.fps) or args.fps <= 0:
+        ap.error("--fps must be a positive number")
+    if min(args.frame_size) < 1:
+        ap.error("--frame-size must be positive in both directions")
+    if args.content_size is not None and min(args.content_size) < 1:
+        ap.error("--content-size must be positive in both directions")
+    if args.margin < 0 or (args.margin_x is not None and args.margin_x < 0):
+        ap.error("--margin and --margin-x must not be negative")
+    if args.scale is not None and (not math.isfinite(args.scale) or args.scale <= 0):
+        ap.error("--scale must be a positive number")
+    if not math.isfinite(args.key_tol) or args.key_tol < 0:
+        ap.error("--key-tol must not be negative")
+    if args.max_colours is not None and args.max_colours < 1:
+        ap.error("--max-colours must be at least 1")
+    if any(i < 0 or i >= args.frames for i in args.squash):
+        ap.error("--squash has an index outside 0..frames-1")
     outputs = [args.out_dir / f"{args.name}.png", args.out_dir / f"{args.name}.json"]
     existing = [str(p) for p in outputs if p.exists()]
     if existing and not args.overwrite:

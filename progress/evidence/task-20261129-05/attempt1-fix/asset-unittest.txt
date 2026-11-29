@@ -1,0 +1,12 @@
+python : ..................................................
+At line:1 char:200
++ ... t.txt; $o = python -m unittest discover -s tests/assets -p "test_*.py ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (.................................:String 
+   ) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+----------------------------------------------------------------------
+Ran 50 tests in 12.375s
+
+OK

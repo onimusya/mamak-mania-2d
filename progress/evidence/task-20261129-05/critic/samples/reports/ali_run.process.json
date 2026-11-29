@@ -1,0 +1,105 @@
+{
+  "ok": true,
+  "input": "C:\\Projects\\Web\\mamak-mania-2d\\assets\\_raw\\task-20261129-05\\sample-character-strip.png",
+  "png": "progress\\evidence\\task-20261129-05\\critic\\samples\\sprites\\characters\\ali_run.png",
+  "json": "progress\\evidence\\task-20261129-05\\critic\\samples\\sprites\\characters\\ali_run.json",
+  "name": "ali_run",
+  "kind": "character",
+  "warnings": [
+    "frame 0: height 56px normalised to 54px",
+    "frame 1: height 50px normalised to 54px",
+    "frame 2: height 56px normalised to 54px",
+    "frame 3: height 51px normalised to 54px"
+  ],
+  "key": [
+    255,
+    0,
+    255
+  ],
+  "sourceOpaqueShare": 0.2682,
+  "grid": {
+    "x": null,
+    "y": null
+  },
+  "nativeSize": [
+    1536,
+    512
+  ],
+  "cuts": [
+    0,
+    384,
+    768,
+    1152,
+    1536
+  ],
+  "contentNative": [
+    [
+      267,
+      416
+    ],
+    [
+      324,
+      373
+    ],
+    [
+      277,
+      419
+    ],
+    [
+      320,
+      378
+    ]
+  ],
+  "nativePerTargetPixel": 7.4821,
+  "frames": [
+    {
+      "contentTarget": [
+        35,
+        54
+      ],
+      "nativePerPixel": [
+        7.629,
+        7.704
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        47,
+        54
+      ],
+      "nativePerPixel": [
+        6.894,
+        6.907
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        36,
+        54
+      ],
+      "nativePerPixel": [
+        7.694,
+        7.759
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        46,
+        54
+      ],
+      "nativePerPixel": [
+        6.957,
+        7.0
+      ],
+      "colours": 24
+    }
+  ],
+  "strayPixelsRemoved": 0,
+  "outlinePixelsSet": 714,
+  "coloursMerged": 64,
+  "align": "bottom",
+  "seconds": 1.04
+}

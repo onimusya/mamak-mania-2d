@@ -164,5 +164,38 @@ class Naming(unittest.TestCase):
         self.assertEqual(tuple(synth.colour("ink-warm")), (0x2B, 0x1B, 0x17))
 
 
+class ProcessCli(unittest.TestCase):
+    """Invalid metadata inputs must exit non-zero and write nothing (a later `check` would reject the output)."""
+
+    def run_cli(self, *extra: str) -> tuple[int, list[str]]:
+        import contextlib
+        import io
+        import process as process_cli
+        with tempfile.TemporaryDirectory() as tmp:
+            src = Path(tmp) / "raw.png"
+            Image.fromarray(fake_ai_strip([synth.textured_frame()], block=10.0)).save(src)
+            out = Path(tmp) / "out"
+            argv = [str(src), "--name", "item_test", "--frame-size", "24x24", "--key", "magenta", "--out-dir", str(out), *extra]
+            with contextlib.redirect_stderr(io.StringIO()), contextlib.redirect_stdout(io.StringIO()):
+                try:
+                    code = process_cli.main(argv)
+                except SystemExit as exc:
+                    code = int(exc.code or 0)
+            written = sorted(p.name for p in out.glob("*")) if out.exists() else []
+        return code, written
+
+    def test_valid_call_writes_both_files(self):
+        code, written = self.run_cli("--fps", "12")
+        self.assertEqual(code, 0)
+        self.assertEqual(written, ["item_test.json", "item_test.png"])
+
+    def test_bad_values_exit_non_zero_and_write_nothing(self):
+        for extra in (("--fps", "0"), ("--fps", "-3"), ("--fps", "nan"), ("--fps", "inf"), ("--frames", "0"),
+                      ("--margin", "-1"), ("--scale", "0"), ("--max-colours", "0"), ("--squash", "5")):
+            code, written = self.run_cli(*extra)
+            self.assertNotEqual(code, 0, extra)
+            self.assertEqual(written, [], extra)
+
+
 if __name__ == "__main__":
     unittest.main()

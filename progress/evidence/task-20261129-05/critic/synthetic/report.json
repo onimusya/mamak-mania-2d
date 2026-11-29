@@ -1,0 +1,336 @@
+{
+  "sheets": [
+    {
+      "file": "progress\\evidence\\task-20261129-05\\critic\\synthetic\\critic_alpha_run.png",
+      "kind": null,
+      "ok": false,
+      "error": "cannot tell the asset kind from the name; pass --kind",
+      "checks": []
+    },
+    {
+      "file": "progress\\evidence\\task-20261129-05\\critic\\synthetic\\critic_baseline_run.png",
+      "kind": null,
+      "ok": false,
+      "error": "cannot tell the asset kind from the name; pass --kind",
+      "checks": []
+    },
+    {
+      "file": "progress\\evidence\\task-20261129-05\\critic\\synthetic\\critic_good_run.png",
+      "kind": null,
+      "ok": false,
+      "error": "cannot tell the asset kind from the name; pass --kind",
+      "checks": []
+    },
+    {
+      "file": "progress\\evidence\\task-20261129-05\\critic\\synthetic\\critic_height_run.png",
+      "kind": null,
+      "ok": false,
+      "error": "cannot tell the asset kind from the name; pass --kind",
+      "checks": []
+    },
+    {
+      "file": "progress\\evidence\\task-20261129-05\\critic\\synthetic\\critic_palette_run.png",
+      "kind": null,
+      "ok": false,
+      "error": "cannot tell the asset kind from the name; pass --kind",
+      "checks": []
+    },
+    {
+      "file": "progress\\evidence\\task-20261129-05\\critic\\synthetic\\critic_size_run.png",
+      "kind": null,
+      "ok": false,
+      "error": "cannot tell the asset kind from the name; pass --kind",
+      "checks": []
+    },
+    {
+      "file": "progress\\evidence\\task-20261129-05\\critic\\synthetic\\critic_stray_run.png",
+      "kind": null,
+      "ok": false,
+      "error": "cannot tell the asset kind from the name; pass --kind",
+      "checks": []
+    },
+    {
+      "file": "progress\\evidence\\task-20261129-05\\critic\\synthetic\\item_critic_colours.png",
+      "kind": "item",
+      "ok": false,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 17,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              24,
+              24
+            ],
+            "frames": 1
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "strays": 0
+          }
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "fail",
+          "problems": [
+            "over the 16-colour limit for item: frame 0: 17"
+          ],
+          "detail": {
+            "limit": 16,
+            "perFrame": [
+              17
+            ]
+          }
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "fail",
+          "problems": [
+            "frame 0: 6.6% of 76 edge pixels use an outline or darkest shade"
+          ],
+          "detail": {
+            "sharePerFrame": [
+              0.0658
+            ],
+            "required": 0.9
+          }
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "progress\\evidence\\task-20261129-05\\critic\\synthetic\\item_critic_outline.png",
+      "kind": "item",
+      "ok": false,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 2,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              24,
+              24
+            ],
+            "frames": 1
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "strays": 0
+          }
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "limit": 16,
+            "perFrame": [
+              2
+            ]
+          }
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "fail",
+          "problems": [
+            "frame 0: 0.0% of 72 edge pixels use an outline or darkest shade"
+          ],
+          "detail": {
+            "sharePerFrame": [
+              0.0
+            ],
+            "required": 0.9
+          }
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "progress\\evidence\\task-20261129-05\\critic\\synthetic\\R99-critic.desktop.png",
+      "kind": "reference",
+      "ok": false,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 1,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "fail",
+          "problems": [
+            "image is a 2x nearest-neighbour enlargement (blocks align at offset 0,0); the grid check fails at scale 1"
+          ],
+          "detail": {
+            "size": [
+              640,
+              360
+            ],
+            "logical": [
+              640,
+              360
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "passed": 0,
+  "failed": 10
+}

@@ -1,0 +1,62 @@
+{
+  "ok": true,
+  "input": "C:\\Projects\\Web\\mamak-mania-2d\\assets\\_raw\\task-20261129-05\\sample-item.png",
+  "png": "progress\\evidence\\task-20261129-05\\critic\\samples\\sprites\\items\\item_roti_canai.png",
+  "json": "progress\\evidence\\task-20261129-05\\critic\\samples\\sprites\\items\\item_roti_canai.json",
+  "name": "item_roti_canai",
+  "kind": "item",
+  "warnings": [],
+  "key": [
+    255,
+    0,
+    255
+  ],
+  "sourceOpaqueShare": 0.5312,
+  "grid": {
+    "x": {
+      "scale": 11.033,
+      "offset": 9.539,
+      "coherence": 0.963,
+      "edges": 233
+    },
+    "y": {
+      "scale": 11.149,
+      "offset": 10.381,
+      "coherence": 0.959,
+      "edges": 227
+    }
+  },
+  "nativeSize": [
+    93,
+    92
+  ],
+  "cuts": [
+    0,
+    93
+  ],
+  "contentNative": [
+    [
+      77,
+      74
+    ]
+  ],
+  "nativePerTargetPixel": 3.5,
+  "frames": [
+    {
+      "contentTarget": [
+        22,
+        21
+      ],
+      "nativePerPixel": [
+        3.5,
+        3.524
+      ],
+      "colours": 14
+    }
+  ],
+  "strayPixelsRemoved": 0,
+  "outlinePixelsSet": 83,
+  "coloursMerged": 0,
+  "align": "centre",
+  "seconds": 0.51
+}
