@@ -1,0 +1,418 @@
+{
+ "new": {
+  "anneh_idle_flip": {
+   "pairs": [
+    {
+     "from": 0,
+     "to": 1,
+     "changedAligned": 1108,
+     "alphaChanges": 505,
+     "offset": [
+      0,
+      0
+     ],
+     "headBoxChanged": 13,
+     "headBoxAlpha": 13,
+     "headBoxOffset": [
+      0,
+      1
+     ]
+    },
+    {
+     "from": 1,
+     "to": 2,
+     "changedAligned": 932,
+     "alphaChanges": 547,
+     "offset": [
+      0,
+      0
+     ],
+     "headBoxChanged": 16,
+     "headBoxAlpha": 13,
+     "headBoxOffset": [
+      0,
+      1
+     ]
+    },
+    {
+     "from": 2,
+     "to": 3,
+     "changedAligned": 1020,
+     "alphaChanges": 631,
+     "offset": [
+      0,
+      0
+     ],
+     "headBoxChanged": 44,
+     "headBoxAlpha": 34,
+     "headBoxOffset": [
+      0,
+      -1
+     ]
+    },
+    {
+     "from": 3,
+     "to": 4,
+     "changedAligned": 1207,
+     "alphaChanges": 589,
+     "offset": [
+      0,
+      0
+     ],
+     "headBoxChanged": 54,
+     "headBoxAlpha": 46,
+     "headBoxOffset": [
+      0,
+      -2
+     ]
+    },
+    {
+     "from": 4,
+     "to": 5,
+     "changedAligned": 715,
+     "alphaChanges": 122,
+     "offset": [
+      0,
+      1
+     ],
+     "headBoxChanged": 0,
+     "headBoxAlpha": 0,
+     "headBoxOffset": [
+      0,
+      1
+     ]
+    },
+    {
+     "from": 5,
+     "to": 0,
+     "changedAligned": 177,
+     "alphaChanges": 38,
+     "offset": [
+      0,
+      0
+     ],
+     "headBoxChanged": 0,
+     "headBoxAlpha": 0,
+     "headBoxOffset": [
+      0,
+      0
+     ]
+    }
+   ],
+   "maxHeadBoxChanged": 54,
+   "meanHeadBoxChanged": 21.2
+  },
+  "anneh_walk": {
+   "pairs": [
+    {
+     "from": 0,
+     "to": 1,
+     "changedAligned": 540,
+     "alphaChanges": 274,
+     "offset": [
+      0,
+      -1
+     ],
+     "headBoxChanged": 0,
+     "headBoxAlpha": 0,
+     "headBoxOffset": [
+      0,
+      -1
+     ]
+    },
+    {
+     "from": 1,
+     "to": 2,
+     "changedAligned": 444,
+     "alphaChanges": 202,
+     "offset": [
+      0,
+      1
+     ],
+     "headBoxChanged": 0,
+     "headBoxAlpha": 0,
+     "headBoxOffset": [
+      0,
+      1
+     ]
+    },
+    {
+     "from": 2,
+     "to": 3,
+     "changedAligned": 391,
+     "alphaChanges": 251,
+     "offset": [
+      0,
+      0
+     ],
+     "headBoxChanged": 0,
+     "headBoxAlpha": 0,
+     "headBoxOffset": [
+      0,
+      0
+     ]
+    },
+    {
+     "from": 3,
+     "to": 4,
+     "changedAligned": 494,
+     "alphaChanges": 233,
+     "offset": [
+      0,
+      -1
+     ],
+     "headBoxChanged": 0,
+     "headBoxAlpha": 0,
+     "headBoxOffset": [
+      0,
+      -1
+     ]
+    },
+    {
+     "from": 4,
+     "to": 5,
+     "changedAligned": 410,
+     "alphaChanges": 177,
+     "offset": [
+      0,
+      1
+     ],
+     "headBoxChanged": 0,
+     "headBoxAlpha": 0,
+     "headBoxOffset": [
+      0,
+      1
+     ]
+    },
+    {
+     "from": 5,
+     "to": 0,
+     "changedAligned": 414,
+     "alphaChanges": 295,
+     "offset": [
+      0,
+      0
+     ],
+     "headBoxChanged": 0,
+     "headBoxAlpha": 0,
+     "headBoxOffset": [
+      0,
+      0
+     ]
+    }
+   ],
+   "maxHeadBoxChanged": 0,
+   "meanHeadBoxChanged": 0.0
+  },
+  "anneh_amuk_idle": {
+   "pairs": [
+    {
+     "from": 0,
+     "to": 1,
+     "changedAligned": 929,
+     "alphaChanges": 231,
+     "offset": [
+      -2,
+      0
+     ],
+     "headBoxChanged": 0,
+     "headBoxAlpha": 0,
+     "headBoxOffset": [
+      -2,
+      0
+     ]
+    },
+    {
+     "from": 1,
+     "to": 2,
+     "changedAligned": 937,
+     "alphaChanges": 241,
+     "offset": [
+      2,
+      0
+     ],
+     "headBoxChanged": 0,
+     "headBoxAlpha": 0,
+     "headBoxOffset": [
+      2,
+      0
+     ]
+    },
+    {
+     "from": 2,
+     "to": 3,
+     "changedAligned": 930,
+     "alphaChanges": 228,
+     "offset": [
+      -2,
+      0
+     ],
+     "headBoxChanged": 0,
+     "headBoxAlpha": 0,
+     "headBoxOffset": [
+      -2,
+      0
+     ]
+    },
+    {
+     "from": 3,
+     "to": 0,
+     "changedAligned": 948,
+     "alphaChanges": 260,
+     "offset": [
+      2,
+      0
+     ],
+     "headBoxChanged": 0,
+     "headBoxAlpha": 0,
+     "headBoxOffset": [
+      2,
+      0
+     ]
+    }
+   ],
+   "maxHeadBoxChanged": 0,
+   "meanHeadBoxChanged": 0.0
+  },
+  "anneh_rapid_throw": {
+   "pairs": [
+    {
+     "from": 0,
+     "to": 1,
+     "changedAligned": 612,
+     "alphaChanges": 179,
+     "offset": [
+      0,
+      0
+     ],
+     "headBoxChanged": 0,
+     "headBoxAlpha": 0,
+     "headBoxOffset": [
+      1,
+      0
+     ]
+    },
+    {
+     "from": 1,
+     "to": 2,
+     "changedAligned": 607,
+     "alphaChanges": 168,
+     "offset": [
+      0,
+      0
+     ],
+     "headBoxChanged": 0,
+     "headBoxAlpha": 0,
+     "headBoxOffset": [
+      1,
+      0
+     ]
+    },
+    {
+     "from": 2,
+     "to": 3,
+     "changedAligned": 595,
+     "alphaChanges": 155,
+     "offset": [
+      0,
+      0
+     ],
+     "headBoxChanged": 0,
+     "headBoxAlpha": 0,
+     "headBoxOffset": [
+      -1,
+      0
+     ]
+    },
+    {
+     "from": 3,
+     "to": 0,
+     "changedAligned": 637,
+     "alphaChanges": 220,
+     "offset": [
+      0,
+      0
+     ],
+     "headBoxChanged": 0,
+     "headBoxAlpha": 0,
+     "headBoxOffset": [
+      -1,
+      0
+     ]
+    }
+   ],
+   "maxHeadBoxChanged": 0,
+   "meanHeadBoxChanged": 0.0
+  },
+  "anneh_pant": {
+   "pairs": [
+    {
+     "from": 0,
+     "to": 1,
+     "changedAligned": 485,
+     "alphaChanges": 60,
+     "offset": [
+      0,
+      0
+     ],
+     "headBoxChanged": 3,
+     "headBoxAlpha": 3,
+     "headBoxOffset": [
+      0,
+      1
+     ]
+    },
+    {
+     "from": 1,
+     "to": 2,
+     "changedAligned": 511,
+     "alphaChanges": 84,
+     "offset": [
+      0,
+      0
+     ],
+     "headBoxChanged": 16,
+     "headBoxAlpha": 16,
+     "headBoxOffset": [
+      0,
+      1
+     ]
+    },
+    {
+     "from": 2,
+     "to": 3,
+     "changedAligned": 504,
+     "alphaChanges": 67,
+     "offset": [
+      0,
+      0
+     ],
+     "headBoxChanged": 21,
+     "headBoxAlpha": 3,
+     "headBoxOffset": [
+      0,
+      -1
+     ]
+    },
+    {
+     "from": 3,
+     "to": 0,
+     "changedAligned": 506,
+     "alphaChanges": 81,
+     "offset": [
+      0,
+      0
+     ],
+     "headBoxChanged": 32,
+     "headBoxAlpha": 16,
+     "headBoxOffset": [
+      0,
+      -1
+     ]
+    }
+   ],
+   "maxHeadBoxChanged": 32,
+   "meanHeadBoxChanged": 18.0
+  }
+ }
+}

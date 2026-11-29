@@ -291,8 +291,8 @@
       "id": "task-20261129-07",
       "number": 7,
       "title": "Anneh Rajan sprite sheets",
-      "folder": "pending",
-      "statusField": "pending",
+      "folder": "done",
+      "statusField": "done",
       "statusMatchesFolder": true,
       "phase": "1 Foundation",
       "builder": "wf-coder (loads the `media-generation` skill)",
@@ -301,9 +301,9 @@
       "dependsOn": "task-20261129-04 (user approved the style), task-20261129-05",
       "budget": "$10",
       "created": "2026-11-29",
-      "started": "",
-      "finished": "",
-      "file": "docs/tasks/pending/task-20261129-07.md"
+      "started": "2026-11-29",
+      "finished": "2026-11-29",
+      "file": "docs/tasks/done/task-20261129-07.md"
     },
     {
       "id": "task-20261129-08",
@@ -667,10 +667,10 @@
     }
   ],
   "taskCounts": {
-    "pending": 18,
+    "pending": 17,
     "in-progress": 0,
     "testing": 0,
-    "done": 9,
+    "done": 10,
     "failed": 0
   },
   "screenshots": [
@@ -1553,6 +1553,478 @@
       "viewport": "unknown",
       "caption": "",
       "alt": "Screenshot of vfx-contact-sheet from task-20261129-09"
+    },
+    {
+      "file": "evidence/task-20261129-07/anchor/anneh_amuk_anchor_model_sheet.webp",
+      "task": "task-20261129-07",
+      "screen": "anchor-anneh-amuk-anchor-model-sheet",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of anchor-anneh-amuk-anchor-model-sheet from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/anchor/anneh_anchor_model_sheet.webp",
+      "task": "task-20261129-07",
+      "screen": "anchor-anneh-anchor-model-sheet",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of anchor-anneh-anchor-model-sheet from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/review/anneh_amuk_idle.webp",
+      "task": "task-20261129-07",
+      "screen": "anneh-amuk-idle",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of anneh-amuk-idle from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/review/anneh_amuk_transform.webp",
+      "task": "task-20261129-07",
+      "screen": "anneh-amuk-transform",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of anneh-amuk-transform from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/review/anneh_happy.webp",
+      "task": "task-20261129-07",
+      "screen": "anneh-happy",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of anneh-happy from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/review/anneh_idle_flip.webp",
+      "task": "task-20261129-07",
+      "screen": "anneh-idle-flip",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of anneh-idle-flip from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/review/anneh_idle_flip_vs_R02.webp",
+      "task": "task-20261129-07",
+      "screen": "anneh-idle-flip-vs-r02",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of anneh-idle-flip-vs-r02 from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/review/anneh_pant.webp",
+      "task": "task-20261129-07",
+      "screen": "anneh-pant",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of anneh-pant from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/review/anneh_rapid_throw.webp",
+      "task": "task-20261129-07",
+      "screen": "anneh-rapid-throw",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of anneh-rapid-throw from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/review/anneh_react_drop.webp",
+      "task": "task-20261129-07",
+      "screen": "anneh-react-drop",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of anneh-react-drop from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/review/anneh_throw.webp",
+      "task": "task-20261129-07",
+      "screen": "anneh-throw",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of anneh-throw from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/review/anneh_walk.webp",
+      "task": "task-20261129-07",
+      "screen": "anneh-walk",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of anneh-walk from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/review/anneh_walk_vs_R05.webp",
+      "task": "task-20261129-07",
+      "screen": "anneh-walk-vs-r05",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of anneh-walk-vs-r05 from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/review/anneh_windup.webp",
+      "task": "task-20261129-07",
+      "screen": "anneh-windup",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of anneh-windup from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/contact-sheet.webp",
+      "task": "task-20261129-07",
+      "screen": "contact-sheet",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of contact-sheet from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/critic/attempt2/all-frame-strips.webp",
+      "task": "task-20261129-07",
+      "screen": "critic-attempt2-all-frame-strips",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-attempt2-all-frame-strips from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/critic/attempt2/diff-anneh_amuk_idle.webp",
+      "task": "task-20261129-07",
+      "screen": "critic-attempt2-diff-anneh-amuk-idle",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-attempt2-diff-anneh-amuk-idle from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/critic/attempt2/diff-anneh_amuk_transform.webp",
+      "task": "task-20261129-07",
+      "screen": "critic-attempt2-diff-anneh-amuk-transform",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-attempt2-diff-anneh-amuk-transform from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/critic/attempt2/diff-anneh_happy.webp",
+      "task": "task-20261129-07",
+      "screen": "critic-attempt2-diff-anneh-happy",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-attempt2-diff-anneh-happy from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/critic/attempt2/diff-anneh_idle_flip.webp",
+      "task": "task-20261129-07",
+      "screen": "critic-attempt2-diff-anneh-idle-flip",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-attempt2-diff-anneh-idle-flip from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/critic/attempt2/diff-anneh_pant.webp",
+      "task": "task-20261129-07",
+      "screen": "critic-attempt2-diff-anneh-pant",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-attempt2-diff-anneh-pant from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/critic/attempt2/diff-anneh_rapid_throw.webp",
+      "task": "task-20261129-07",
+      "screen": "critic-attempt2-diff-anneh-rapid-throw",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-attempt2-diff-anneh-rapid-throw from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/critic/attempt2/diff-anneh_react_drop.webp",
+      "task": "task-20261129-07",
+      "screen": "critic-attempt2-diff-anneh-react-drop",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-attempt2-diff-anneh-react-drop from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/critic/attempt2/diff-anneh_throw.webp",
+      "task": "task-20261129-07",
+      "screen": "critic-attempt2-diff-anneh-throw",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-attempt2-diff-anneh-throw from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/critic/attempt2/diff-anneh_walk.webp",
+      "task": "task-20261129-07",
+      "screen": "critic-attempt2-diff-anneh-walk",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-attempt2-diff-anneh-walk from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/critic/attempt2/diff-anneh_windup.webp",
+      "task": "task-20261129-07",
+      "screen": "critic-attempt2-diff-anneh-windup",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-attempt2-diff-anneh-windup from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/critic/attempt2/loop-differences.webp",
+      "task": "task-20261129-07",
+      "screen": "critic-attempt2-loop-differences",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-attempt2-loop-differences from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/critic/attempt2/release-hand-overlay.webp",
+      "task": "task-20261129-07",
+      "screen": "critic-attempt2-release-hand-overlay",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-attempt2-release-hand-overlay from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/critic/attempt2/same-scale-anneh-vs-ali.webp",
+      "task": "task-20261129-07",
+      "screen": "critic-attempt2-same-scale-anneh-vs-ali",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-attempt2-same-scale-anneh-vs-ali from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/critic/attempt2/strip-anneh_amuk_idle.webp",
+      "task": "task-20261129-07",
+      "screen": "critic-attempt2-strip-anneh-amuk-idle",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-attempt2-strip-anneh-amuk-idle from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/critic/attempt2/strip-anneh_amuk_transform.webp",
+      "task": "task-20261129-07",
+      "screen": "critic-attempt2-strip-anneh-amuk-transform",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-attempt2-strip-anneh-amuk-transform from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/critic/attempt2/strip-anneh_happy.webp",
+      "task": "task-20261129-07",
+      "screen": "critic-attempt2-strip-anneh-happy",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-attempt2-strip-anneh-happy from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/critic/attempt2/strip-anneh_idle_flip.webp",
+      "task": "task-20261129-07",
+      "screen": "critic-attempt2-strip-anneh-idle-flip",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-attempt2-strip-anneh-idle-flip from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/critic/attempt2/strip-anneh_pant.webp",
+      "task": "task-20261129-07",
+      "screen": "critic-attempt2-strip-anneh-pant",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-attempt2-strip-anneh-pant from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/critic/attempt2/strip-anneh_rapid_throw.webp",
+      "task": "task-20261129-07",
+      "screen": "critic-attempt2-strip-anneh-rapid-throw",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-attempt2-strip-anneh-rapid-throw from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/critic/attempt2/strip-anneh_react_drop.webp",
+      "task": "task-20261129-07",
+      "screen": "critic-attempt2-strip-anneh-react-drop",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-attempt2-strip-anneh-react-drop from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/critic/attempt2/strip-anneh_throw.webp",
+      "task": "task-20261129-07",
+      "screen": "critic-attempt2-strip-anneh-throw",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-attempt2-strip-anneh-throw from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/critic/attempt2/strip-anneh_walk.webp",
+      "task": "task-20261129-07",
+      "screen": "critic-attempt2-strip-anneh-walk",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-attempt2-strip-anneh-walk from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/critic/attempt2/strip-anneh_windup.webp",
+      "task": "task-20261129-07",
+      "screen": "critic-attempt2-strip-anneh-windup",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-attempt2-strip-anneh-windup from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/critic/diff-anneh_amuk_idle.webp",
+      "task": "task-20261129-07",
+      "screen": "critic-diff-anneh-amuk-idle",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-diff-anneh-amuk-idle from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/critic/diff-anneh_idle_flip.webp",
+      "task": "task-20261129-07",
+      "screen": "critic-diff-anneh-idle-flip",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-diff-anneh-idle-flip from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/critic/diff-anneh_pant.webp",
+      "task": "task-20261129-07",
+      "screen": "critic-diff-anneh-pant",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-diff-anneh-pant from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/critic/diff-anneh_rapid_throw.webp",
+      "task": "task-20261129-07",
+      "screen": "critic-diff-anneh-rapid-throw",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-diff-anneh-rapid-throw from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/critic/diff-anneh_walk.webp",
+      "task": "task-20261129-07",
+      "screen": "critic-diff-anneh-walk",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-diff-anneh-walk from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/critic/release-hand-overlay.webp",
+      "task": "task-20261129-07",
+      "screen": "critic-release-hand-overlay",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-release-hand-overlay from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/critic/scale-style-vs-ali.webp",
+      "task": "task-20261129-07",
+      "screen": "critic-scale-style-vs-ali",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-scale-style-vs-ali from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/critic/strip-anneh_amuk_idle.webp",
+      "task": "task-20261129-07",
+      "screen": "critic-strip-anneh-amuk-idle",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-strip-anneh-amuk-idle from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/critic/strip-anneh_amuk_transform.webp",
+      "task": "task-20261129-07",
+      "screen": "critic-strip-anneh-amuk-transform",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-strip-anneh-amuk-transform from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/critic/strip-anneh_happy.webp",
+      "task": "task-20261129-07",
+      "screen": "critic-strip-anneh-happy",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-strip-anneh-happy from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/critic/strip-anneh_idle_flip.webp",
+      "task": "task-20261129-07",
+      "screen": "critic-strip-anneh-idle-flip",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-strip-anneh-idle-flip from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/critic/strip-anneh_pant.webp",
+      "task": "task-20261129-07",
+      "screen": "critic-strip-anneh-pant",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-strip-anneh-pant from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/critic/strip-anneh_rapid_throw.webp",
+      "task": "task-20261129-07",
+      "screen": "critic-strip-anneh-rapid-throw",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-strip-anneh-rapid-throw from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/critic/strip-anneh_react_drop.webp",
+      "task": "task-20261129-07",
+      "screen": "critic-strip-anneh-react-drop",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-strip-anneh-react-drop from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/critic/strip-anneh_throw.webp",
+      "task": "task-20261129-07",
+      "screen": "critic-strip-anneh-throw",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-strip-anneh-throw from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/critic/strip-anneh_walk.webp",
+      "task": "task-20261129-07",
+      "screen": "critic-strip-anneh-walk",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-strip-anneh-walk from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/critic/strip-anneh_windup.webp",
+      "task": "task-20261129-07",
+      "screen": "critic-strip-anneh-windup",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-strip-anneh-windup from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/hands/anneh_rapid_throw.hands.png",
+      "task": "task-20261129-07",
+      "screen": "hands-anneh-rapid-throw-hands",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of hands-anneh-rapid-throw-hands from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/hands/anneh_throw.hands.png",
+      "task": "task-20261129-07",
+      "screen": "hands-anneh-throw-hands",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of hands-anneh-throw-hands from task-20261129-07"
+    },
+    {
+      "file": "evidence/task-20261129-07/hands/anneh_windup.hands.png",
+      "task": "task-20261129-07",
+      "screen": "hands-anneh-windup-hands",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of hands-anneh-windup-hands from task-20261129-07"
     },
     {
       "file": "evidence/task-20261129-06/review/ali_celebrate.webp",
@@ -5982,6 +6454,340 @@
       {
         "name": "review/ali_stun.webp",
         "bytes": 81156
+      }
+    ],
+    "task-20261129-07": [
+      {
+        "name": "anchor/anneh_amuk_anchor_model_sheet.webp",
+        "bytes": 68912
+      },
+      {
+        "name": "anchor/anneh_anchor_model_sheet.webp",
+        "bytes": 75338
+      },
+      {
+        "name": "check-report.json",
+        "bytes": 28143
+      },
+      {
+        "name": "check-report.txt",
+        "bytes": 13518
+      },
+      {
+        "name": "contact-sheet.webp",
+        "bytes": 246054
+      },
+      {
+        "name": "critic/attempt2/aligned-loop-metrics.json",
+        "bytes": 6240
+      },
+      {
+        "name": "critic/attempt2/aligned-loop-metrics.txt",
+        "bytes": 774
+      },
+      {
+        "name": "critic/attempt2/all-frame-strips.webp",
+        "bytes": 492610
+      },
+      {
+        "name": "critic/attempt2/check-report.json",
+        "bytes": 28143
+      },
+      {
+        "name": "critic/attempt2/check-report.txt",
+        "bytes": 13518
+      },
+      {
+        "name": "critic/attempt2/diff-anneh_amuk_idle.webp",
+        "bytes": 46240
+      },
+      {
+        "name": "critic/attempt2/diff-anneh_amuk_transform.webp",
+        "bytes": 65192
+      },
+      {
+        "name": "critic/attempt2/diff-anneh_happy.webp",
+        "bytes": 34946
+      },
+      {
+        "name": "critic/attempt2/diff-anneh_idle_flip.webp",
+        "bytes": 51712
+      },
+      {
+        "name": "critic/attempt2/diff-anneh_pant.webp",
+        "bytes": 32516
+      },
+      {
+        "name": "critic/attempt2/diff-anneh_rapid_throw.webp",
+        "bytes": 42292
+      },
+      {
+        "name": "critic/attempt2/diff-anneh_react_drop.webp",
+        "bytes": 24092
+      },
+      {
+        "name": "critic/attempt2/diff-anneh_throw.webp",
+        "bytes": 15746
+      },
+      {
+        "name": "critic/attempt2/diff-anneh_walk.webp",
+        "bytes": 54728
+      },
+      {
+        "name": "critic/attempt2/diff-anneh_windup.webp",
+        "bytes": 23060
+      },
+      {
+        "name": "critic/attempt2/independent-metrics.json",
+        "bytes": 23399
+      },
+      {
+        "name": "critic/attempt2/loop-differences.webp",
+        "bytes": 230920
+      },
+      {
+        "name": "critic/attempt2/release-hand-overlay.webp",
+        "bytes": 131264
+      },
+      {
+        "name": "critic/attempt2/same-scale-anneh-vs-ali.webp",
+        "bytes": 159822
+      },
+      {
+        "name": "critic/attempt2/strip-anneh_amuk_idle.webp",
+        "bytes": 58018
+      },
+      {
+        "name": "critic/attempt2/strip-anneh_amuk_transform.webp",
+        "bytes": 80364
+      },
+      {
+        "name": "critic/attempt2/strip-anneh_happy.webp",
+        "bytes": 45744
+      },
+      {
+        "name": "critic/attempt2/strip-anneh_idle_flip.webp",
+        "bytes": 66464
+      },
+      {
+        "name": "critic/attempt2/strip-anneh_pant.webp",
+        "bytes": 53202
+      },
+      {
+        "name": "critic/attempt2/strip-anneh_rapid_throw.webp",
+        "bytes": 54696
+      },
+      {
+        "name": "critic/attempt2/strip-anneh_react_drop.webp",
+        "bytes": 38550
+      },
+      {
+        "name": "critic/attempt2/strip-anneh_throw.webp",
+        "bytes": 27994
+      },
+      {
+        "name": "critic/attempt2/strip-anneh_walk.webp",
+        "bytes": 60980
+      },
+      {
+        "name": "critic/attempt2/strip-anneh_windup.webp",
+        "bytes": 36384
+      },
+      {
+        "name": "critic/check-report.txt",
+        "bytes": 13518
+      },
+      {
+        "name": "critic/diff-anneh_amuk_idle.webp",
+        "bytes": 4040
+      },
+      {
+        "name": "critic/diff-anneh_idle_flip.webp",
+        "bytes": 4330
+      },
+      {
+        "name": "critic/diff-anneh_pant.webp",
+        "bytes": 3698
+      },
+      {
+        "name": "critic/diff-anneh_rapid_throw.webp",
+        "bytes": 3714
+      },
+      {
+        "name": "critic/diff-anneh_walk.webp",
+        "bytes": 4316
+      },
+      {
+        "name": "critic/metrics.json",
+        "bytes": 13127
+      },
+      {
+        "name": "critic/release-hand-overlay.webp",
+        "bytes": 20518
+      },
+      {
+        "name": "critic/scale-style-vs-ali.webp",
+        "bytes": 9676
+      },
+      {
+        "name": "critic/strip-anneh_amuk_idle.webp",
+        "bytes": 6694
+      },
+      {
+        "name": "critic/strip-anneh_amuk_transform.webp",
+        "bytes": 10762
+      },
+      {
+        "name": "critic/strip-anneh_happy.webp",
+        "bytes": 6364
+      },
+      {
+        "name": "critic/strip-anneh_idle_flip.webp",
+        "bytes": 8972
+      },
+      {
+        "name": "critic/strip-anneh_pant.webp",
+        "bytes": 6666
+      },
+      {
+        "name": "critic/strip-anneh_rapid_throw.webp",
+        "bytes": 6960
+      },
+      {
+        "name": "critic/strip-anneh_react_drop.webp",
+        "bytes": 5582
+      },
+      {
+        "name": "critic/strip-anneh_throw.webp",
+        "bytes": 4958
+      },
+      {
+        "name": "critic/strip-anneh_walk.webp",
+        "bytes": 8232
+      },
+      {
+        "name": "critic/strip-anneh_windup.webp",
+        "bytes": 5472
+      },
+      {
+        "name": "critic-notes.md",
+        "bytes": 11182
+      },
+      {
+        "name": "frame-heights.txt",
+        "bytes": 591
+      },
+      {
+        "name": "hand-path.json",
+        "bytes": 995
+      },
+      {
+        "name": "hands/anneh_rapid_throw.hands.png",
+        "bytes": 15119
+      },
+      {
+        "name": "hands/anneh_throw.hands.png",
+        "bytes": 16116
+      },
+      {
+        "name": "hands/anneh_windup.hands.png",
+        "bytes": 20438
+      },
+      {
+        "name": "ledger.json",
+        "bytes": 217
+      },
+      {
+        "name": "loop-metrics.json",
+        "bytes": 12584
+      },
+      {
+        "name": "process/anneh_amuk_idle.process.json",
+        "bytes": 1590
+      },
+      {
+        "name": "process/anneh_amuk_transform.process.json",
+        "bytes": 2003
+      },
+      {
+        "name": "process/anneh_happy.process.json",
+        "bytes": 1574
+      },
+      {
+        "name": "process/anneh_idle_flip.process.json",
+        "bytes": 1981
+      },
+      {
+        "name": "process/anneh_pant.process.json",
+        "bytes": 1572
+      },
+      {
+        "name": "process/anneh_rapid_throw.process.json",
+        "bytes": 1597
+      },
+      {
+        "name": "process/anneh_react_drop.process.json",
+        "bytes": 1397
+      },
+      {
+        "name": "process/anneh_throw.process.json",
+        "bytes": 1372
+      },
+      {
+        "name": "process/anneh_walk.process.json",
+        "bytes": 1964
+      },
+      {
+        "name": "process/anneh_windup.process.json",
+        "bytes": 1381
+      },
+      {
+        "name": "review/anneh_amuk_idle.webp",
+        "bytes": 125086
+      },
+      {
+        "name": "review/anneh_amuk_transform.webp",
+        "bytes": 178514
+      },
+      {
+        "name": "review/anneh_happy.webp",
+        "bytes": 103356
+      },
+      {
+        "name": "review/anneh_idle_flip.webp",
+        "bytes": 151410
+      },
+      {
+        "name": "review/anneh_idle_flip_vs_R02.webp",
+        "bytes": 189418
+      },
+      {
+        "name": "review/anneh_pant.webp",
+        "bytes": 117766
+      },
+      {
+        "name": "review/anneh_rapid_throw.webp",
+        "bytes": 123272
+      },
+      {
+        "name": "review/anneh_react_drop.webp",
+        "bytes": 84004
+      },
+      {
+        "name": "review/anneh_throw.webp",
+        "bytes": 63396
+      },
+      {
+        "name": "review/anneh_walk.webp",
+        "bytes": 139368
+      },
+      {
+        "name": "review/anneh_walk_vs_R05.webp",
+        "bytes": 172328
+      },
+      {
+        "name": "review/anneh_windup.webp",
+        "bytes": 80880
       }
     ],
     "task-20261129-09": [

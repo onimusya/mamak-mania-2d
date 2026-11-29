@@ -163,3 +163,12 @@ pm run progress (scripts/progress/update.mjs, idempotent, --check); critic tools
 - Ledger total: $0.856 of the $8 cap (4 rows)
 - Biggest remaining gap: no blocker for this asset task. Gameplay integration must wire these sheets into the running game and validate them in live motion.
 - Next: wire items, hazards, VFX and icons into the gameplay scene.
+## 2026-11-29 - task-20261129-07 - Anneh Rajan sprite sheets
+- Status: done (critic PASS in attempt 2; attempt 1 was FAIL)
+- Builder: wf-coder (claude-sonnet-5.5), two rounds - Critic: wf-code-reviewer (fresh context; the critic notes record the model id gpt-5.6-terra, the hand-off named gpt-5.6-sol) - Generation model: gpt-image-2 - Judges: n/a
+- What was done: 10 Anneh Rajan sheets (idle_flip, walk, windup, throw, react_drop, amuk_transform, amuk_idle, rapid_throw, pant, happy), 40 frames at 64x80, with JSON including hand and release metadata. Attempt 1 failed on boiling loops and a 47.5 px held-item jump at release. Attempt 2 rebuilt the five loops from locked pixels (scripts/art/anneh_loops.py) and redrew the throw as one continuous arm (largest hand step 30.0 px). Critic re-ran check 10 of 10 and measured head-box changes of max 54 (idle_flip), 0 (walk, amuk_idle, rapid_throw) and 32 (pant) pixels.
+- Evidence: progress/evidence/task-20261129-07/ (critic-notes.md, critic/attempt2/, check-report.txt, contact-sheet.webp, hand-path.json, loop-metrics.json, ledger.json)
+- Commits: 15f54a1 feat: Anneh sheets (to testing); b3d0fb2 fix: loops rebuilt, one-arm throw; the critic PASS commit follows.
+- Ledger: $4.60 for this task (20 gpt-image-2 edit calls), under the $10 cap.
+- Biggest remaining gap: live game integration must confirm the 20 fps rapid-throw loop and four release events stay readable with actual item sprites.
+- Next: the gameplay scene task spawns real item sprites from the recorded hand and release points and checks the rapid-throw readability.

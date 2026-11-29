@@ -1,0 +1,1192 @@
+{
+  "sheets": [
+    {
+      "file": "assets\\sprites\\characters\\anneh_amuk_idle.png",
+      "kind": "character",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 23,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              256,
+              80
+            ],
+            "frames": 4
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "bottomRows": [
+              78,
+              78,
+              78,
+              78
+            ]
+          }
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "heights": [
+              71,
+              69,
+              69,
+              70
+            ],
+            "squashFrames": [],
+            "spread": 2
+          }
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "strays": 0
+          }
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "limit": 24,
+            "perFrame": [
+              23,
+              23,
+              23,
+              23
+            ]
+          }
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "sharePerFrame": [
+              0.9783,
+              0.9812,
+              0.9815,
+              0.9816
+            ],
+            "required": 0.9
+          }
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "assets\\sprites\\characters\\anneh_amuk_transform.png",
+      "kind": "character",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 37,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              384,
+              80
+            ],
+            "frames": 6
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "bottomRows": [
+              78,
+              78,
+              78,
+              78,
+              78,
+              78
+            ]
+          }
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "heights": [
+              70,
+              70,
+              71,
+              70,
+              58,
+              64
+            ],
+            "squashFrames": [
+              4,
+              5
+            ],
+            "spread": 1
+          }
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "strays": 0
+          }
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "limit": 24,
+            "perFrame": [
+              24,
+              24,
+              24,
+              24,
+              24,
+              24
+            ]
+          }
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "sharePerFrame": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "required": 0.9
+          }
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "assets\\sprites\\characters\\anneh_happy.png",
+      "kind": "character",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 26,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              256,
+              80
+            ],
+            "frames": 4
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "bottomRows": [
+              78,
+              78,
+              78,
+              78
+            ]
+          }
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "heights": [
+              69,
+              70,
+              69,
+              69
+            ],
+            "squashFrames": [],
+            "spread": 1
+          }
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "strays": 0
+          }
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "limit": 24,
+            "perFrame": [
+              24,
+              24,
+              24,
+              24
+            ]
+          }
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "sharePerFrame": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "required": 0.9
+          }
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "assets\\sprites\\characters\\anneh_idle_flip.png",
+      "kind": "character",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 21,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              384,
+              80
+            ],
+            "frames": 6
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "bottomRows": [
+              78,
+              78,
+              78,
+              78,
+              78,
+              78
+            ]
+          }
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "heights": [
+              62,
+              74,
+              78,
+              73,
+              61,
+              62
+            ],
+            "squashFrames": [
+              1,
+              2,
+              3
+            ],
+            "spread": 1
+          }
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "strays": 0
+          }
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "limit": 24,
+            "perFrame": [
+              21,
+              21,
+              21,
+              21,
+              21,
+              21
+            ]
+          }
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "sharePerFrame": [
+              0.9803,
+              1.0,
+              0.9936,
+              0.9966,
+              0.9789,
+              0.9804
+            ],
+            "required": 0.9
+          }
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "assets\\sprites\\characters\\anneh_pant.png",
+      "kind": "character",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 23,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              256,
+              80
+            ],
+            "frames": 4
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "bottomRows": [
+              78,
+              78,
+              78,
+              78
+            ]
+          }
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "heights": [
+              62,
+              63,
+              64,
+              63
+            ],
+            "squashFrames": [],
+            "spread": 2
+          }
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "strays": 0
+          }
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "limit": 24,
+            "perFrame": [
+              23,
+              23,
+              23,
+              23
+            ]
+          }
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "sharePerFrame": [
+              0.9741,
+              0.9744,
+              0.9577,
+              0.9758
+            ],
+            "required": 0.9
+          }
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "assets\\sprites\\characters\\anneh_rapid_throw.png",
+      "kind": "character",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 23,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              256,
+              80
+            ],
+            "frames": 4
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "bottomRows": [
+              78,
+              78,
+              78,
+              78
+            ]
+          }
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "heights": [
+              69,
+              66,
+              66,
+              66
+            ],
+            "squashFrames": [
+              0
+            ],
+            "spread": 0
+          }
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "strays": 0
+          }
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "limit": 24,
+            "perFrame": [
+              23,
+              23,
+              23,
+              23
+            ]
+          }
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "sharePerFrame": [
+              0.9398,
+              0.9785,
+              0.9813,
+              0.9819
+            ],
+            "required": 0.9
+          }
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "assets\\sprites\\characters\\anneh_react_drop.png",
+      "kind": "character",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 28,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              192,
+              80
+            ],
+            "frames": 3
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "bottomRows": [
+              78,
+              78,
+              78
+            ]
+          }
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "heights": [
+              69,
+              68,
+              67
+            ],
+            "squashFrames": [],
+            "spread": 2
+          }
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "strays": 0
+          }
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "limit": 24,
+            "perFrame": [
+              24,
+              24,
+              24
+            ]
+          }
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "sharePerFrame": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "required": 0.9
+          }
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "assets\\sprites\\characters\\anneh_throw.png",
+      "kind": "character",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 28,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              192,
+              80
+            ],
+            "frames": 3
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "bottomRows": [
+              78,
+              78,
+              78
+            ]
+          }
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "heights": [
+              61,
+              50,
+              49
+            ],
+            "squashFrames": [
+              0
+            ],
+            "spread": 1
+          }
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "strays": 0
+          }
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "limit": 24,
+            "perFrame": [
+              24,
+              24,
+              24
+            ]
+          }
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "sharePerFrame": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "required": 0.9
+          }
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "assets\\sprites\\characters\\anneh_walk.png",
+      "kind": "character",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 24,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              384,
+              80
+            ],
+            "frames": 6
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "bottomRows": [
+              78,
+              78,
+              78,
+              78,
+              78,
+              78
+            ]
+          }
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "heights": [
+              67,
+              66,
+              67,
+              67,
+              66,
+              67
+            ],
+            "squashFrames": [],
+            "spread": 1
+          }
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "strays": 0
+          }
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "limit": 24,
+            "perFrame": [
+              24,
+              24,
+              24,
+              24,
+              24,
+              24
+            ]
+          }
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "sharePerFrame": [
+              1.0,
+              0.9952,
+              1.0,
+              0.9954,
+              0.995,
+              0.9952
+            ],
+            "required": 0.9
+          }
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "assets\\sprites\\characters\\anneh_windup.png",
+      "kind": "character",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 29,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              192,
+              80
+            ],
+            "frames": 3
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "bottomRows": [
+              78,
+              78,
+              78
+            ]
+          }
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "heights": [
+              65,
+              60,
+              70
+            ],
+            "squashFrames": [
+              0,
+              2
+            ],
+            "spread": 0
+          }
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "strays": 0
+          }
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "limit": 24,
+            "perFrame": [
+              24,
+              24,
+              24
+            ]
+          }
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "sharePerFrame": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "required": 0.9
+          }
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    }
+  ],
+  "passed": 10,
+  "failed": 0
+}
