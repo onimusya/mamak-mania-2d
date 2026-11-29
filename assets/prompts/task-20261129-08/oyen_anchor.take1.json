@@ -1,0 +1,17 @@
+{
+  "id": "oyen_anchor.take1",
+  "task": "task-20261129-08",
+  "kind": "image edit",
+  "provider": "openai",
+  "model": "gpt-image-2",
+  "parameters": {
+    "size": "1536x1024",
+    "n": 1
+  },
+  "seed": null,
+  "output": "assets/_raw/task-20261129-08/oyen_anchor.take1.png",
+  "prompt": "This image is a pose board. The top band holds four reference tiles of one game character (the approved model sheet: full body standing at large size, the same standing pose at game size, a running pose, and the face). Keep the top band exactly unchanged.\nBelow it is a dark header row and 3 empty grid cell(s) with a white outline, labelled FRAME 1, FRAME 2, FRAME 3. Draw the character in each cell, replacing the cell content with the character on a perfectly flat solid magenta (#FF00FF) background. The character is the same person as in the reference tiles in every cell: same face, same hair, same body proportions, same colours, same costume, same drawing style and the same pixel size. Draw him facing right. Every cell is its own picture: the figure stays inside its cell, about 85% of the cell height when standing upright, with the feet of the standing and ground frames on the same horizontal line near the bottom of the cell (about 16 px above the cell's bottom edge). Do not draw a floor, ground line, shadow, cell border, number or label inside the cells. Leave unused cells flat magenta.\nThe character is Oyen, a chubby orange tabby cat with a smug face. Drawn exactly like the reference tiles: solid orange body with two or three darker orange tabby stripes on the back and tail, white belly and white inner paws, big round golden-yellow eyes with slitted pupils, a small triangular pink nose, a wide smug closed-mouth smirk, small rounded triangular ears, a thick curling tail. Very chunky cartoon proportions: round barrel body, short legs, large flat head. No text, no accessories, no hat.\nPose of each frame:\nFRAME 1: RUNNING POSE: Oyen the orange tabby cat running to the right, low to the ground, all four paws in mid-stride, mouth in a smug grin, tail raised up and curling, chubby body.\nFRAME 2: SITTING POSE: Oyen sitting facing right (slight 3/4 view), front paws together on the ground, tail curled around his side, smug face, big golden eyes half-closed contentedly.\nFRAME 3: FACE CLOSE-UP: just Oyen's large flat head and face, big golden eyes, smug smirk, tiny pink nose, orange fur with darker stripe on forehead, small rounded ears.\nArt style: polished, cosy indie-game pixel art with a distinct Malaysian identity, exactly the style of the reference tiles. A small game graphic enlarged with nearest-neighbour scaling: every art pixel is a crisp square block of the same size (about 8 px). No anti-aliasing, no blur, no smooth gradients, no noise texture, no painterly texture, no 3D rendering. Warm saturated colours; 1-pixel dark brown or dark navy outlines, never pure black; 3 to 4 shading tones per material, light from the top-left; chunky rounded shapes; flat areas stay clean. No text, no letters, no numbers, no watermark.",
+  "notes": "oyen_anchor chunk, take 1, 3 frames",
+  "date": "2026-11-29",
+  "input_image": "C:\\Projects\\Web\\mamak-mania-2d\\assets\\_raw\\task-20261129-08\\boards\\oyen_anchor.take1.png"
+}

@@ -1,0 +1,13 @@
+{
+  "frameWidth": 64,
+  "frameHeight": 80,
+  "frames": 4,
+  "fps": 8,
+  "loop": true,
+  "anchor": {
+    "x": 32.0,
+    "y": 79
+  },
+  "squashFrames": [],
+  "ground": true
+}

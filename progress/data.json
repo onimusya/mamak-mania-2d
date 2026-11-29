@@ -309,8 +309,8 @@
       "id": "task-20261129-08",
       "number": 8,
       "title": "Supporting cast sprite sheets",
-      "folder": "pending",
-      "statusField": "pending",
+      "folder": "testing",
+      "statusField": "testing",
       "statusMatchesFolder": true,
       "phase": "1 Foundation (art for phases 2 and 3, made now as the user asked)",
       "builder": "wf-coder (loads the `media-generation` skill)",
@@ -319,9 +319,9 @@
       "dependsOn": "task-20261129-04 (user approved the style), task-20261129-05",
       "budget": "$12",
       "created": "2026-11-29",
-      "started": "",
+      "started": "2026-11-29",
       "finished": "",
-      "file": "docs/tasks/pending/task-20261129-08.md"
+      "file": "docs/tasks/testing/task-20261129-08.md"
     },
     {
       "id": "task-20261129-09",
@@ -667,9 +667,9 @@
     }
   ],
   "taskCounts": {
-    "pending": 19,
+    "pending": 18,
     "in-progress": 0,
-    "testing": 0,
+    "testing": 1,
     "done": 8,
     "failed": 0
   },
@@ -5333,10 +5333,6 @@
       {
         "name": "critic/review-check.txt",
         "bytes": 20118
-      },
-      {
-        "name": "critic/strip-render.log",
-        "bytes": 1267
       },
       {
         "name": "critic-notes-attempt-1.md",
