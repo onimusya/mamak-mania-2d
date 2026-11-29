@@ -1,0 +1,110 @@
+{
+  "calmPlayVolume": {
+    "mamak": {
+      "ours": {
+        "edgeShare": 0.4293,
+        "meanColoursPer16x16": 10.79
+      },
+      "reference": {
+        "file": "R05-gameplay-early.desktop.png",
+        "edgeShare": 0.5263,
+        "meanColoursPer16x16": 11.92
+      }
+    },
+    "pasar": {
+      "ours": {
+        "edgeShare": 0.3922,
+        "meanColoursPer16x16": 9.49
+      }
+    },
+    "pasar_rain": {
+      "ours": {
+        "edgeShare": 0.3948,
+        "meanColoursPer16x16": 9.64
+      },
+      "reference": {
+        "file": "R15-gameplay-pasar.desktop.png",
+        "edgeShare": 0.5457,
+        "meanColoursPer16x16": 13.97
+      }
+    }
+  },
+  "itemProbe": {
+    "mamak": {
+      "roti": {
+        "minDeltaE": 0.178,
+        "meanDeltaE": 0.339,
+        "positionsUnder0.08": 0,
+        "positions": 11
+      },
+      "nasi": {
+        "minDeltaE": 0.118,
+        "meanDeltaE": 0.226,
+        "positionsUnder0.08": 0,
+        "positions": 11
+      },
+      "satay": {
+        "minDeltaE": 0.134,
+        "meanDeltaE": 0.245,
+        "positionsUnder0.08": 0,
+        "positions": 11
+      },
+      "teh": {
+        "minDeltaE": 0.139,
+        "meanDeltaE": 0.231,
+        "positionsUnder0.08": 0,
+        "positions": 11
+      },
+      "bomb": {
+        "minDeltaE": 0.044,
+        "meanDeltaE": 0.213,
+        "positionsUnder0.08": 3,
+        "positions": 11
+      },
+      "golden": {
+        "minDeltaE": 0.205,
+        "meanDeltaE": 0.396,
+        "positionsUnder0.08": 0,
+        "positions": 11
+      }
+    },
+    "pasar_rain": {
+      "roti": {
+        "minDeltaE": 0.253,
+        "meanDeltaE": 0.488,
+        "positionsUnder0.08": 0,
+        "positions": 11
+      },
+      "nasi": {
+        "minDeltaE": 0.227,
+        "meanDeltaE": 0.348,
+        "positionsUnder0.08": 0,
+        "positions": 11
+      },
+      "satay": {
+        "minDeltaE": 0.235,
+        "meanDeltaE": 0.36,
+        "positionsUnder0.08": 0,
+        "positions": 11
+      },
+      "teh": {
+        "minDeltaE": 0.194,
+        "meanDeltaE": 0.357,
+        "positionsUnder0.08": 0,
+        "positions": 11
+      },
+      "bomb": {
+        "minDeltaE": 0.037,
+        "meanDeltaE": 0.096,
+        "positionsUnder0.08": 4,
+        "positions": 11
+      },
+      "golden": {
+        "minDeltaE": 0.41,
+        "meanDeltaE": 0.564,
+        "positionsUnder0.08": 0,
+        "positions": 11
+      }
+    }
+  }
+}

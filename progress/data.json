@@ -345,8 +345,8 @@
       "id": "task-20261129-10",
       "number": 10,
       "title": "Environments and title art",
-      "folder": "pending",
-      "statusField": "pending",
+      "folder": "testing",
+      "statusField": "testing",
       "statusMatchesFolder": true,
       "phase": "1 Foundation (includes the Pasar Malam street)",
       "builder": "wf-coder (loads the `media-generation` skill)",
@@ -355,9 +355,9 @@
       "dependsOn": "task-20261129-04 (user approved the style), task-20261129-05",
       "budget": "$10",
       "created": "2026-11-29",
-      "started": "",
+      "started": "2026-11-29",
       "finished": "",
-      "file": "docs/tasks/pending/task-20261129-10.md"
+      "file": "docs/tasks/testing/task-20261129-10.md"
     },
     {
       "id": "task-20261129-11",
@@ -667,13 +667,165 @@
     }
   ],
   "taskCounts": {
-    "pending": 22,
+    "pending": 21,
     "in-progress": 0,
-    "testing": 0,
+    "testing": 1,
     "done": 5,
     "failed": 0
   },
   "screenshots": [
+    {
+      "file": "evidence/task-20261129-10/item-probe-mamak.png",
+      "task": "task-20261129-10",
+      "screen": "item-probe-mamak",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of item-probe-mamak from task-20261129-10"
+    },
+    {
+      "file": "evidence/task-20261129-10/item-probe-pasar_rain.png",
+      "task": "task-20261129-10",
+      "screen": "item-probe-pasar-rain",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of item-probe-pasar-rain from task-20261129-10"
+    },
+    {
+      "file": "evidence/task-20261129-10/layer-contact-sheet.webp",
+      "task": "task-20261129-10",
+      "screen": "layer-contact-sheet",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of layer-contact-sheet from task-20261129-10"
+    },
+    {
+      "file": "evidence/task-20261129-10/mamak-640.png",
+      "task": "task-20261129-10",
+      "screen": "mamak-640",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of mamak-640 from task-20261129-10"
+    },
+    {
+      "file": "evidence/task-20261129-10/mamak-794.png",
+      "task": "task-20261129-10",
+      "screen": "mamak-794",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of mamak-794 from task-20261129-10"
+    },
+    {
+      "file": "evidence/task-20261129-10/mamak-863.gif",
+      "task": "task-20261129-10",
+      "screen": "mamak-863",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of mamak-863 from task-20261129-10"
+    },
+    {
+      "file": "evidence/task-20261129-10/mamak-863.png",
+      "task": "task-20261129-10",
+      "screen": "mamak-863",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of mamak-863 from task-20261129-10"
+    },
+    {
+      "file": "evidence/task-20261129-10/pasar-640.png",
+      "task": "task-20261129-10",
+      "screen": "pasar-640",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of pasar-640 from task-20261129-10"
+    },
+    {
+      "file": "evidence/task-20261129-10/pasar-794.png",
+      "task": "task-20261129-10",
+      "screen": "pasar-794",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of pasar-794 from task-20261129-10"
+    },
+    {
+      "file": "evidence/task-20261129-10/pasar-863.gif",
+      "task": "task-20261129-10",
+      "screen": "pasar-863",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of pasar-863 from task-20261129-10"
+    },
+    {
+      "file": "evidence/task-20261129-10/pasar-863.png",
+      "task": "task-20261129-10",
+      "screen": "pasar-863",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of pasar-863 from task-20261129-10"
+    },
+    {
+      "file": "evidence/task-20261129-10/pasar_rain-640.png",
+      "task": "task-20261129-10",
+      "screen": "pasar-rain-640",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of pasar-rain-640 from task-20261129-10"
+    },
+    {
+      "file": "evidence/task-20261129-10/pasar_rain-794.png",
+      "task": "task-20261129-10",
+      "screen": "pasar-rain-794",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of pasar-rain-794 from task-20261129-10"
+    },
+    {
+      "file": "evidence/task-20261129-10/pasar_rain-863.gif",
+      "task": "task-20261129-10",
+      "screen": "pasar-rain-863",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of pasar-rain-863 from task-20261129-10"
+    },
+    {
+      "file": "evidence/task-20261129-10/pasar_rain-863.png",
+      "task": "task-20261129-10",
+      "screen": "pasar-rain-863",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of pasar-rain-863 from task-20261129-10"
+    },
+    {
+      "file": "evidence/task-20261129-10/title-640.png",
+      "task": "task-20261129-10",
+      "screen": "title-640",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of title-640 from task-20261129-10"
+    },
+    {
+      "file": "evidence/task-20261129-10/title-794.png",
+      "task": "task-20261129-10",
+      "screen": "title-794",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of title-794 from task-20261129-10"
+    },
+    {
+      "file": "evidence/task-20261129-10/title-863.gif",
+      "task": "task-20261129-10",
+      "screen": "title-863",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of title-863 from task-20261129-10"
+    },
+    {
+      "file": "evidence/task-20261129-10/title-863.png",
+      "task": "task-20261129-10",
+      "screen": "title-863",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of title-863 from task-20261129-10"
+    },
     {
       "file": "evidence/task-20261129-05/critic/current/nonfinite/item_nonfinite.png",
       "task": "task-20261129-05",
@@ -2038,6 +2190,14 @@
     }
   ],
   "tests": [
+    {
+      "kind": "unit",
+      "label": "asset check on assets/backgrounds (29 sheets)",
+      "result": "29/29 sheets passed",
+      "task": "task-20261129-10",
+      "file": "evidence/task-20261129-10/check-report.json",
+      "source": "manual"
+    },
     {
       "kind": "unit",
       "label": "Vitest (unit-tests.txt)",
@@ -4007,6 +4167,92 @@
       {
         "name": "unit-tests.txt",
         "bytes": 1333
+      }
+    ],
+    "task-20261129-10": [
+      {
+        "name": "check-report.json",
+        "bytes": 61119
+      },
+      {
+        "name": "env-metrics.json",
+        "bytes": 2398
+      },
+      {
+        "name": "item-probe-mamak.png",
+        "bytes": 126902
+      },
+      {
+        "name": "item-probe-pasar_rain.png",
+        "bytes": 109326
+      },
+      {
+        "name": "layer-contact-sheet.webp",
+        "bytes": 95254
+      },
+      {
+        "name": "mamak-640.png",
+        "bytes": 94760
+      },
+      {
+        "name": "mamak-794.png",
+        "bytes": 119379
+      },
+      {
+        "name": "mamak-863.gif",
+        "bytes": 385094
+      },
+      {
+        "name": "mamak-863.png",
+        "bytes": 127477
+      },
+      {
+        "name": "pasar-640.png",
+        "bytes": 82074
+      },
+      {
+        "name": "pasar-794.png",
+        "bytes": 101135
+      },
+      {
+        "name": "pasar-863.gif",
+        "bytes": 197679
+      },
+      {
+        "name": "pasar-863.png",
+        "bytes": 108235
+      },
+      {
+        "name": "pasar_rain-640.png",
+        "bytes": 84796
+      },
+      {
+        "name": "pasar_rain-794.png",
+        "bytes": 104524
+      },
+      {
+        "name": "pasar_rain-863.gif",
+        "bytes": 548857
+      },
+      {
+        "name": "pasar_rain-863.png",
+        "bytes": 112162
+      },
+      {
+        "name": "title-640.png",
+        "bytes": 107877
+      },
+      {
+        "name": "title-794.png",
+        "bytes": 133881
+      },
+      {
+        "name": "title-863.gif",
+        "bytes": 206830
+      },
+      {
+        "name": "title-863.png",
+        "bytes": 141694
       }
     ]
   }

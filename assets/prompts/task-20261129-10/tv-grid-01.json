@@ -1,0 +1,23 @@
+{
+  "id": "tv-grid-01",
+  "task": "task-20261129-10",
+  "provider": "openai",
+  "model": "gpt-image-2",
+  "parameters": {
+    "size": "1536x864",
+    "n": 1,
+    "quality": "high"
+  },
+  "seed": null,
+  "cli": "media-gen image generate --provider openai --model gpt-image-2 --size 1536x864 --quality high --prompt <prompt> --output assets/_raw/task-20261129-10/tv-grid-01.png --json",
+  "prompt": "A 2x2 grid of four equal 16:9 landscape cells (two rows of two), each cell holding one animation frame of the picture on a wall TV screen showing a football match on a green pitch seen from the side stand: a light-and-dark striped green pitch, white line markings, a goal on the right, a blurry dark crowd in the top strip, and about six tiny players in plain red and plain blue shirts (no logos, no numbers, no crests) and a white ball. In the four frames the players run and the ball moves a little further each time, so the four frames loop as a short play. Only the screen picture fills each cell completely edge to edge, with no TV frame. No text, no scoreboard. Art style: polished, cosy indie-game pixel art with a distinct Malaysian identity, the same look as the rest of the game. Every art pixel is a crisp square block of the same size. No anti-aliasing, no blur, no smooth gradients, no film grain or noise texture, no 3D rendering, no photorealism. 1-pixel outlines in dark brown (#2B1B17), never pure black; 3 to 4 shading tones per material with light from the top-left. No text, no letters, no watermark, no signature, no labels, no frame numbers, no dividing lines between the cells.",
+  "date": "2026-11-29T12:22:53+08:00",
+  "est_cost_usd": 0.214,
+  "price_source": "https://developers.openai.com/api/docs/guides/image-generation (gpt-image-2 high: $0.211 1024x1024, $0.165 1536x1024; text input $5/M); pricing page rechecked 2026-11-29: image output $30/M tokens, unchanged",
+  "raw_output": "assets/_raw/task-20261129-10/tv-grid-01.png",
+  "notes": null,
+  "result": {
+    "ok": true,
+    "seconds": 72.4
+  }
+}

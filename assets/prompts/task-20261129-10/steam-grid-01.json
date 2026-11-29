@@ -1,0 +1,23 @@
+{
+  "id": "steam-grid-01",
+  "task": "task-20261129-10",
+  "provider": "openai",
+  "model": "gpt-image-2",
+  "parameters": {
+    "size": "1536x1024",
+    "n": 1,
+    "quality": "high"
+  },
+  "seed": null,
+  "cli": "media-gen image generate --provider openai --model gpt-image-2 --size 1536x1024 --quality high --prompt <prompt> --output assets/_raw/task-20261129-10/steam-grid-01.png --json",
+  "prompt": "A 3x2 grid of six equal square cells (three columns, two rows), each cell holding one animation frame of a looping wisp of white steam rising from the bottom centre of the cell upward, as from a hot curry pot. The wisp is made of chunky hard-edged pixel puffs in three flat tones (white #F2F5F7, light grey #C5CED6, mid grey-blue #8C99A6), starting thin and bright at the bottom edge, curling gently left and right and fading into smaller puffs near the top. Each of the six frames shows the wisp in a different phase of one smooth loop, the base at the same place at the bottom centre of every cell, about 35% of the cell width wide and 90% of the cell height tall. Nothing else in the cells.  The background of the picture is one perfectly flat solid magenta (#FF00FF) colour with nothing else on it: no ground line, no shadow, no gradient, no border. Art style: polished, cosy indie-game pixel art with a distinct Malaysian identity, the same look as the rest of the game. Every art pixel is a crisp square block of the same size. No anti-aliasing, no blur, no smooth gradients, no film grain or noise texture, no 3D rendering, no photorealism. 1-pixel outlines in dark brown (#2B1B17), never pure black; 3 to 4 shading tones per material with light from the top-left. No text, no letters, no watermark, no signature, no labels, no frame numbers, no dividing lines between the cells.",
+  "date": "2026-11-29T12:22:49+08:00",
+  "est_cost_usd": 0.214,
+  "price_source": "https://developers.openai.com/api/docs/guides/image-generation (gpt-image-2 high: $0.211 1024x1024, $0.165 1536x1024; text input $5/M); pricing page rechecked 2026-11-29: image output $30/M tokens, unchanged",
+  "raw_output": "assets/_raw/task-20261129-10/steam-grid-01.png",
+  "notes": null,
+  "result": {
+    "ok": true,
+    "seconds": 68.8
+  }
+}

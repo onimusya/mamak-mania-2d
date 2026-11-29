@@ -1,0 +1,18 @@
+{
+  "frameWidth": 33,
+  "frameHeight": 33,
+  "frames": 12,
+  "fps": 1,
+  "loop": true,
+  "anchor": {
+    "x": 16,
+    "y": 16
+  },
+  "squashFrames": [],
+  "placements": [
+    {
+      "x": 328,
+      "y": 77
+    }
+  ]
+}

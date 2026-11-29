@@ -1,0 +1,23 @@
+{
+  "id": "mamak-base-01",
+  "task": "task-20261129-10",
+  "provider": "openai",
+  "model": "gpt-image-2",
+  "parameters": {
+    "size": "1536x640",
+    "n": 1,
+    "quality": "high"
+  },
+  "seed": null,
+  "cli": "media-gen image generate --provider openai --model gpt-image-2 --size 1536x640 --quality high --prompt <prompt> --output assets/_raw/task-20261129-10/mamak-base-01.png --json",
+  "prompt": "A flat side-view game background, 2.4:1 landscape: the interior of the Malaysian mamak restaurant 'Restoran Mamak Mania' at night, one fixed screen, flat front view with no perspective tilt, no characters. Layout by height: the top 11% is a plain dark-wood ceiling with white fluorescent tubes and one line of warm string-light bulbs hung just below it; there are NO ceiling fans (the ceiling must be empty of fans); 11% to 42% is a back wall of plain, calm, low-contrast square mint-green tiles (#A8E0CC with thin #7CC4AF grout lines, no stains) carrying a maroon price board with gold frame reading 'ROTI CANAI RM1.50' and 'TEH TARIK RM2.00' on the left, a round wall clock with a plain white face and NO clock hands in the middle, a small framed photo of a shopfront, a wall-mounted flat TV on the right whose screen is plain dark grey and blank, and a swag of Jalur Gemilang flag bunting between the clock and the TV; 42% to 56% is a long stainless-steel kitchen counter platform spanning the whole arena, with a flat roti tawa griddle and two empty curry pots (no steam, lids off) on its left and a drinks station with steel mugs and a kettle at its right end; 56% to 84% is a calm, low-contrast dining area with three cream marble-top tables, each with red and blue plastic stools, napkin holders and chilli-sauce bottles; the floor line is at 84% of the height; the bottom 16% is the front edge of a beige terrazzo floor with one round drain cover. The air above the floor must stay calm and uncluttered. The left 13% of the picture, outside the shop, shows a dark shop pillar and a small parked kapchai motorbike on the night pavement under a street lamp; the right 13% shows a drinks fridge with plain unlabelled bottles and the dark night street beyond. Art style: polished, cosy indie-game pixel art with a distinct Malaysian identity, the same look as the rest of the game. The picture is one 864x360-pixel game background enlarged with nearest-neighbour scaling, so every art pixel is a crisp square block of the same size, about 864 art pixels across the full width. No anti-aliasing, no blur, no smooth gradients, no film grain or noise texture, no painterly texture, no 3D rendering, no photorealism, no grunge, rust streaks or stains. Warm saturated colours against cool night blues; 1-pixel outlines in dark brown (#2B1B17) or dark navy (#1C2233), never pure black; 3 to 4 shading tones per material with light from the top-left; chunky rounded shapes. Clean flat areas stay clean (no speckle). Use a small limited palette: mint tiles #A8E0CC #7CC4AF #4F9585, cream and marble #FFF1D6 #F2D9AE #D9B47F, steel #F2F5F7 #C5CED6 #8C99A6 #56616E, wood #D9914A #A9622F #6E3B1E, red stools #F0605A #C73C3F #8A2433, blue stools #5FA2F0 #3A6FC7 #26488A, terrazzo floor #D8C7B0 #B39E86 #857160, night blues #141A33 #222B52 #3A3F73 #5B4A86, warm lights #FFF6D8 #FFD36E #FFAA4C. No animals, no food flying in the air. No real brands, logos or trademarks, no real landmarks, no religious symbols, no alcohol, no pork, no smoking. No watermark, signature or frame around the picture; the picture is the background itself, full-bleed from edge to edge.",
+  "date": "2026-11-29T12:17:06+08:00",
+  "est_cost_usd": 0.214,
+  "price_source": "https://developers.openai.com/api/docs/guides/image-generation (gpt-image-2 high: $0.211 1024x1024, $0.165 1536x1024; text input $5/M); pricing page rechecked 2026-11-29: image output $30/M tokens, unchanged",
+  "raw_output": "assets/_raw/task-20261129-10/mamak-base-01.png",
+  "notes": null,
+  "result": {
+    "ok": true,
+    "seconds": 62.5
+  }
+}

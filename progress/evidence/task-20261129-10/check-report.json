@@ -1,0 +1,2384 @@
+{
+  "sheets": [
+    {
+      "file": "assets\\backgrounds\\bg_mamak_ceiling.png",
+      "kind": "background",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 60,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              864,
+              360
+            ],
+            "frames": 1
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "assets\\backgrounds\\bg_mamak_clock_hands.png",
+      "kind": "background",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 2,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              396,
+              33
+            ],
+            "frames": 12
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "assets\\backgrounds\\bg_mamak_counter.png",
+      "kind": "background",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 53,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              864,
+              360
+            ],
+            "frames": 1
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "assets\\backgrounds\\bg_mamak_dining.png",
+      "kind": "background",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 57,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              864,
+              360
+            ],
+            "frames": 1
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "assets\\backgrounds\\bg_mamak_fan.png",
+      "kind": "background",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 21,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              288,
+              48
+            ],
+            "frames": 4
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "assets\\backgrounds\\bg_mamak_floor.png",
+      "kind": "background",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 40,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              864,
+              360
+            ],
+            "frames": 1
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "assets\\backgrounds\\bg_mamak_foreground.png",
+      "kind": "background",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 12,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              864,
+              360
+            ],
+            "frames": 1
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "assets\\backgrounds\\bg_mamak_lights.png",
+      "kind": "background",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 3,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              2400,
+              24
+            ],
+            "frames": 4
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "assets\\backgrounds\\bg_mamak_side_left.png",
+      "kind": "background",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 52,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              864,
+              360
+            ],
+            "frames": 1
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "assets\\backgrounds\\bg_mamak_side_right.png",
+      "kind": "background",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 65,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              864,
+              360
+            ],
+            "frames": 1
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "assets\\backgrounds\\bg_mamak_tubes.png",
+      "kind": "background",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 2,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              2220,
+              14
+            ],
+            "frames": 4
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "assets\\backgrounds\\bg_mamak_tv.png",
+      "kind": "background",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 63,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              380,
+              52
+            ],
+            "frames": 4
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "assets\\backgrounds\\bg_mamak_wall.png",
+      "kind": "background",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 68,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              864,
+              360
+            ],
+            "frames": 1
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "assets\\backgrounds\\bg_pasar_bulbs.png",
+      "kind": "background",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 3,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              3240,
+              40
+            ],
+            "frames": 4
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "assets\\backgrounds\\bg_pasar_crowd_back.png",
+      "kind": "background",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 11,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              864,
+              360
+            ],
+            "frames": 1
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "assets\\backgrounds\\bg_pasar_crowd_front.png",
+      "kind": "background",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 10,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              864,
+              360
+            ],
+            "frames": 1
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "assets\\backgrounds\\bg_pasar_crowd_mid.png",
+      "kind": "background",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 7,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              864,
+              360
+            ],
+            "frames": 1
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "assets\\backgrounds\\bg_pasar_drips.png",
+      "kind": "background",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 3,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              3456,
+              34
+            ],
+            "frames": 4
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "assets\\backgrounds\\bg_pasar_facades.png",
+      "kind": "background",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 45,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              864,
+              360
+            ],
+            "frames": 1
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "assets\\backgrounds\\bg_pasar_puddles.png",
+      "kind": "background",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 3,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              384,
+              22
+            ],
+            "frames": 4
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "assets\\backgrounds\\bg_pasar_rain.png",
+      "kind": "background",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 2,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              3456,
+              360
+            ],
+            "frames": 4
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "assets\\backgrounds\\bg_pasar_road.png",
+      "kind": "background",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 13,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              864,
+              360
+            ],
+            "frames": 1
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "assets\\backgrounds\\bg_pasar_sky.png",
+      "kind": "background",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 17,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              864,
+              360
+            ],
+            "frames": 1
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "assets\\backgrounds\\bg_pasar_stalls.png",
+      "kind": "background",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 80,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              864,
+              360
+            ],
+            "frames": 1
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "assets\\backgrounds\\bg_steam.png",
+      "kind": "background",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 14,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              168,
+              56
+            ],
+            "frames": 6
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "assets\\backgrounds\\bg_title_lights.png",
+      "kind": "background",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 3,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              3160,
+              55
+            ],
+            "frames": 4
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "assets\\backgrounds\\bg_title_sky.png",
+      "kind": "background",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 53,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              864,
+              360
+            ],
+            "frames": 1
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "assets\\backgrounds\\bg_title_stars.png",
+      "kind": "background",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 6,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              3456,
+              150
+            ],
+            "frames": 4
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "assets\\backgrounds\\bg_title_storefront.png",
+      "kind": "background",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 83,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              864,
+              360
+            ],
+            "frames": 1
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    }
+  ],
+  "passed": 29,
+  "failed": 0
+}

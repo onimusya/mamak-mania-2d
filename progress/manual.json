@@ -54,7 +54,16 @@
     }
   ],
   "verdicts": [],
-  "tests": [],
+  "tests": [
+    {
+      "kind": "unit",
+      "label": "asset check on assets/backgrounds (29 sheets)",
+      "result": "29/29 sheets passed",
+      "task": "task-20261129-10",
+      "file": "evidence/task-20261129-10/check-report.json",
+      "source": "manual"
+    }
+  ],
   "blockers": [],
   "nextGaps": []
 }

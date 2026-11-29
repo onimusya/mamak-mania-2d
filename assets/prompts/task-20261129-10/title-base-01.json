@@ -1,0 +1,23 @@
+{
+  "id": "title-base-01",
+  "task": "task-20261129-10",
+  "provider": "openai",
+  "model": "gpt-image-2",
+  "parameters": {
+    "size": "1536x640",
+    "n": 1,
+    "quality": "high"
+  },
+  "seed": null,
+  "cli": "media-gen image generate --provider openai --model gpt-image-2 --size 1536x640 --quality high --prompt <prompt> --output assets/_raw/task-20261129-10/title-base-01.png --json",
+  "prompt": "A flat front-view game background, 2.4:1 landscape: the storefront of a cheerful 24-hour Malaysian mamak restaurant at night, one fixed screen, no characters, no menu, no buttons, no logo. Top 38%: a night-sky gradient from deep navy (#141A33) at the top through #222B52 and #3A3F73 to dusky purple (#5B4A86) near the horizon, with small single-pixel twinkling stars, a thin crescent moon at upper left, and a dark generic city skyline of boxy high-rise silhouettes with a few tiny lit windows, no real landmarks. Middle band: a low shophouse storefront spanning the central 75% of the width, with open roller shutters and warm yellow light spilling from the interior (ceiling fans, steel counter, tables), green pillars, and above the entrance a big yellow-and-red signboard reading exactly 'RESTORAN MAMAK MANIA 24 JAM'; strings of warm light bulbs swag from the signboard to two tall street lamps at the far left and far right. Below: a pavement with a few cream marble tables with red and blue plastic stools, a small parked kapchai motorbike at the right edge, and a kerb with a yellow-and-dark painted edge along the bottom. Keep the lower 16% a plain calm pavement. Art style: polished, cosy indie-game pixel art with a distinct Malaysian identity, the same look as the rest of the game. The picture is one 864x360-pixel game background enlarged with nearest-neighbour scaling, so every art pixel is a crisp square block of the same size, about 864 art pixels across the full width. No anti-aliasing, no blur, no smooth gradients, no film grain or noise texture, no painterly texture, no 3D rendering, no photorealism, no grunge, rust streaks or stains. Warm saturated colours against cool night blues; 1-pixel outlines in dark brown (#2B1B17) or dark navy (#1C2233), never pure black; 3 to 4 shading tones per material with light from the top-left; chunky rounded shapes. Clean flat areas stay clean (no speckle). Use a small limited palette: mint tiles #A8E0CC #7CC4AF #4F9585, cream and marble #FFF1D6 #F2D9AE #D9B47F, steel #F2F5F7 #C5CED6 #8C99A6 #56616E, wood #D9914A #A9622F #6E3B1E, red stools #F0605A #C73C3F #8A2433, blue stools #5FA2F0 #3A6FC7 #26488A, terrazzo floor #D8C7B0 #B39E86 #857160, night blues #141A33 #222B52 #3A3F73 #5B4A86, warm lights #FFF6D8 #FFD36E #FFAA4C. No animals, no food flying in the air. No real brands, logos or trademarks, no real landmarks, no religious symbols, no alcohol, no pork, no smoking. No watermark, signature or frame around the picture; the picture is the background itself, full-bleed from edge to edge.",
+  "date": "2026-11-29T12:17:04+08:00",
+  "est_cost_usd": 0.214,
+  "price_source": "https://developers.openai.com/api/docs/guides/image-generation (gpt-image-2 high: $0.211 1024x1024, $0.165 1536x1024; text input $5/M); pricing page rechecked 2026-11-29: image output $30/M tokens, unchanged",
+  "raw_output": "assets/_raw/task-20261129-10/title-base-01.png",
+  "notes": null,
+  "result": {
+    "ok": true,
+    "seconds": 60.9
+  }
+}

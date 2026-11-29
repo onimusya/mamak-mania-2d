@@ -1,0 +1,18 @@
+{
+  "frameWidth": 810,
+  "frameHeight": 40,
+  "frames": 4,
+  "fps": 3,
+  "loop": true,
+  "anchor": {
+    "x": 0,
+    "y": 0
+  },
+  "squashFrames": [],
+  "placements": [
+    {
+      "x": 30,
+      "y": 100
+    }
+  ]
+}

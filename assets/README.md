@@ -85,3 +85,13 @@ Writes `<name>.gif` for every sheet with 2 or more frames (4x nearest-neighbour 
 
 ### Sample run
 `python scripts/assets/research/run_samples.py --raw assets/_raw/task-20261129-05 --out progress/evidence/task-20261129-05/samples` runs the four task 05 samples (character strip, item, background strip, UI panel) through process, check and preview and writes before and after images. `research/compare_tools.py` reproduces the open-source tool comparison.
+
+## Environment layers (task 10)
+`assets/backgrounds/` holds the three environments as palette-locked PNGs on the 864x360 canvas (the arena is the central 640, x 112..752). Static layers are full-canvas PNGs with transparency; animated overlays are horizontal strips with a sheet JSON (DESIGN section 15.2) plus `placements`, the top-left (x, y) on the canvas for each instance. Draw order and animation clocks are in `scripts/assets/env_composite.py` (`SCENES`).
+| Environment | Static layers, back to front | Animated overlays (frames, fps) |
+|---|---|---|
+| Mamak interior | `bg_mamak_ceiling`, `_wall`, `_counter`, `_dining`, `_floor`, `_side_left`, `_side_right`, then characters, then `_foreground` (kerb, y 340+) | `_fan` (4, 12; two placements), `_lights` string-light twinkle (4, 3), `_tubes` rare flicker (4, 12, play on demand), `_tv` (4, 3), `bg_steam` (6, 8; curry pots at 308,111 and 357,111), `_clock_hands` (12, 1) |
+| Title exterior | `bg_title_sky` (sky, skyline, moon), `bg_title_storefront` | `_stars` (4, 3), `_lights` (4, 3) |
+| Pasar Malam | `bg_pasar_sky`, `_facades`, `_stalls`, `_crowd_back`, `_crowd_mid`, `_crowd_front`, `_road` | `_bulbs` (4, 3), `bg_steam` (burger griddle, 346,90) |
+| Pasar Malam, rain variant | the same layers | adds `bg_pasar_puddles` (4, 4; two placements), `_drips` (4, 8), `_rain` (4, 12; each streak falls 90 px per frame, loop is seamless) |
+Rebuild: raw generations stay in `assets/_raw/task-20261129-10/` (git-ignored). `python scripts/assets/env_build.py all` palette-locks them and cuts the layers and overlays; `python scripts/assets/env_composite.py --scene mamak|title|pasar|pasar_rain --out DIR --frame N [--gif]` stacks them at 640, 794 and 863 px wide; `python scripts/assets/env_evidence.py` writes the evidence in `progress/evidence/task-20261129-10/` (composites, GIFs, layer contact sheet, calm-play-volume numbers, item probe). Prompts are in `scripts/assets/env_prompts.py` and `assets/prompts/task-20261129-10/`. Animated previews of the small overlays are in `assets/backgrounds/_preview/`.

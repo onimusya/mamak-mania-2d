@@ -1,0 +1,23 @@
+{
+  "id": "fan-grid-01",
+  "task": "task-20261129-10",
+  "provider": "openai",
+  "model": "gpt-image-2",
+  "parameters": {
+    "size": "1024x1024",
+    "n": 1,
+    "quality": "high"
+  },
+  "seed": null,
+  "cli": "media-gen image generate --provider openai --model gpt-image-2 --size 1024x1024 --quality high --prompt <prompt> --output assets/_raw/task-20261129-10/fan-grid-01.png --json",
+  "prompt": "A 2x2 grid of four equal square cells (two rows of two), each cell holding the SAME ceiling fan as an animation frame of one spinning cycle, left to right then top to bottom. The fan is a dark-wood ceiling fan with a short steel down-rod starting at the very top edge of the cell, a dark steel motor housing and three wide dark-wood blades, seen from the side and slightly from below, centred horizontally, about 90% of the cell width wide, identical size and position in every cell. Each frame rotates the blades by 30 degrees further than the previous one, so the blade tips sweep in a flat ellipse around the motor; in every frame two blades are visible on the left and right and one points toward the viewer or away. Nothing else in the cells.  The background of the picture is one perfectly flat solid magenta (#FF00FF) colour with nothing else on it: no ground line, no shadow, no gradient, no border. Art style: polished, cosy indie-game pixel art with a distinct Malaysian identity, the same look as the rest of the game. Every art pixel is a crisp square block of the same size. No anti-aliasing, no blur, no smooth gradients, no film grain or noise texture, no 3D rendering, no photorealism. 1-pixel outlines in dark brown (#2B1B17), never pure black; 3 to 4 shading tones per material with light from the top-left. No text, no letters, no watermark, no signature, no labels, no frame numbers, no dividing lines between the cells.",
+  "date": "2026-11-29T12:23:12+08:00",
+  "est_cost_usd": 0.214,
+  "price_source": "https://developers.openai.com/api/docs/guides/image-generation (gpt-image-2 high: $0.211 1024x1024, $0.165 1536x1024; text input $5/M); pricing page rechecked 2026-11-29: image output $30/M tokens, unchanged",
+  "raw_output": "assets/_raw/task-20261129-10/fan-grid-01.png",
+  "notes": null,
+  "result": {
+    "ok": true,
+    "seconds": 92.5
+  }
+}

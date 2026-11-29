@@ -1,0 +1,22 @@
+{
+  "frameWidth": 96,
+  "frameHeight": 22,
+  "frames": 4,
+  "fps": 4,
+  "loop": true,
+  "anchor": {
+    "x": 0,
+    "y": 0
+  },
+  "squashFrames": [],
+  "placements": [
+    {
+      "x": 170,
+      "y": 312
+    },
+    {
+      "x": 560,
+      "y": 337
+    }
+  ]
+}
