@@ -1,0 +1,52 @@
+{
+  "ok": true,
+  "input": "c:\\Projects\\Web\\mamak-mania-2d\\assets\\_raw\\task-20261129-06\\portrait.take1.png",
+  "png": "assets\\sprites\\characters\\ali_portrait.png",
+  "json": "assets\\sprites\\characters\\ali_portrait.json",
+  "name": "ali_portrait",
+  "kind": "character",
+  "warnings": [],
+  "key": [
+    255,
+    0,
+    255
+  ],
+  "sourceOpaqueShare": 0.5184,
+  "grid": {
+    "x": null,
+    "y": null
+  },
+  "nativeSize": [
+    1024,
+    1024
+  ],
+  "cuts": [
+    0,
+    1024
+  ],
+  "contentNative": [
+    [
+      836,
+      953
+    ]
+  ],
+  "nativePerTargetPixel": 29.7812,
+  "frames": [
+    {
+      "contentTarget": [
+        28,
+        32
+      ],
+      "nativePerPixel": [
+        29.857,
+        29.781
+      ],
+      "colours": 24
+    }
+  ],
+  "strayPixelsRemoved": 0,
+  "outlinePixelsSet": 34,
+  "coloursMerged": 0,
+  "align": "bottom",
+  "seconds": 1.48
+}

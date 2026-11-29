@@ -1,0 +1,84 @@
+{
+  "ok": true,
+  "input": "c:\\Projects\\Web\\mamak-mania-2d\\assets\\_raw\\task-20261129-06\\getup.take1.cells.png",
+  "png": "assets\\sprites\\characters\\ali_getup.png",
+  "json": "assets\\sprites\\characters\\ali_getup.json",
+  "name": "ali_getup",
+  "kind": "character",
+  "warnings": [],
+  "key": [
+    255,
+    0,
+    255
+  ],
+  "sourceOpaqueShare": 0.2174,
+  "grid": {
+    "x": null,
+    "y": null
+  },
+  "nativeSize": [
+    1152,
+    512
+  ],
+  "cuts": [
+    0,
+    384,
+    768,
+    1152
+  ],
+  "contentNative": [
+    [
+      321,
+      260
+    ],
+    [
+      247,
+      303
+    ],
+    [
+      236,
+      406
+    ]
+  ],
+  "nativePerTargetPixel": 7.0,
+  "frames": [
+    {
+      "contentTarget": [
+        46,
+        37
+      ],
+      "nativePerPixel": [
+        6.978,
+        7.027
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        35,
+        43
+      ],
+      "nativePerPixel": [
+        7.057,
+        7.047
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        34,
+        58
+      ],
+      "nativePerPixel": [
+        6.941,
+        7.0
+      ],
+      "colours": 24
+    }
+  ],
+  "strayPixelsRemoved": 1,
+  "outlinePixelsSet": 266,
+  "coloursMerged": 59,
+  "align": "bottom",
+  "seconds": 1.09
+}

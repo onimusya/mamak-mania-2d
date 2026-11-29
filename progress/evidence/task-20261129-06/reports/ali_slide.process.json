@@ -1,0 +1,100 @@
+{
+  "ok": true,
+  "input": "c:\\Projects\\Web\\mamak-mania-2d\\assets\\_raw\\task-20261129-06\\slide.take1.cells.png",
+  "png": "assets\\sprites\\characters\\ali_slide.png",
+  "json": "assets\\sprites\\characters\\ali_slide.json",
+  "name": "ali_slide",
+  "kind": "character",
+  "warnings": [],
+  "key": [
+    255,
+    0,
+    255
+  ],
+  "sourceOpaqueShare": 0.1221,
+  "grid": {
+    "x": null,
+    "y": null
+  },
+  "nativeSize": [
+    1536,
+    512
+  ],
+  "cuts": [
+    0,
+    384,
+    768,
+    1152,
+    1536
+  ],
+  "contentNative": [
+    [
+      361,
+      133
+    ],
+    [
+      348,
+      176
+    ],
+    [
+      359,
+      121
+    ],
+    [
+      352,
+      176
+    ]
+  ],
+  "nativePerTargetPixel": 8.0,
+  "frames": [
+    {
+      "contentTarget": [
+        46,
+        17
+      ],
+      "nativePerPixel": [
+        7.848,
+        7.824
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        44,
+        22
+      ],
+      "nativePerPixel": [
+        7.909,
+        8.0
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        45,
+        15
+      ],
+      "nativePerPixel": [
+        7.978,
+        8.067
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        44,
+        22
+      ],
+      "nativePerPixel": [
+        8.0,
+        8.0
+      ],
+      "colours": 24
+    }
+  ],
+  "strayPixelsRemoved": 1,
+  "outlinePixelsSet": 350,
+  "coloursMerged": 44,
+  "align": "bottom",
+  "seconds": 1.12
+}

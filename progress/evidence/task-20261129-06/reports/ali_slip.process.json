@@ -1,0 +1,135 @@
+{
+  "ok": true,
+  "input": "c:\\Projects\\Web\\mamak-mania-2d\\assets\\_raw\\task-20261129-06\\slip.src.png",
+  "png": "assets\\sprites\\characters\\ali_slip.png",
+  "json": "assets\\sprites\\characters\\ali_slip.json",
+  "name": "ali_slip",
+  "kind": "character",
+  "warnings": [
+    "frame 3: content wider than the frame, scaled down to 48px high",
+    "frame 4: content wider than the frame, scaled down to 27px high"
+  ],
+  "key": [
+    255,
+    0,
+    255
+  ],
+  "sourceOpaqueShare": 0.2026,
+  "grid": {
+    "x": null,
+    "y": null
+  },
+  "nativeSize": [
+    2304,
+    512
+  ],
+  "cuts": [
+    0,
+    384,
+    768,
+    1152,
+    1536,
+    1920,
+    2304
+  ],
+  "contentNative": [
+    [
+      301,
+      330
+    ],
+    [
+      310,
+      347
+    ],
+    [
+      293,
+      399
+    ],
+    [
+      340,
+      347
+    ],
+    [
+      342,
+      200
+    ],
+    [
+      339,
+      262
+    ]
+  ],
+  "nativePerTargetPixel": 7.0,
+  "frames": [
+    {
+      "contentTarget": [
+        43,
+        47
+      ],
+      "nativePerPixel": [
+        7.0,
+        7.021
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        45,
+        50
+      ],
+      "nativePerPixel": [
+        6.889,
+        6.94
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        42,
+        57
+      ],
+      "nativePerPixel": [
+        6.976,
+        7.0
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        48,
+        48
+      ],
+      "nativePerPixel": [
+        7.083,
+        7.229
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        48,
+        27
+      ],
+      "nativePerPixel": [
+        7.125,
+        7.407
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        48,
+        37
+      ],
+      "nativePerPixel": [
+        7.062,
+        7.081
+      ],
+      "colours": 24
+    }
+  ],
+  "strayPixelsRemoved": 5,
+  "outlinePixelsSet": 862,
+  "coloursMerged": 136,
+  "align": "bottom",
+  "seconds": 1.66
+}

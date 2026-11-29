@@ -1,0 +1,68 @@
+{
+  "ok": true,
+  "input": "c:\\Projects\\Web\\mamak-mania-2d\\assets\\_raw\\task-20261129-06\\jump_up.src.png",
+  "png": "assets\\sprites\\characters\\ali_jump_up.png",
+  "json": "assets\\sprites\\characters\\ali_jump_up.json",
+  "name": "ali_jump_up",
+  "kind": "character",
+  "warnings": [],
+  "key": [
+    255,
+    0,
+    255
+  ],
+  "sourceOpaqueShare": 0.1704,
+  "grid": {
+    "x": null,
+    "y": null
+  },
+  "nativeSize": [
+    768,
+    512
+  ],
+  "cuts": [
+    0,
+    384,
+    768
+  ],
+  "contentNative": [
+    [
+      221,
+      238
+    ],
+    [
+      219,
+      395
+    ]
+  ],
+  "nativePerTargetPixel": 7.0,
+  "frames": [
+    {
+      "contentTarget": [
+        32,
+        34
+      ],
+      "nativePerPixel": [
+        6.906,
+        7.0
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        31,
+        56
+      ],
+      "nativePerPixel": [
+        7.065,
+        7.054
+      ],
+      "colours": 24
+    }
+  ],
+  "strayPixelsRemoved": 2,
+  "outlinePixelsSet": 160,
+  "coloursMerged": 42,
+  "align": "bottom",
+  "seconds": 0.53
+}

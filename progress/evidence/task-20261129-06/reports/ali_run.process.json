@@ -1,0 +1,171 @@
+{
+  "ok": true,
+  "input": "c:\\Projects\\Web\\mamak-mania-2d\\assets\\_raw\\task-20261129-06\\ali_run.src.png",
+  "png": "assets\\sprites\\characters\\ali_run.png",
+  "json": "assets\\sprites\\characters\\ali_run.json",
+  "name": "ali_run",
+  "kind": "character",
+  "warnings": [
+    "frame 1: height 43px normalised to 47px",
+    "frame 2: height 49px normalised to 47px",
+    "frame 3: height 45px normalised to 47px",
+    "frame 5: height 43px normalised to 47px",
+    "frame 6: height 49px normalised to 47px",
+    "frame 7: height 52px normalised to 47px"
+  ],
+  "key": [
+    255,
+    0,
+    255
+  ],
+  "sourceOpaqueShare": 0.1928,
+  "grid": {
+    "x": null,
+    "y": null
+  },
+  "nativeSize": [
+    3072,
+    512
+  ],
+  "cuts": [
+    0,
+    384,
+    768,
+    1152,
+    1536,
+    1920,
+    2304,
+    2688,
+    3072
+  ],
+  "contentNative": [
+    [
+      298,
+      329
+    ],
+    [
+      253,
+      301
+    ],
+    [
+      264,
+      341
+    ],
+    [
+      258,
+      318
+    ],
+    [
+      318,
+      332
+    ],
+    [
+      274,
+      298
+    ],
+    [
+      275,
+      343
+    ],
+    [
+      219,
+      362
+    ]
+  ],
+  "nativePerTargetPixel": 7.0,
+  "frames": [
+    {
+      "contentTarget": [
+        43,
+        47
+      ],
+      "nativePerPixel": [
+        6.93,
+        7.0
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        40,
+        47
+      ],
+      "nativePerPixel": [
+        6.325,
+        6.404
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        36,
+        47
+      ],
+      "nativePerPixel": [
+        7.333,
+        7.255
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        38,
+        47
+      ],
+      "nativePerPixel": [
+        6.789,
+        6.766
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        45,
+        47
+      ],
+      "nativePerPixel": [
+        7.067,
+        7.064
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        43,
+        47
+      ],
+      "nativePerPixel": [
+        6.372,
+        6.34
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        38,
+        47
+      ],
+      "nativePerPixel": [
+        7.237,
+        7.298
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        28,
+        47
+      ],
+      "nativePerPixel": [
+        7.821,
+        7.702
+      ],
+      "colours": 24
+    }
+  ],
+  "strayPixelsRemoved": 0,
+  "outlinePixelsSet": 872,
+  "coloursMerged": 157,
+  "align": "bottom",
+  "seconds": 1.95
+}

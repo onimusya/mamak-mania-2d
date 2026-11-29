@@ -67,6 +67,22 @@ class Gif(unittest.TestCase):
         self.assertTrue(preview.read_gif_timing(looping)["loopForever"])
         self.assertFalse(preview.read_gif_timing(once)["loopForever"])
 
+    def test_one_shot_sheets_pass_verify_within_the_10_ms_delay_step(self):
+        for frames, fps in [(3, 16), (2, 12), (5, 12), (4, 14), (2, 16)]:
+            png = self.sheet(frames, fps, loop=False)
+            ok, text = preview.verify_gif(png, preview.write_gif(png, self.dir / "_preview"))
+            self.assertTrue(ok, text)
+
+    def test_one_shot_that_is_really_too_slow_still_fails_verify(self):
+        png = self.sheet(4, 10, loop=False)
+        gif = preview.write_gif(png, self.dir / "_preview")
+        meta = json.loads(png.with_suffix(".json").read_text())
+        meta["fps"] = 12
+        png.with_suffix(".json").write_text(json.dumps(meta))
+        gif2 = preview.write_gif(png, self.dir / "_other")
+        self.assertFalse(preview.verify_gif(png, gif)[0])
+        self.assertTrue(preview.verify_gif(png, gif2)[0])
+
     def test_verify_catches_a_gif_that_no_longer_matches_the_json(self):
         png = self.sheet(4, 10)
         gif = preview.write_gif(png, self.dir / "_preview")

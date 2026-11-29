@@ -134,7 +134,10 @@ def verify_gif(png: Path, gif: Path) -> tuple[bool, str]:
     if fields.get("frames") != str(meta["frames"]) or fields.get("fps") != str(meta["fps"]):
         problems.append(f"stale preview: made for {fields.get('frames')} frames at {fields.get('fps')} fps, JSON says {meta['frames']} at {meta['fps']} fps")
     played_fps = cycles * meta["frames"] * 1000.0 / timing["totalMs"] if timing["totalMs"] else 0.0
-    if abs(played_fps - float(meta["fps"])) / float(meta["fps"]) > FPS_TOLERANCE:
+    exact_ms = cycles * meta["frames"] * 1000.0 / float(meta["fps"])
+    # A one-shot cannot be unrolled, so its length is only as exact as the 10 ms GIF delay step (at most 5 ms off).
+    one_shot_rounding = (not meta["loop"]) and abs(timing["totalMs"] - exact_ms) <= GIF_UNIT_MS / 2
+    if abs(played_fps - float(meta["fps"])) / float(meta["fps"]) > FPS_TOLERANCE and not one_shot_rounding:
         problems.append(f"plays at {played_fps:.2f} fps, JSON says {meta['fps']} (tolerance {FPS_TOLERANCE:.1%})")
     if timing["loopForever"] != bool(meta["loop"]):
         problems.append(f"GIF loops forever = {timing['loopForever']}, JSON loop = {meta['loop']}")
