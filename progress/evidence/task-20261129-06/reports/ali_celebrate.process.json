@@ -1,0 +1,132 @@
+{
+  "ok": true,
+  "input": "c:\\Projects\\Web\\mamak-mania-2d\\assets\\_raw\\task-20261129-06\\celebrate.src.png",
+  "png": "assets\\sprites\\characters\\ali_celebrate.png",
+  "json": "assets\\sprites\\characters\\ali_celebrate.json",
+  "name": "ali_celebrate",
+  "kind": "character",
+  "warnings": [],
+  "key": [
+    255,
+    0,
+    255
+  ],
+  "sourceOpaqueShare": 0.2455,
+  "grid": {
+    "x": null,
+    "y": null
+  },
+  "nativeSize": [
+    2304,
+    512
+  ],
+  "cuts": [
+    0,
+    384,
+    768,
+    1152,
+    1536,
+    1920,
+    2304
+  ],
+  "contentNative": [
+    [
+      234,
+      286
+    ],
+    [
+      252,
+      365
+    ],
+    [
+      281,
+      366
+    ],
+    [
+      263,
+      323
+    ],
+    [
+      291,
+      477
+    ],
+    [
+      259,
+      406
+    ]
+  ],
+  "nativePerTargetPixel": 7.0,
+  "frames": [
+    {
+      "contentTarget": [
+        34,
+        41
+      ],
+      "nativePerPixel": [
+        6.882,
+        6.976
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        36,
+        52
+      ],
+      "nativePerPixel": [
+        7.0,
+        7.019
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        40,
+        52
+      ],
+      "nativePerPixel": [
+        7.025,
+        7.038
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        37,
+        46
+      ],
+      "nativePerPixel": [
+        7.108,
+        7.022
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        38,
+        62
+      ],
+      "nativePerPixel": [
+        7.658,
+        7.694
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        37,
+        58
+      ],
+      "nativePerPixel": [
+        7.0,
+        7.0
+      ],
+      "colours": 24
+    }
+  ],
+  "strayPixelsRemoved": 0,
+  "outlinePixelsSet": 620,
+  "coloursMerged": 128,
+  "align": "bottom",
+  "seconds": 1.83
+}

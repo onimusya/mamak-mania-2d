@@ -34,11 +34,14 @@ def border_colour(rgb: np.ndarray) -> tuple[int, int, int]:
     return tuple(int(v) for v in members.mean(axis=0).round())  # type: ignore[return-value]
 
 
-def background_mask(rgb: np.ndarray, key: tuple[int, int, int], tol: float = 0.12) -> np.ndarray:
-    """True where the pixel is background: within `tol` (OKLab) of the key and connected to the border."""
+def background_mask(rgb: np.ndarray, key: tuple[int, int, int], tol: float = 0.12, holes: bool = False) -> np.ndarray:
+    """True where the pixel is background: within `tol` (OKLab) of the key and connected to the border.
+    With `holes` also every enclosed pixel near the key (gaps between an arm, a tray and the head)."""
     lab = srgb_to_oklab(rgb)
     key_lab = srgb_to_oklab(np.array(key, dtype=np.uint8))
     close = np.sqrt(((lab - key_lab) ** 2).sum(axis=2)) < tol
+    if holes:
+        return close
     labels, n = ndimage.label(close)
     if n == 0:
         return np.zeros(close.shape, dtype=bool)
@@ -60,13 +63,13 @@ def defringe(rgb: np.ndarray, opaque: np.ndarray, key: tuple[int, int, int], tol
     return out
 
 
-def source_opacity(rgb: np.ndarray, key: str = "auto", tol: float = 0.12) -> tuple[np.ndarray, tuple[int, int, int] | None]:
+def source_opacity(rgb: np.ndarray, key: str = "auto", tol: float = 0.12, holes: bool = False) -> tuple[np.ndarray, tuple[int, int, int] | None]:
     """(opaque mask, key colour used). key 'none' keeps every pixel."""
     parsed = parse_key(key)
     if parsed == "none":
         return np.ones(rgb.shape[:2], dtype=bool), None
     colour = border_colour(rgb) if parsed == "auto" else parsed
-    return ~background_mask(rgb, colour, tol), colour  # type: ignore[arg-type]
+    return ~background_mask(rgb, colour, tol, holes), colour  # type: ignore[arg-type]
 
 
 __all__ = ["source_opacity", "defringe", "parse_key", "background_mask", "border_colour"]

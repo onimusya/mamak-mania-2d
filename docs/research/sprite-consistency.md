@@ -47,3 +47,21 @@ Image output $30 per million tokens, image input $8, text input $5 (same as the 
 - The model sometimes swaps limbs or mirrors a pose. Re-roll first.
 - Fine detail is lost at 8:1. Prompt for chunky shapes (big eyes, simple towel check, few apron folds) and judge at 1x and at phone scale.
 - Cells hold 48 px of width. Lying poses (dive, slide, faint) must be drawn foreshortened to fit, or a sheet can use a larger fixed `--scale`, which then must be noted in its prompt file.
+
+## Results from Ali (task 06, finished 2026-11-29)
+Method A with the B checklist worked. 23 `image edit` calls at the logged $0.23 each ($5.29 in total, cap $14) gave 14 sheets (57 frames) and a portrait.
+- **Anchor:** one call from a board of crops of the approved references (R02 standing, R05 run, R08 bomb, R10 celebrate, R06 dive, R10 face) gave a model sheet that matched the references on the first take. Snapping its standing pose with `process.py --content-size 48x56` showed what Ali looks like at game size and became tile 2 of every board.
+- **Takes:** 16 of 18 chunks were used from the first take. Re-rolls: dive (a wide pose crossed the cell edge) and faint_a (an arm crossed it). slip_b was also re-rolled, but take 2 was worse than take 1, so take 1 was used with a shifted cell box. No chunk needed stick-figure guides and no sheet needed a code redraw.
+- **The model does not keep to the grid.** It repaints the header and cell outlines, shifts them by a few pixels and lets wide poses cross a cell edge. `pose_board.py cells` therefore paints the header colour and thin white lines magenta, and has `--recentre` (group the drawings, centre each in its cell) and `--shift` (move one cell box) for the frames that cross an edge. A figure much wider than a cell needs a re-roll.
+- **Fixed scale:** `--scale 7` (source cell 384x512, so 54.9x73 px frames) keeps Ali the same size in every sheet and puts the tray top near row 8. The belly slide needs `--scale 8` to fit 48 px.
+- **Pipeline changes needed:** `--key-holes` (the gap between a raised arm, the tray and the head is enclosed key colour that the border flood fill cannot reach and the palette lock turned neon pink), and `verify` accepts a one-shot GIF whose length is within the 10 ms delay step.
+- **Heights:** frames that change height on purpose (crouch, stretch, lying, falling, star circles) are listed in `squashFrames`; the rest stay within 2 px.
+- **Tool problem:** the media-generation CLI's `image edit` upload has no MIME type and the API rejects it. A one-line patched copy was used (see `assets/prompts/task-20261129-06/README.md`).
+
+### Reuse for tasks 07 (Anneh Rajan) and 08 (supporting cast)
+1. Build a reference board from approved screens and make one anchor call; approve it against the references; snap the standing pose.
+2. Write chunk specs like `scripts/assets/ali_chunk_specs.py` (character text, 4 tiles, pose lines, at most 4 frames). For 64x80 frames use `"frame_size": "64x80", "k": 6` (cells 384x480).
+3. Run `char_chunk.py` one chunk per call; always view the cells, never trust the first look at the contact sheet.
+4. Prompt wide or lying poses with "at least 40 px of margin" and expect to use `--recentre` or `--shift`.
+5. Process with one fixed `--scale` per character, `--key magenta --key-holes`, list the intentional height changes in `--squash`.
+6. Check, preview with `--verify`, render review strips with `review_strip.py` (and side-by-sides with `--ref`) for the critic.

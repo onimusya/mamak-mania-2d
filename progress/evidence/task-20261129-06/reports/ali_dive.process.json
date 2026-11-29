@@ -1,0 +1,87 @@
+{
+  "ok": true,
+  "input": "c:\\Projects\\Web\\mamak-mania-2d\\assets\\_raw\\task-20261129-06\\dive.take2.rc.png",
+  "png": "assets\\sprites\\characters\\ali_dive.png",
+  "json": "assets\\sprites\\characters\\ali_dive.json",
+  "name": "ali_dive",
+  "kind": "character",
+  "warnings": [
+    "frame 1: content wider than the frame, scaled down to 30px high",
+    "frame 2: content wider than the frame, scaled down to 21px high"
+  ],
+  "key": [
+    255,
+    0,
+    255
+  ],
+  "sourceOpaqueShare": 0.1451,
+  "grid": {
+    "x": null,
+    "y": null
+  },
+  "nativeSize": [
+    1152,
+    512
+  ],
+  "cuts": [
+    0,
+    384,
+    768,
+    1152
+  ],
+  "contentNative": [
+    [
+      275,
+      217
+    ],
+    [
+      370,
+      236
+    ],
+    [
+      372,
+      164
+    ]
+  ],
+  "nativePerTargetPixel": 7.0,
+  "frames": [
+    {
+      "contentTarget": [
+        39,
+        31
+      ],
+      "nativePerPixel": [
+        7.051,
+        7.0
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        48,
+        30
+      ],
+      "nativePerPixel": [
+        7.708,
+        7.867
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        48,
+        21
+      ],
+      "nativePerPixel": [
+        7.75,
+        7.81
+      ],
+      "colours": 24
+    }
+  ],
+  "strayPixelsRemoved": 0,
+  "outlinePixelsSet": 211,
+  "coloursMerged": 43,
+  "align": "bottom",
+  "seconds": 0.76
+}

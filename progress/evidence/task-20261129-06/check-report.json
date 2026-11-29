@@ -1,0 +1,1738 @@
+{
+  "sheets": [
+    {
+      "file": "assets\\sprites\\characters\\ali_celebrate.png",
+      "kind": "character",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 33,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              288,
+              64
+            ],
+            "frames": 6
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "heights": [
+              41,
+              52,
+              52,
+              45,
+              62,
+              58
+            ],
+            "squashFrames": [
+              0,
+              3,
+              4,
+              5
+            ],
+            "spread": 0
+          }
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "strays": 0
+          }
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "limit": 24,
+            "perFrame": [
+              24,
+              24,
+              24,
+              24,
+              24,
+              24
+            ]
+          }
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "sharePerFrame": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "required": 0.9
+          }
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "assets\\sprites\\characters\\ali_dive.png",
+      "kind": "character",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 32,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              144,
+              64
+            ],
+            "frames": 3
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "heights": [
+              31,
+              30,
+              21
+            ],
+            "squashFrames": [
+              2
+            ],
+            "spread": 1
+          }
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "strays": 0
+          }
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "limit": 24,
+            "perFrame": [
+              24,
+              24,
+              24
+            ]
+          }
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "sharePerFrame": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "required": 0.9
+          }
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "assets\\sprites\\characters\\ali_faint.png",
+      "kind": "character",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 32,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              288,
+              64
+            ],
+            "frames": 6
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "heights": [
+              49,
+              53,
+              45,
+              36,
+              28,
+              35
+            ],
+            "squashFrames": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "spread": 0
+          }
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "strays": 0
+          }
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "limit": 24,
+            "perFrame": [
+              24,
+              24,
+              24,
+              24,
+              24,
+              24
+            ]
+          }
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "sharePerFrame": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "required": 0.9
+          }
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "assets\\sprites\\characters\\ali_fall.png",
+      "kind": "character",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 27,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              96,
+              64
+            ],
+            "frames": 2
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "heights": [
+              45,
+              44
+            ],
+            "squashFrames": [],
+            "spread": 1
+          }
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "strays": 0
+          }
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "limit": 24,
+            "perFrame": [
+              24,
+              24
+            ]
+          }
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "sharePerFrame": [
+              1.0,
+              1.0
+            ],
+            "required": 0.9
+          }
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "assets\\sprites\\characters\\ali_getup.png",
+      "kind": "character",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 30,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              144,
+              64
+            ],
+            "frames": 3
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "bottomRows": [
+              62,
+              62,
+              62
+            ]
+          }
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "heights": [
+              37,
+              43,
+              58
+            ],
+            "squashFrames": [
+              0,
+              1
+            ],
+            "spread": 0
+          }
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "strays": 0
+          }
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "limit": 24,
+            "perFrame": [
+              24,
+              24,
+              24
+            ]
+          }
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "sharePerFrame": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "required": 0.9
+          }
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "assets\\sprites\\characters\\ali_hurt.png",
+      "kind": "character",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 34,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              240,
+              64
+            ],
+            "frames": 5
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "bottomRows": [
+              62,
+              62,
+              62,
+              62,
+              62
+            ]
+          }
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "heights": [
+              58,
+              59,
+              58,
+              58,
+              58
+            ],
+            "squashFrames": [],
+            "spread": 1
+          }
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "strays": 0
+          }
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "limit": 24,
+            "perFrame": [
+              24,
+              24,
+              24,
+              24,
+              24
+            ]
+          }
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "sharePerFrame": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "required": 0.9
+          }
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "assets\\sprites\\characters\\ali_idle.png",
+      "kind": "character",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 30,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              192,
+              64
+            ],
+            "frames": 4
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "bottomRows": [
+              62,
+              62,
+              62,
+              62
+            ]
+          }
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "heights": [
+              52,
+              52,
+              53,
+              52
+            ],
+            "squashFrames": [],
+            "spread": 1
+          }
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "strays": 0
+          }
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "limit": 24,
+            "perFrame": [
+              24,
+              24,
+              24,
+              24
+            ]
+          }
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "sharePerFrame": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "required": 0.9
+          }
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "assets\\sprites\\characters\\ali_jump_up.png",
+      "kind": "character",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 28,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              96,
+              64
+            ],
+            "frames": 2
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "heights": [
+              34,
+              56
+            ],
+            "squashFrames": [
+              0,
+              1
+            ],
+            "spread": 0
+          }
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "strays": 0
+          }
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "limit": 24,
+            "perFrame": [
+              24,
+              24
+            ]
+          }
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "sharePerFrame": [
+              1.0,
+              1.0
+            ],
+            "required": 0.9
+          }
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "assets\\sprites\\characters\\ali_land.png",
+      "kind": "character",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 28,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              96,
+              64
+            ],
+            "frames": 2
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "bottomRows": [
+              62,
+              62
+            ]
+          }
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "heights": [
+              38,
+              55
+            ],
+            "squashFrames": [
+              0,
+              1
+            ],
+            "spread": 0
+          }
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "strays": 0
+          }
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "limit": 24,
+            "perFrame": [
+              24,
+              24
+            ]
+          }
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "sharePerFrame": [
+              1.0,
+              1.0
+            ],
+            "required": 0.9
+          }
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "assets\\sprites\\characters\\ali_portrait.png",
+      "kind": "character",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 24,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              32,
+              32
+            ],
+            "frames": 1
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "strays": 0
+          }
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "limit": 24,
+            "perFrame": [
+              24
+            ]
+          }
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "sharePerFrame": [
+              1.0
+            ],
+            "required": 0.9
+          }
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "assets\\sprites\\characters\\ali_run.png",
+      "kind": "character",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 33,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              384,
+              64
+            ],
+            "frames": 8
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "bottomRows": [
+              62,
+              62,
+              62,
+              62,
+              62,
+              62,
+              62,
+              62
+            ]
+          }
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "heights": [
+              47,
+              47,
+              47,
+              47,
+              47,
+              47,
+              47,
+              47
+            ],
+            "squashFrames": [],
+            "spread": 0
+          }
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "strays": 0
+          }
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "limit": 24,
+            "perFrame": [
+              24,
+              24,
+              24,
+              24,
+              24,
+              24,
+              24,
+              24
+            ]
+          }
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "sharePerFrame": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "required": 0.9
+          }
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "assets\\sprites\\characters\\ali_slide.png",
+      "kind": "character",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 32,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              192,
+              64
+            ],
+            "frames": 4
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "bottomRows": [
+              62,
+              62,
+              62,
+              62
+            ]
+          }
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "heights": [
+              17,
+              22,
+              15,
+              22
+            ],
+            "squashFrames": [
+              1,
+              3
+            ],
+            "spread": 2
+          }
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "strays": 0
+          }
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "limit": 24,
+            "perFrame": [
+              24,
+              24,
+              24,
+              24
+            ]
+          }
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "sharePerFrame": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "required": 0.9
+          }
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "assets\\sprites\\characters\\ali_slip.png",
+      "kind": "character",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 38,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              288,
+              64
+            ],
+            "frames": 6
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "bottomRows": [
+              62,
+              62,
+              62,
+              62,
+              62,
+              62
+            ]
+          }
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "heights": [
+              47,
+              50,
+              57,
+              48,
+              27,
+              41
+            ],
+            "squashFrames": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "spread": 0
+          }
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "strays": 0
+          }
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "limit": 24,
+            "perFrame": [
+              24,
+              24,
+              24,
+              24,
+              24,
+              24
+            ]
+          }
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "sharePerFrame": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "required": 0.9
+          }
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "assets\\sprites\\characters\\ali_stumble.png",
+      "kind": "character",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 32,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              192,
+              64
+            ],
+            "frames": 4
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "bottomRows": [
+              62,
+              62,
+              62,
+              62
+            ]
+          }
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "heights": [
+              50,
+              50,
+              39,
+              50
+            ],
+            "squashFrames": [
+              2
+            ],
+            "spread": 0
+          }
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "strays": 0
+          }
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "limit": 24,
+            "perFrame": [
+              24,
+              24,
+              24,
+              24
+            ]
+          }
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "sharePerFrame": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "required": 0.9
+          }
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "file": "assets\\sprites\\characters\\ali_stun.png",
+      "kind": "character",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 30,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              192,
+              64
+            ],
+            "frames": 4
+          }
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "bottomRows": [
+              62,
+              62,
+              62,
+              62
+            ]
+          }
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "heights": [
+              60,
+              60,
+              59,
+              59
+            ],
+            "squashFrames": [
+              2,
+              3
+            ],
+            "spread": 0
+          }
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "strays": 0
+          }
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "limit": 24,
+            "perFrame": [
+              24,
+              24,
+              24,
+              24
+            ]
+          }
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "sharePerFrame": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "required": 0.9
+          }
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        }
+      ]
+    }
+  ],
+  "passed": 15,
+  "failed": 0
+}

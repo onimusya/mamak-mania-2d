@@ -1,0 +1,71 @@
+{
+  "ok": true,
+  "input": "c:\\Projects\\Web\\mamak-mania-2d\\assets\\_raw\\task-20261129-06\\land.take1.cells.png",
+  "png": "assets\\sprites\\characters\\ali_land.png",
+  "json": "assets\\sprites\\characters\\ali_land.json",
+  "name": "ali_land",
+  "kind": "character",
+  "warnings": [
+    "frame 0: height 38px vs common 46px is more than 15% apart, not normalised",
+    "frame 1: height 55px vs common 46px is more than 15% apart, not normalised"
+  ],
+  "key": [
+    255,
+    0,
+    255
+  ],
+  "sourceOpaqueShare": 0.2138,
+  "grid": {
+    "x": null,
+    "y": null
+  },
+  "nativeSize": [
+    768,
+    512
+  ],
+  "cuts": [
+    0,
+    384,
+    768
+  ],
+  "contentNative": [
+    [
+      252,
+      263
+    ],
+    [
+      225,
+      386
+    ]
+  ],
+  "nativePerTargetPixel": 7.0,
+  "frames": [
+    {
+      "contentTarget": [
+        36,
+        38
+      ],
+      "nativePerPixel": [
+        7.0,
+        6.921
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        32,
+        55
+      ],
+      "nativePerPixel": [
+        7.031,
+        7.018
+      ],
+      "colours": 24
+    }
+  ],
+  "strayPixelsRemoved": 2,
+  "outlinePixelsSet": 251,
+  "coloursMerged": 39,
+  "align": "bottom",
+  "seconds": 0.53
+}

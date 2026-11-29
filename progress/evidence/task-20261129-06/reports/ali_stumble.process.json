@@ -1,0 +1,102 @@
+{
+  "ok": true,
+  "input": "c:\\Projects\\Web\\mamak-mania-2d\\assets\\_raw\\task-20261129-06\\stumble.take1.cells.png",
+  "png": "assets\\sprites\\characters\\ali_stumble.png",
+  "json": "assets\\sprites\\characters\\ali_stumble.json",
+  "name": "ali_stumble",
+  "kind": "character",
+  "warnings": [
+    "frame 0: height 55px normalised to 50px"
+  ],
+  "key": [
+    255,
+    0,
+    255
+  ],
+  "sourceOpaqueShare": 0.2179,
+  "grid": {
+    "x": null,
+    "y": null
+  },
+  "nativeSize": [
+    1536,
+    512
+  ],
+  "cuts": [
+    0,
+    384,
+    768,
+    1152,
+    1536
+  ],
+  "contentNative": [
+    [
+      341,
+      385
+    ],
+    [
+      297,
+      350
+    ],
+    [
+      272,
+      276
+    ],
+    [
+      251,
+      353
+    ]
+  ],
+  "nativePerTargetPixel": 7.0,
+  "frames": [
+    {
+      "contentTarget": [
+        44,
+        50
+      ],
+      "nativePerPixel": [
+        7.75,
+        7.7
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        42,
+        50
+      ],
+      "nativePerPixel": [
+        7.071,
+        7.0
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        38,
+        39
+      ],
+      "nativePerPixel": [
+        7.158,
+        7.077
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        36,
+        50
+      ],
+      "nativePerPixel": [
+        6.972,
+        7.06
+      ],
+      "colours": 24
+    }
+  ],
+  "strayPixelsRemoved": 3,
+  "outlinePixelsSet": 478,
+  "coloursMerged": 88,
+  "align": "bottom",
+  "seconds": 1.17
+}

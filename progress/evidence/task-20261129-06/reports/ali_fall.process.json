@@ -1,0 +1,68 @@
+{
+  "ok": true,
+  "input": "c:\\Projects\\Web\\mamak-mania-2d\\assets\\_raw\\task-20261129-06\\fall.src.png",
+  "png": "assets\\sprites\\characters\\ali_fall.png",
+  "json": "assets\\sprites\\characters\\ali_fall.json",
+  "name": "ali_fall",
+  "kind": "character",
+  "warnings": [],
+  "key": [
+    255,
+    0,
+    255
+  ],
+  "sourceOpaqueShare": 0.23,
+  "grid": {
+    "x": null,
+    "y": null
+  },
+  "nativeSize": [
+    768,
+    512
+  ],
+  "cuts": [
+    0,
+    384,
+    768
+  ],
+  "contentNative": [
+    [
+      305,
+      317
+    ],
+    [
+      311,
+      311
+    ]
+  ],
+  "nativePerTargetPixel": 7.0,
+  "frames": [
+    {
+      "contentTarget": [
+        43,
+        45
+      ],
+      "nativePerPixel": [
+        7.093,
+        7.044
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        44,
+        44
+      ],
+      "nativePerPixel": [
+        7.068,
+        7.068
+      ],
+      "colours": 24
+    }
+  ],
+  "strayPixelsRemoved": 1,
+  "outlinePixelsSet": 218,
+  "coloursMerged": 38,
+  "align": "bottom",
+  "seconds": 0.53
+}

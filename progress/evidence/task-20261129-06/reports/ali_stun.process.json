@@ -1,0 +1,100 @@
+{
+  "ok": true,
+  "input": "c:\\Projects\\Web\\mamak-mania-2d\\assets\\_raw\\task-20261129-06\\stun.take1.cells.png",
+  "png": "assets\\sprites\\characters\\ali_stun.png",
+  "json": "assets\\sprites\\characters\\ali_stun.json",
+  "name": "ali_stun",
+  "kind": "character",
+  "warnings": [],
+  "key": [
+    255,
+    0,
+    255
+  ],
+  "sourceOpaqueShare": 0.2602,
+  "grid": {
+    "x": null,
+    "y": null
+  },
+  "nativeSize": [
+    1536,
+    512
+  ],
+  "cuts": [
+    0,
+    384,
+    768,
+    1152,
+    1536
+  ],
+  "contentNative": [
+    [
+      254,
+      421
+    ],
+    [
+      273,
+      421
+    ],
+    [
+      271,
+      387
+    ],
+    [
+      256,
+      395
+    ]
+  ],
+  "nativePerTargetPixel": 7.0,
+  "frames": [
+    {
+      "contentTarget": [
+        36,
+        60
+      ],
+      "nativePerPixel": [
+        7.056,
+        7.017
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        39,
+        60
+      ],
+      "nativePerPixel": [
+        7.0,
+        7.017
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        39,
+        55
+      ],
+      "nativePerPixel": [
+        6.949,
+        7.036
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        36,
+        56
+      ],
+      "nativePerPixel": [
+        7.111,
+        7.054
+      ],
+      "colours": 24
+    }
+  ],
+  "strayPixelsRemoved": 2,
+  "outlinePixelsSet": 569,
+  "coloursMerged": 91,
+  "align": "bottom",
+  "seconds": 1.19
+}

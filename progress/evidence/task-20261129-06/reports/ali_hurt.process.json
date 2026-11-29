@@ -1,0 +1,121 @@
+{
+  "ok": true,
+  "input": "c:\\Projects\\Web\\mamak-mania-2d\\assets\\_raw\\task-20261129-06\\hurt.src.png",
+  "png": "assets\\sprites\\characters\\ali_hurt.png",
+  "json": "assets\\sprites\\characters\\ali_hurt.json",
+  "name": "ali_hurt",
+  "kind": "character",
+  "warnings": [
+    "frame 0: height 60px normalised to 58px",
+    "frame 2: height 52px normalised to 58px",
+    "frame 3: height 62px normalised to 58px",
+    "frame 4: height 60px normalised to 58px"
+  ],
+  "key": [
+    255,
+    0,
+    255
+  ],
+  "sourceOpaqueShare": 0.2636,
+  "grid": {
+    "x": null,
+    "y": null
+  },
+  "nativeSize": [
+    1920,
+    512
+  ],
+  "cuts": [
+    0,
+    384,
+    768,
+    1152,
+    1536,
+    1920
+  ],
+  "contentNative": [
+    [
+      283,
+      418
+    ],
+    [
+      320,
+      413
+    ],
+    [
+      231,
+      366
+    ],
+    [
+      307,
+      458
+    ],
+    [
+      340,
+      417
+    ]
+  ],
+  "nativePerTargetPixel": 7.0,
+  "frames": [
+    {
+      "contentTarget": [
+        39,
+        58
+      ],
+      "nativePerPixel": [
+        7.256,
+        7.207
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        46,
+        59
+      ],
+      "nativePerPixel": [
+        6.957,
+        7.0
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        37,
+        58
+      ],
+      "nativePerPixel": [
+        6.243,
+        6.31
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        39,
+        58
+      ],
+      "nativePerPixel": [
+        7.872,
+        7.897
+      ],
+      "colours": 24
+    },
+    {
+      "contentTarget": [
+        47,
+        58
+      ],
+      "nativePerPixel": [
+        7.234,
+        7.19
+      ],
+      "colours": 24
+    }
+  ],
+  "strayPixelsRemoved": 7,
+  "outlinePixelsSet": 749,
+  "coloursMerged": 117,
+  "align": "bottom",
+  "seconds": 1.55
+}

@@ -273,8 +273,8 @@
       "id": "task-20261129-06",
       "number": 6,
       "title": "Ali sprite sheets",
-      "folder": "in-progress",
-      "statusField": "in-progress",
+      "folder": "testing",
+      "statusField": "testing",
       "statusMatchesFolder": true,
       "phase": "1 Foundation",
       "builder": "wf-coder (loads the `media-generation` skill)",
@@ -285,7 +285,7 @@
       "created": "2026-11-29",
       "started": "2026-11-29",
       "finished": "",
-      "file": "docs/tasks/in-progress/task-20261129-06.md"
+      "file": "docs/tasks/testing/task-20261129-06.md"
     },
     {
       "id": "task-20261129-07",
@@ -668,12 +668,196 @@
   ],
   "taskCounts": {
     "pending": 21,
-    "in-progress": 1,
-    "testing": 0,
+    "in-progress": 0,
+    "testing": 1,
     "done": 5,
     "failed": 0
   },
   "screenshots": [
+    {
+      "file": "evidence/task-20261129-06/review/ali_celebrate.webp",
+      "task": "task-20261129-06",
+      "screen": "ali-celebrate",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of ali-celebrate from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/review/ali_dive.webp",
+      "task": "task-20261129-06",
+      "screen": "ali-dive",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of ali-dive from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/review/ali_faint.webp",
+      "task": "task-20261129-06",
+      "screen": "ali-faint",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of ali-faint from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/review/ali_fall.webp",
+      "task": "task-20261129-06",
+      "screen": "ali-fall",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of ali-fall from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/review/ali_getup.webp",
+      "task": "task-20261129-06",
+      "screen": "ali-getup",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of ali-getup from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/review/ali_hurt.webp",
+      "task": "task-20261129-06",
+      "screen": "ali-hurt",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of ali-hurt from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/review/ali_idle.webp",
+      "task": "task-20261129-06",
+      "screen": "ali-idle",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of ali-idle from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/review/ali_jump_up.webp",
+      "task": "task-20261129-06",
+      "screen": "ali-jump-up",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of ali-jump-up from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/review/ali_land.webp",
+      "task": "task-20261129-06",
+      "screen": "ali-land",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of ali-land from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/review/ali_portrait.webp",
+      "task": "task-20261129-06",
+      "screen": "ali-portrait",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of ali-portrait from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/review/ali_run.webp",
+      "task": "task-20261129-06",
+      "screen": "ali-run",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of ali-run from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/review/ali_slide.webp",
+      "task": "task-20261129-06",
+      "screen": "ali-slide",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of ali-slide from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/review/ali_slip.webp",
+      "task": "task-20261129-06",
+      "screen": "ali-slip",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of ali-slip from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/review/ali_stumble.webp",
+      "task": "task-20261129-06",
+      "screen": "ali-stumble",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of ali-stumble from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/review/ali_stun.webp",
+      "task": "task-20261129-06",
+      "screen": "ali-stun",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of ali-stun from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/anchor/ali-anchor.webp",
+      "task": "task-20261129-06",
+      "screen": "anchor-ali-anchor",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of anchor-ali-anchor from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/anchor/reference-board.webp",
+      "task": "task-20261129-06",
+      "screen": "anchor-reference-board",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of anchor-reference-board from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/compare/celebrate-vs-R10.webp",
+      "task": "task-20261129-06",
+      "screen": "compare-celebrate-vs-r10",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of compare-celebrate-vs-r10 from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/compare/dive-vs-R06.webp",
+      "task": "task-20261129-06",
+      "screen": "compare-dive-vs-r06",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of compare-dive-vs-r06 from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/compare/hurt-vs-R08.webp",
+      "task": "task-20261129-06",
+      "screen": "compare-hurt-vs-r08",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of compare-hurt-vs-r08 from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/compare/idle-vs-R02.webp",
+      "task": "task-20261129-06",
+      "screen": "compare-idle-vs-r02",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of compare-idle-vs-r02 from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/compare/run-vs-R05.webp",
+      "task": "task-20261129-06",
+      "screen": "compare-run-vs-r05",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of compare-run-vs-r05 from task-20261129-06"
+    },
+    {
+      "file": "evidence/task-20261129-06/contact-sheet.png",
+      "task": "task-20261129-06",
+      "screen": "contact-sheet",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of contact-sheet from task-20261129-06"
+    },
     {
       "file": "evidence/task-20261129-05/critic/current/nonfinite/item_nonfinite.png",
       "task": "task-20261129-05",
@@ -4007,6 +4191,168 @@
       {
         "name": "unit-tests.txt",
         "bytes": 1333
+      }
+    ],
+    "task-20261129-06": [
+      {
+        "name": "anchor/ali-anchor.webp",
+        "bytes": 110758
+      },
+      {
+        "name": "anchor/reference-board.webp",
+        "bytes": 236734
+      },
+      {
+        "name": "check-report.json",
+        "bytes": 41134
+      },
+      {
+        "name": "compare/celebrate-vs-R10.webp",
+        "bytes": 168034
+      },
+      {
+        "name": "compare/dive-vs-R06.webp",
+        "bytes": 58678
+      },
+      {
+        "name": "compare/hurt-vs-R08.webp",
+        "bytes": 152070
+      },
+      {
+        "name": "compare/idle-vs-R02.webp",
+        "bytes": 90824
+      },
+      {
+        "name": "compare/run-vs-R05.webp",
+        "bytes": 152724
+      },
+      {
+        "name": "contact-sheet.png",
+        "bytes": 188717
+      },
+      {
+        "name": "ledger-total.json",
+        "bytes": 217
+      },
+      {
+        "name": "reports/ali_celebrate.process.json",
+        "bytes": 1857
+      },
+      {
+        "name": "reports/ali_dive.process.json",
+        "bytes": 1393
+      },
+      {
+        "name": "reports/ali_faint.process.json",
+        "bytes": 1916
+      },
+      {
+        "name": "reports/ali_fall.process.json",
+        "bytes": 1047
+      },
+      {
+        "name": "reports/ali_getup.process.json",
+        "bytes": 1258
+      },
+      {
+        "name": "reports/ali_hurt.process.json",
+        "bytes": 1831
+      },
+      {
+        "name": "reports/ali_idle.process.json",
+        "bytes": 1550
+      },
+      {
+        "name": "reports/ali_jump_up.process.json",
+        "bytes": 1059
+      },
+      {
+        "name": "reports/ali_land.process.json",
+        "bytes": 1221
+      },
+      {
+        "name": "reports/ali_portrait.process.json",
+        "bytes": 877
+      },
+      {
+        "name": "reports/ali_run.process.json",
+        "bytes": 2519
+      },
+      {
+        "name": "reports/ali_slide.process.json",
+        "bytes": 1452
+      },
+      {
+        "name": "reports/ali_slip.process.json",
+        "bytes": 1982
+      },
+      {
+        "name": "reports/ali_stumble.process.json",
+        "bytes": 1509
+      },
+      {
+        "name": "reports/ali_stun.process.json",
+        "bytes": 1452
+      },
+      {
+        "name": "review/ali_celebrate.webp",
+        "bytes": 110150
+      },
+      {
+        "name": "review/ali_dive.webp",
+        "bytes": 37700
+      },
+      {
+        "name": "review/ali_faint.webp",
+        "bytes": 93892
+      },
+      {
+        "name": "review/ali_fall.webp",
+        "bytes": 37348
+      },
+      {
+        "name": "review/ali_getup.webp",
+        "bytes": 50928
+      },
+      {
+        "name": "review/ali_hurt.webp",
+        "bytes": 98562
+      },
+      {
+        "name": "review/ali_idle.webp",
+        "bytes": 63462
+      },
+      {
+        "name": "review/ali_jump_up.webp",
+        "bytes": 31836
+      },
+      {
+        "name": "review/ali_land.webp",
+        "bytes": 36606
+      },
+      {
+        "name": "review/ali_portrait.webp",
+        "bytes": 12956
+      },
+      {
+        "name": "review/ali_run.webp",
+        "bytes": 127388
+      },
+      {
+        "name": "review/ali_slide.webp",
+        "bytes": 40918
+      },
+      {
+        "name": "review/ali_slip.webp",
+        "bytes": 98086
+      },
+      {
+        "name": "review/ali_stumble.webp",
+        "bytes": 65898
+      },
+      {
+        "name": "review/ali_stun.webp",
+        "bytes": 79514
       }
     ]
   }

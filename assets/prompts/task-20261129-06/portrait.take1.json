@@ -1,0 +1,17 @@
+{
+  "id": "portrait.take1",
+  "task": "task-20261129-06",
+  "kind": "image edit",
+  "provider": "openai",
+  "model": "gpt-image-2",
+  "parameters": {
+    "size": "1024x1024",
+    "n": 1
+  },
+  "seed": null,
+  "output": "assets/_raw/task-20261129-06/portrait.take1.png",
+  "prompt": "This image is a close-up of Ali, a young trainee waiter of about 18, from an approved pixel-art game character sheet. Redraw him as a tiny game portrait for a tutorial tip box: head and shoulders only, centred, facing slightly to the right, a friendly closed-mouth smile with a little warmth, big expressive dark eyes with small white highlights, messy spiky black hair, warm tan skin, white shirt collar with the red-and-white chequered towel over one shoulder. Keep exactly the same face, hair, colours and drawing style as the reference. The head fills about 70% of the image height and the shoulders end at the bottom edge with a flat cut.\nThe portrait must read at a very small size (32x32 pixels): very chunky shapes, large pixel blocks (each art pixel about 32 px in this image), few details, strong 1-pixel dark outline, 3 shading tones per material. Perfectly flat solid magenta (#FF00FF) background, no frame, no text, no shadow.\nArt style: polished cosy indie-game pixel art, crisp square pixel blocks of equal size, no anti-aliasing, no blur, no gradients, no noise, no 3D rendering, warm saturated colours, light from the top-left.",
+  "notes": "ali_portrait 32x32 source, take 1",
+  "date": "2026-11-29",
+  "input_image": "c:\\Projects\\Web\\mamak-mania-2d\\assets\\_raw\\task-20261129-06\\boards\\portrait_in.png"
+}

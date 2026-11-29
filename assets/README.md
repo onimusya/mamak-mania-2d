@@ -42,6 +42,7 @@ The kind comes from the name (`item_`, `hazard_`, `vfx_`, `icon_`, `ui_`, `logo_
 | `--scale S` | Fixed native pixels per output pixel instead of fit-to-box |
 | `--fit exact` | Fill the frame (9-slice panels) instead of keeping the aspect |
 | `--key` | `auto` (border colour), `magenta`, `#RRGGBB`, `R,G,B` |
+| `--key-holes` | Also clear key-coloured gaps that the border cannot reach (between an arm, the tray and the head). Use it for every generated character |
 | `--normalize-height true/false` | Level silhouette heights across frames (on for ground characters; changes of more than 15% are refused and reported) |
 | `--ground true/false` | Writes `ground` into the JSON: check 4 applies. Default: characters except `jump_up`, `fall`, `dive`, `faint`, `celebrate` |
 | `--no-outline`, `--max-colours N` | Skip the outline pass; override the per-frame colour limit |
@@ -85,3 +86,20 @@ Writes `<name>.gif` for every sheet with 2 or more frames (4x nearest-neighbour 
 
 ### Sample run
 `python scripts/assets/research/run_samples.py --raw assets/_raw/task-20261129-05 --out progress/evidence/task-20261129-05/samples` runs the four task 05 samples (character strip, item, background strip, UI panel) through process, check and preview and writes before and after images. `research/compare_tools.py` reproduces the open-source tool comparison.
+
+## Character sheets from pose boards (task 06)
+Ali's 14 animations and portrait were made with this method; tasks 07 and 08 reuse it. Why and what worked: `docs/research/sprite-consistency.md`. Calls, settings and takes per sheet: `assets/prompts/task-20261129-06/README.md`.
+```
+# 1. one spec per chunk of at most 4 frames (character text, 4 reference tiles, one pose line per frame)
+python scripts/assets/ali_chunk_specs.py <raw-dir>              # example: writes specs/ali_<chunk>.json
+# 2. board + prompt + `image edit` call + ledger row + prompt file + cell cut (stops at the cap)
+python scripts/assets/char_chunk.py --spec <raw-dir>/specs/ali_run_a.json --take 1 [--dry-run]
+# 3. cut again if the model crossed a cell edge, join chunks, process, check, preview, review
+python scripts/assets/pose_board.py cells --image edit.png --layout boards/x.layout.json --out cells.png [--recentre] [--shift 2:56]
+python scripts/assets/pose_board.py strip run_a.cells.png run_b.cells.png --out run.src.png
+python scripts/assets/process.py run.src.png --name ali_run --kind character --frames 8 --frame-size 48x64 --scale 7 --fps 14 --key magenta --key-holes --out-dir assets/sprites/characters
+python scripts/assets/check.py assets/sprites/characters
+python scripts/assets/preview.py assets/sprites --out-dir assets/sprites/_preview --verify
+python scripts/assets/review_strip.py assets/sprites/characters/ali_run.png --out progress/evidence/<task>/review/ali_run.webp [--ref assets/reference/R05....png --ref-box x0,y0,x1,y1 --ref-scale N]
+```
+`gen_log.py log|run` writes the `ledger.csv` row and the prompt JSON and refuses a call that would pass `--cap`. `review_strip.py` draws every frame at 6x on night-3 and a checkerboard with the feet baseline, at most 4 frames per row, so a vision critic sees every frame. Set `MEDIA_GEN_CLI` to a copy of the CLI when `image edit` fails with "unsupported mimetype" (see the prompts README).
