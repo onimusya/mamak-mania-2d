@@ -1,0 +1,17 @@
+{
+  "pair-fixture01": [
+    { "judge": "judge-1", "answer": "A", "reasons": "Cleaner pixels", "weakness": "Reference is blurry" },
+    { "judge": "judge-2", "answer": "A" },
+    { "judge": "judge-3", "answer": "B" }
+  ],
+  "pair-fixture02": [
+    { "judge": "judge-1", "answer": "A" },
+    { "judge": "judge-2", "answer": "tie" },
+    { "judge": "judge-3", "answer": "A" }
+  ],
+  "pair-fixture03": [
+    { "judge": "judge-1", "answer": "A" },
+    { "judge": "judge-2", "answer": "B" },
+    { "judge": "judge-3", "answer": "tie" }
+  ]
+}

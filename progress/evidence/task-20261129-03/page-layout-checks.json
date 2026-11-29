@@ -1,0 +1,89 @@
+{
+  "iphone-14-portrait": {
+    "innerWidth": 390,
+    "docScrollWidth": 390,
+    "bodyScrollWidth": 390,
+    "h1": 1,
+    "h2": [
+      "Latest build",
+      "Phase checklists",
+      "Task board",
+      "Screenshot timeline",
+      "Critic verdicts",
+      "Test evidence",
+      "Blockers and next gaps"
+    ],
+    "imgs": 6,
+    "imgsWithoutAlt": 0,
+    "sha": "dee84547d651ad75830fdc6475304bf8cb87e2aa",
+    "metaCommit": "dee84547d651ad75830fdc6475304bf8cb87e2aa",
+    "ci": "No pushed commit to look up. open the runs list",
+    "tasks": 27,
+    "taskByStatus": {
+      "pending": 24,
+      "in-progress": 1,
+      "testing": 0,
+      "done": 2,
+      "failed": 0
+    },
+    "consoleMessages": []
+  },
+  "desktop-720": {
+    "innerWidth": 1280,
+    "docScrollWidth": 1280,
+    "bodyScrollWidth": 1100,
+    "h1": 1,
+    "h2": [
+      "Latest build",
+      "Phase checklists",
+      "Task board",
+      "Screenshot timeline",
+      "Critic verdicts",
+      "Test evidence",
+      "Blockers and next gaps"
+    ],
+    "imgs": 6,
+    "imgsWithoutAlt": 0,
+    "sha": "dee84547d651ad75830fdc6475304bf8cb87e2aa",
+    "metaCommit": "dee84547d651ad75830fdc6475304bf8cb87e2aa",
+    "ci": "No pushed commit to look up. open the runs list",
+    "tasks": 27,
+    "taskByStatus": {
+      "pending": 24,
+      "in-progress": 1,
+      "testing": 0,
+      "done": 2,
+      "failed": 0
+    },
+    "consoleMessages": []
+  },
+  "pixel-7-landscape": {
+    "innerWidth": 863,
+    "docScrollWidth": 863,
+    "bodyScrollWidth": 863,
+    "h1": 1,
+    "h2": [
+      "Latest build",
+      "Phase checklists",
+      "Task board",
+      "Screenshot timeline",
+      "Critic verdicts",
+      "Test evidence",
+      "Blockers and next gaps"
+    ],
+    "imgs": 6,
+    "imgsWithoutAlt": 0,
+    "sha": "dee84547d651ad75830fdc6475304bf8cb87e2aa",
+    "metaCommit": "dee84547d651ad75830fdc6475304bf8cb87e2aa",
+    "ci": "No pushed commit to look up. open the runs list",
+    "tasks": 27,
+    "taskByStatus": {
+      "pending": 24,
+      "in-progress": 1,
+      "testing": 0,
+      "done": 2,
+      "failed": 0
+    },
+    "consoleMessages": []
+  }
+}

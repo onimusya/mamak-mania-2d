@@ -1,0 +1,60 @@
+{
+  "criteria": {
+    "F1": {
+      "status": "in-progress",
+      "note": "Public repo, green CI run and Pages serving the commit are verified by the task 02 critic. The progress page is built by task 03 and is live at /mamak-mania-2d/progress/; F1 turns done when the task 03 critic passes.",
+      "evidence": [
+        "evidence/task-20261129-02/final-actions-run-46208344788.json",
+        "evidence/task-20261129-03/page-layout-checks.json"
+      ]
+    }
+  },
+  "screenshots": [
+    {
+      "file": "evidence/task-20261129-02/boot-desktop-720.png",
+      "task": "task-20261129-02",
+      "screen": "boot",
+      "viewport": "desktop-720",
+      "caption": "Placeholder scene, local preview"
+    },
+    {
+      "file": "evidence/task-20261129-02/boot-pixel-7-landscape.png",
+      "task": "task-20261129-02",
+      "screen": "boot",
+      "viewport": "pixel-7-landscape",
+      "caption": "Placeholder scene, local preview"
+    },
+    {
+      "file": "evidence/task-20261129-02/final-pages-desktop-720.png",
+      "task": "task-20261129-02",
+      "screen": "boot",
+      "viewport": "desktop-720",
+      "caption": "Placeholder scene on the deployed Pages site (critic capture)"
+    },
+    {
+      "file": "evidence/task-20261129-02/final-pages-pixel-7-landscape.png",
+      "task": "task-20261129-02",
+      "screen": "boot",
+      "viewport": "pixel-7-landscape",
+      "caption": "Placeholder scene on the deployed Pages site (critic capture)"
+    },
+    {
+      "file": "evidence/task-20261129-02/pages-desktop-720-review.png",
+      "task": "task-20261129-02",
+      "screen": "boot",
+      "viewport": "desktop-720",
+      "caption": "GitHub Pages 404 at the first critic pass, before the deploy branch fix"
+    },
+    {
+      "file": "evidence/task-20261129-02/pages-pixel-7-landscape-review.png",
+      "task": "task-20261129-02",
+      "screen": "boot",
+      "viewport": "pixel-7-landscape",
+      "caption": "GitHub Pages 404 at the first critic pass, before the deploy branch fix"
+    }
+  ],
+  "verdicts": [],
+  "tests": [],
+  "blockers": [],
+  "nextGaps": []
+}

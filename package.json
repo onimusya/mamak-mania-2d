@@ -15,7 +15,8 @@
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "progress": "node scripts/progress/update.mjs"
   },
   "dependencies": {
     "phaser": "4.2.1"

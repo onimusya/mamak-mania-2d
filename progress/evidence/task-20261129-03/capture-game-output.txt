@@ -1,0 +1,2 @@
+C:\Projects\Web\mamak-mania-2d\progress\evidence\task-20261129-03\boot-desktop-720.png  (desktop-720, chromium, 4 console message(s))
+C:\Projects\Web\mamak-mania-2d\progress\evidence\task-20261129-03\boot-pixel-7-landscape.png  (pixel-7-landscape, chromium, 4 console message(s))

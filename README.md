@@ -22,6 +22,8 @@ npx playwright install chromium firefox webkit   # once
 npm run test:e2e     # Playwright smoke tests on every viewport project
 ```
 
+Progress page: https://onimusya.github.io/mamak-mania-2d/progress/ (latest build, screenshots, critic verdicts, test evidence). Rebuild its data with `npm run progress`.
+
 Add `?debug=1` (and optionally `&seed=42`) to the URL to expose `window.__MAMAK__` for tests.
 
 ## Built with

@@ -1,0 +1,1111 @@
+{
+  "schema": 1,
+  "repo": {
+    "name": "onimusya/mamak-mania-2d",
+    "url": "https://github.com/onimusya/mamak-mania-2d",
+    "pagesUrl": "https://onimusya.github.io/mamak-mania-2d/",
+    "actionsUrl": "https://github.com/onimusya/mamak-mania-2d/actions/workflows/ci-deploy.yml"
+  },
+  "phases": [
+    {
+      "name": "Phase 1: Foundation",
+      "criteria": [
+        {
+          "id": "F1",
+          "title": "Deploy",
+          "text": "Public repo exists; CI (lint, typecheck, unit, build, smoke) is green on the latest commit; GitHub Pages serves that commit; the progress page shows it.",
+          "status": "in-progress",
+          "note": "Public repo, green CI run and Pages serving the commit are verified by the task 02 critic. The progress page is built by task 03 and is live at /mamak-mania-2d/progress/; F1 turns done when the task 03 critic passes.",
+          "evidence": [
+            "evidence/task-20261129-02/final-actions-run-46208344788.json",
+            "evidence/task-20261129-03/page-layout-checks.json"
+          ]
+        },
+        {
+          "id": "F2",
+          "title": "References",
+          "text": "R01-R16 exist at desktop and phone sizes (R13 phone portrait only) as honest pixel art at the logical resolution, and the user approved the style at the checkpoint.",
+          "status": "not-started",
+          "note": "",
+          "evidence": []
+        },
+        {
+          "id": "F3",
+          "title": "Art set",
+          "text": "Every sprite sheet, background and UI asset for both modes is in assets/, passes the automated pipeline checks (DESIGN.md section 15) and has a passing critic verdict, or was redrawn in code after a failed verdict. The cost ledger total is at most $100 (all generation, audio included).",
+          "status": "not-started",
+          "note": "",
+          "evidence": []
+        },
+        {
+          "id": "F4",
+          "title": "Rules",
+          "text": "Unit tests cover every rule in sections 6 and 7 including fairness constraints; a determinism test replays a seeded input log to an identical event log.",
+          "status": "not-started",
+          "note": "",
+          "evidence": []
+        },
+        {
+          "id": "F5",
+          "title": "Flow",
+          "text": "A scripted Playwright run goes Preloader -> Title -> Mode select -> Mamak -> catches, a perfect, a drop, a bomb hit, a meter-full life loss -> game over -> results -> initials -> retry, on every test viewport, with zero console errors. High score and settings survive a reload.",
+          "status": "not-started",
+          "note": "",
+          "evidence": []
+        },
+        {
+          "id": "F6",
+          "title": "Controls",
+          "text": "Keyboard and touch each complete a full run; touch hit areas measure at least 48 CSS px; simultaneous run + jump touch works; pause on blur and on portrait rotation works.",
+          "status": "not-started",
+          "note": "",
+          "evidence": []
+        },
+        {
+          "id": "F7",
+          "title": "Performance and load",
+          "text": "Section 16.1 targets met, with the measured numbers recorded.",
+          "status": "not-started",
+          "note": "",
+          "evidence": []
+        },
+        {
+          "id": "F8",
+          "title": "Visual bar",
+          "text": "For every phase 1 screen (R01-R06, R08-R13) at desktop and phone sizes, at least 2 of 3 independent blind judges prefer our real screenshot over the reference.",
+          "status": "not-started",
+          "note": "",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "name": "Phase 2: Experience",
+      "criteria": [
+        {
+          "id": "E1",
+          "title": "Events",
+          "text": "CHEF AMUK!, Abang Teh, puddles, Oyen, customers, stools and surprise bombs behave as in section 8, each with unit tests for its rules and a captured frame sequence as evidence.",
+          "status": "not-started",
+          "note": "",
+          "evidence": []
+        },
+        {
+          "id": "E2",
+          "title": "Feedback",
+          "text": "Every event in DESIGN.md section 12 (feedback table) has its visual and audio response; reduced motion removes shake, flashes and hit-stop zoom (verified by screenshots and the debug event log).",
+          "status": "not-started",
+          "note": "",
+          "evidence": []
+        },
+        {
+          "id": "E3",
+          "title": "Audio",
+          "text": "Music, SFX and voice callouts play after the tap gate, volumes persist, loudness targets in section 11 are met (measured), and there are no audio errors in any browser project.",
+          "status": "not-started",
+          "note": "",
+          "evidence": []
+        },
+        {
+          "id": "E4",
+          "title": "Difficulty",
+          "text": "Over 50 seeds each, in the headless sim: a novice bot (300 ms reaction, +/-12 px aim error, no dive) has a median run of 60-120 s; an expert bot (100 ms reaction, +/-3 px, uses jump and dive) has a median run above 300 s; no seed contains an unfair pattern under section 7.4.",
+          "status": "not-started",
+          "note": "",
+          "evidence": []
+        },
+        {
+          "id": "E5",
+          "title": "Tutorial",
+          "text": "Shows once on the first run, can be skipped, teaches move, catch, jump/dive and bomb avoidance in at most 30 s.",
+          "status": "not-started",
+          "note": "",
+          "evidence": []
+        },
+        {
+          "id": "E6",
+          "title": "Feel bar",
+          "text": "For R05, R06, R07 and R08 captured as short frame sequences at desktop and phone sizes, at least 2 of 3 blind judges prefer ours over the reference.",
+          "status": "not-started",
+          "note": "",
+          "evidence": []
+        },
+        {
+          "id": "E7",
+          "title": "No regression",
+          "text": "All phase 1 criteria still pass (first download still under 5 MB; music may stream after the first run starts).",
+          "status": "not-started",
+          "note": "",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "name": "Phase 3: Enhancement",
+      "criteria": [
+        {
+          "id": "X1",
+          "title": "Unlock",
+          "text": "Pasar Malam unlocks exactly when a single Mamak run first reaches 2,000 (unit test + E2E via the debug hook); toast and popup show once; the unlock persists.",
+          "status": "not-started",
+          "note": "",
+          "evidence": []
+        },
+        {
+          "id": "X2",
+          "title": "Rules",
+          "text": "Items, hazards, rain and Burger Rush behave as in section 9.1, with unit tests; the bot difficulty criteria of E4 also hold for Pasar Malam.",
+          "status": "not-started",
+          "note": "",
+          "evidence": []
+        },
+        {
+          "id": "X3",
+          "title": "Visual and feel bar",
+          "text": "For R03 (unlocked), R14, R15 and R16, at least 2 of 3 blind judges prefer ours over the reference at desktop and phone sizes.",
+          "status": "not-started",
+          "note": "",
+          "evidence": []
+        },
+        {
+          "id": "X4",
+          "title": "Final pass",
+          "text": "Every screen at every test viewport re-judged with the same bar; every E2E flow for both modes passes; section 16.1 targets met with both modes; Pages is current; the progress page shows the final evidence.",
+          "status": "not-started",
+          "note": "",
+          "evidence": []
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task-20261129-01",
+      "number": 1,
+      "title": "Requirements, plan and project documents",
+      "folder": "done",
+      "statusField": "done",
+      "statusMatchesFolder": true,
+      "phase": "0 Planning",
+      "builder": "lead agent (Claude Opus 5.5), no sub-agents",
+      "critic": "user review and approval",
+      "judges": "n/a",
+      "dependsOn": "none",
+      "budget": "$0 (no generation)",
+      "created": "2026-11-29",
+      "started": "2026-11-28",
+      "finished": "2026-11-29",
+      "file": "docs/tasks/done/task-20261129-01.md"
+    },
+    {
+      "id": "task-20261129-02",
+      "number": 2,
+      "title": "Project scaffold, GitHub repo, CI and Pages deploy",
+      "folder": "done",
+      "statusField": "done",
+      "statusMatchesFolder": true,
+      "phase": "1 Foundation",
+      "builder": "wf-coder",
+      "critic": "wf-code-reviewer (fresh context)",
+      "judges": "n/a",
+      "dependsOn": "task-20261129-01 (plan approved)",
+      "budget": "$0",
+      "created": "2026-11-29",
+      "started": "2026-11-29",
+      "finished": "2026-11-29",
+      "file": "docs/tasks/done/task-20261129-02.md"
+    },
+    {
+      "id": "task-20261129-03",
+      "number": 3,
+      "title": "Live progress page and critic tooling",
+      "folder": "testing",
+      "statusField": "testing",
+      "statusMatchesFolder": true,
+      "phase": "1 Foundation",
+      "builder": "wf-coder",
+      "critic": "wf-code-reviewer (fresh context)",
+      "judges": "n/a",
+      "dependsOn": "task-20261129-02",
+      "budget": "$0",
+      "created": "2026-11-29",
+      "started": "2026-11-29",
+      "finished": "",
+      "file": "docs/tasks/testing/task-20261129-03.md"
+    },
+    {
+      "id": "task-20261129-04",
+      "number": 4,
+      "title": "Style exploration and the full reference screen set",
+      "folder": "pending",
+      "statusField": "pending",
+      "statusMatchesFolder": true,
+      "phase": "1 Foundation",
+      "builder": "wf-coder (loads the `media-generation` skill)",
+      "critic": "wf-code-reviewer (fresh context, vision)",
+      "judges": "3 blind judges for the style choice",
+      "dependsOn": "task-20261129-01 (plan approved). Can run in parallel with 02 and 03",
+      "budget": "$20",
+      "created": "2026-11-29",
+      "started": "",
+      "finished": "",
+      "file": "docs/tasks/pending/task-20261129-04.md"
+    },
+    {
+      "id": "task-20261129-05",
+      "number": 5,
+      "title": "Pixel-art cleanup pipeline and sheet checker",
+      "folder": "pending",
+      "statusField": "pending",
+      "statusMatchesFolder": true,
+      "phase": "1 Foundation",
+      "builder": "wf-coder",
+      "critic": "wf-code-reviewer (fresh context, vision)",
+      "judges": "n/a",
+      "dependsOn": "task-20261129-02, task-20261129-04 (style chosen)",
+      "budget": "$3",
+      "created": "2026-11-29",
+      "started": "",
+      "finished": "",
+      "file": "docs/tasks/pending/task-20261129-05.md"
+    },
+    {
+      "id": "task-20261129-06",
+      "number": 6,
+      "title": "Ali sprite sheets",
+      "folder": "pending",
+      "statusField": "pending",
+      "statusMatchesFolder": true,
+      "phase": "1 Foundation",
+      "builder": "wf-coder (loads the `media-generation` skill)",
+      "critic": "wf-code-reviewer (fresh context, vision)",
+      "judges": "optional, if the critic wants a blind check against R05/R06",
+      "dependsOn": "task-20261129-04 (user approved the style), task-20261129-05",
+      "budget": "$14",
+      "created": "2026-11-29",
+      "started": "",
+      "finished": "",
+      "file": "docs/tasks/pending/task-20261129-06.md"
+    },
+    {
+      "id": "task-20261129-07",
+      "number": 7,
+      "title": "Anneh Rajan sprite sheets",
+      "folder": "pending",
+      "statusField": "pending",
+      "statusMatchesFolder": true,
+      "phase": "1 Foundation",
+      "builder": "wf-coder (loads the `media-generation` skill)",
+      "critic": "wf-code-reviewer (fresh context, vision)",
+      "judges": "optional",
+      "dependsOn": "task-20261129-04 (user approved the style), task-20261129-05",
+      "budget": "$10",
+      "created": "2026-11-29",
+      "started": "",
+      "finished": "",
+      "file": "docs/tasks/pending/task-20261129-07.md"
+    },
+    {
+      "id": "task-20261129-08",
+      "number": 8,
+      "title": "Supporting cast sprite sheets",
+      "folder": "pending",
+      "statusField": "pending",
+      "statusMatchesFolder": true,
+      "phase": "1 Foundation (art for phases 2 and 3, made now as the user asked)",
+      "builder": "wf-coder (loads the `media-generation` skill)",
+      "critic": "wf-code-reviewer (fresh context, vision)",
+      "judges": "optional",
+      "dependsOn": "task-20261129-04 (user approved the style), task-20261129-05",
+      "budget": "$12",
+      "created": "2026-11-29",
+      "started": "",
+      "finished": "",
+      "file": "docs/tasks/pending/task-20261129-08.md"
+    },
+    {
+      "id": "task-20261129-09",
+      "number": 9,
+      "title": "Items, hazards, VFX and item icons",
+      "folder": "pending",
+      "statusField": "pending",
+      "statusMatchesFolder": true,
+      "phase": "1 Foundation (includes Pasar Malam items)",
+      "builder": "wf-coder (loads the `media-generation` skill)",
+      "critic": "wf-code-reviewer (fresh context, vision)",
+      "judges": "optional",
+      "dependsOn": "task-20261129-04 (user approved the style), task-20261129-05",
+      "budget": "$8",
+      "created": "2026-11-29",
+      "started": "",
+      "finished": "",
+      "file": "docs/tasks/pending/task-20261129-09.md"
+    },
+    {
+      "id": "task-20261129-10",
+      "number": 10,
+      "title": "Environments and title art",
+      "folder": "pending",
+      "statusField": "pending",
+      "statusMatchesFolder": true,
+      "phase": "1 Foundation (includes the Pasar Malam street)",
+      "builder": "wf-coder (loads the `media-generation` skill)",
+      "critic": "wf-code-reviewer (fresh context, vision)",
+      "judges": "optional",
+      "dependsOn": "task-20261129-04 (user approved the style), task-20261129-05",
+      "budget": "$10",
+      "created": "2026-11-29",
+      "started": "",
+      "finished": "",
+      "file": "docs/tasks/pending/task-20261129-10.md"
+    },
+    {
+      "id": "task-20261129-11",
+      "number": 11,
+      "title": "UI kit, fonts, logo and touch controls",
+      "folder": "pending",
+      "statusField": "pending",
+      "statusMatchesFolder": true,
+      "phase": "1 Foundation",
+      "builder": "wf-coder (loads the `media-generation` skill)",
+      "critic": "wf-code-reviewer (fresh context, vision)",
+      "judges": "optional",
+      "dependsOn": "task-20261129-04 (user approved the style), task-20261129-05",
+      "budget": "$6",
+      "created": "2026-11-29",
+      "started": "",
+      "finished": "",
+      "file": "docs/tasks/pending/task-20261129-11.md"
+    },
+    {
+      "id": "task-20261129-12",
+      "number": 12,
+      "title": "Game rules core (headless simulation) and unit tests",
+      "folder": "pending",
+      "statusField": "pending",
+      "statusMatchesFolder": true,
+      "phase": "1 Foundation",
+      "builder": "wf-coder",
+      "critic": "wf-code-reviewer (fresh context)",
+      "judges": "n/a",
+      "dependsOn": "task-20261129-02, and the art tasks 06-11 done (the user asked for the complete asset set before game coding starts)",
+      "budget": "$0",
+      "created": "2026-11-29",
+      "started": "",
+      "finished": "",
+      "file": "docs/tasks/pending/task-20261129-12.md"
+    },
+    {
+      "id": "task-20261129-13",
+      "number": 13,
+      "title": "Gameplay scene (Mamak): arena, characters, items, HUD and input",
+      "folder": "pending",
+      "statusField": "pending",
+      "statusMatchesFolder": true,
+      "phase": "1 Foundation",
+      "builder": "wf-coder",
+      "critic": "wf-code-reviewer (fresh context)",
+      "judges": "3 blind A/B judges for R05, R06, R08",
+      "dependsOn": "task-20261129-12, 06, 07, 09, 10, 11",
+      "budget": "$0",
+      "created": "2026-11-29",
+      "started": "",
+      "finished": "",
+      "file": "docs/tasks/pending/task-20261129-13.md"
+    },
+    {
+      "id": "task-20261129-14",
+      "number": 14,
+      "title": "Menus, flow screens and local saves",
+      "folder": "pending",
+      "statusField": "pending",
+      "statusMatchesFolder": true,
+      "phase": "1 Foundation",
+      "builder": "wf-coder",
+      "critic": "wf-code-reviewer (fresh context)",
+      "judges": "3 blind A/B judges for R01-R04, R09-R13",
+      "dependsOn": "task-20261129-12 (save schema and score data), 10, 11. Can run in parallel with 13 in its own worktree",
+      "budget": "$0",
+      "created": "2026-11-29",
+      "started": "",
+      "finished": "",
+      "file": "docs/tasks/pending/task-20261129-14.md"
+    },
+    {
+      "id": "task-20261129-15",
+      "number": 15,
+      "title": "Foundation gate (integration, performance, load, visual bar)",
+      "folder": "pending",
+      "statusField": "pending",
+      "statusMatchesFolder": true,
+      "phase": "1 Foundation",
+      "builder": "wf-coder (measurement scripts and fixes)",
+      "critic": "wf-code-reviewer (fresh context), a second independent critic for the integrated run",
+      "judges": "3 blind A/B judges for every phase 1 screen",
+      "dependsOn": "task-20261129-03, 13, 14",
+      "budget": "$0",
+      "created": "2026-11-29",
+      "started": "",
+      "finished": "",
+      "file": "docs/tasks/pending/task-20261129-15.md"
+    },
+    {
+      "id": "task-20261129-16",
+      "number": 16,
+      "title": "Juice and feedback pass",
+      "folder": "pending",
+      "statusField": "pending",
+      "statusMatchesFolder": true,
+      "phase": "2 Experience",
+      "builder": "wf-coder",
+      "critic": "wf-code-reviewer (fresh context)",
+      "judges": "3 blind A/B judges (feel)",
+      "dependsOn": "task-20261129-15",
+      "budget": "$0",
+      "created": "2026-11-29",
+      "started": "",
+      "finished": "",
+      "file": "docs/tasks/pending/task-20261129-16.md"
+    },
+    {
+      "id": "task-20261129-17",
+      "number": 17,
+      "title": "CHEF AMUK! boss event and surprise bombs",
+      "folder": "pending",
+      "statusField": "pending",
+      "statusMatchesFolder": true,
+      "phase": "2 Experience",
+      "builder": "wf-coder",
+      "critic": "wf-code-reviewer (fresh context)",
+      "judges": "3 blind A/B judges for R07",
+      "dependsOn": "task-20261129-15",
+      "budget": "$0",
+      "created": "2026-11-29",
+      "started": "",
+      "finished": "",
+      "file": "docs/tasks/pending/task-20261129-17.md"
+    },
+    {
+      "id": "task-20261129-18",
+      "number": 18,
+      "title": "Abang Teh and Teh Tarik puddles",
+      "folder": "pending",
+      "statusField": "pending",
+      "statusMatchesFolder": true,
+      "phase": "2 Experience",
+      "builder": "wf-coder",
+      "critic": "wf-code-reviewer (fresh context)",
+      "judges": "n/a (covered by the task 23 feel pass)",
+      "dependsOn": "task-20261129-15",
+      "budget": "$0",
+      "created": "2026-11-29",
+      "started": "",
+      "finished": "",
+      "file": "docs/tasks/pending/task-20261129-18.md"
+    },
+    {
+      "id": "task-20261129-19",
+      "number": 19,
+      "title": "Ambient life: Oyen, customers and knock-over stools",
+      "folder": "pending",
+      "statusField": "pending",
+      "statusMatchesFolder": true,
+      "phase": "2 Experience",
+      "builder": "wf-coder",
+      "critic": "wf-code-reviewer (fresh context)",
+      "judges": "n/a (covered by the task 23 feel pass)",
+      "dependsOn": "task-20261129-15",
+      "budget": "$0",
+      "created": "2026-11-29",
+      "started": "",
+      "finished": "",
+      "file": "docs/tasks/pending/task-20261129-19.md"
+    },
+    {
+      "id": "task-20261129-20",
+      "number": 20,
+      "title": "Mamak audio: music, SFX, voice callouts and audio settings",
+      "folder": "pending",
+      "statusField": "pending",
+      "statusMatchesFolder": true,
+      "phase": "2 Experience",
+      "builder": "wf-coder (loads the `media-generation` skill)",
+      "critic": "wf-code-reviewer (fresh context)",
+      "judges": "n/a",
+      "dependsOn": "task-20261129-15",
+      "budget": "$4",
+      "created": "2026-11-29",
+      "started": "",
+      "finished": "",
+      "file": "docs/tasks/pending/task-20261129-20.md"
+    },
+    {
+      "id": "task-20261129-21",
+      "number": 21,
+      "title": "First-run tutorial and accessibility settings",
+      "folder": "pending",
+      "statusField": "pending",
+      "statusMatchesFolder": true,
+      "phase": "2 Experience",
+      "builder": "wf-coder",
+      "critic": "wf-code-reviewer (fresh context)",
+      "judges": "n/a",
+      "dependsOn": "task-20261129-15",
+      "budget": "$0",
+      "created": "2026-11-29",
+      "started": "",
+      "finished": "",
+      "file": "docs/tasks/pending/task-20261129-21.md"
+    },
+    {
+      "id": "task-20261129-22",
+      "number": 22,
+      "title": "Difficulty tuning with simulated bots",
+      "folder": "pending",
+      "statusField": "pending",
+      "statusMatchesFolder": true,
+      "phase": "2 Experience",
+      "builder": "wf-coder",
+      "critic": "wf-code-reviewer (fresh context)",
+      "judges": "n/a",
+      "dependsOn": "task-20261129-17, 18, 19",
+      "budget": "$0",
+      "created": "2026-11-29",
+      "started": "",
+      "finished": "",
+      "file": "docs/tasks/pending/task-20261129-22.md"
+    },
+    {
+      "id": "task-20261129-23",
+      "number": 23,
+      "title": "Experience gate (integrated phase 2 verification)",
+      "folder": "pending",
+      "statusField": "pending",
+      "statusMatchesFolder": true,
+      "phase": "2 Experience",
+      "builder": "wf-coder (fixes)",
+      "critic": "wf-code-reviewer (fresh context), a second independent critic for the integrated run",
+      "judges": "3 blind A/B judges",
+      "dependsOn": "task-20261129-16 to 22",
+      "budget": "$0",
+      "created": "2026-11-29",
+      "started": "",
+      "finished": "",
+      "file": "docs/tasks/pending/task-20261129-23.md"
+    },
+    {
+      "id": "task-20261129-24",
+      "number": 24,
+      "title": "Pasar Malam scene, Abang Burger and the unlock flow",
+      "folder": "pending",
+      "statusField": "pending",
+      "statusMatchesFolder": true,
+      "phase": "3 Enhancement",
+      "builder": "wf-coder",
+      "critic": "wf-code-reviewer (fresh context)",
+      "judges": "3 blind A/B judges for R03 (unlocked), R14",
+      "dependsOn": "task-20261129-23",
+      "budget": "$0",
+      "created": "2026-11-29",
+      "started": "",
+      "finished": "",
+      "file": "docs/tasks/pending/task-20261129-24.md"
+    },
+    {
+      "id": "task-20261129-25",
+      "number": 25,
+      "title": "Pasar Malam rules: items, hazards, rain and Burger Rush",
+      "folder": "pending",
+      "statusField": "pending",
+      "statusMatchesFolder": true,
+      "phase": "3 Enhancement",
+      "builder": "wf-coder",
+      "critic": "wf-code-reviewer (fresh context)",
+      "judges": "3 blind A/B judges for R15, R16",
+      "dependsOn": "task-20261129-24",
+      "budget": "$0",
+      "created": "2026-11-29",
+      "started": "",
+      "finished": "",
+      "file": "docs/tasks/pending/task-20261129-25.md"
+    },
+    {
+      "id": "task-20261129-26",
+      "number": 26,
+      "title": "Pasar Malam audio",
+      "folder": "pending",
+      "statusField": "pending",
+      "statusMatchesFolder": true,
+      "phase": "3 Enhancement",
+      "builder": "wf-coder (loads the `media-generation` skill)",
+      "critic": "wf-code-reviewer (fresh context)",
+      "judges": "n/a",
+      "dependsOn": "task-20261129-24",
+      "budget": "$1",
+      "created": "2026-11-29",
+      "started": "",
+      "finished": "",
+      "file": "docs/tasks/pending/task-20261129-26.md"
+    },
+    {
+      "id": "task-20261129-27",
+      "number": 27,
+      "title": "Enhancement gate: final full-game pass and release",
+      "folder": "pending",
+      "statusField": "pending",
+      "statusMatchesFolder": true,
+      "phase": "3 Enhancement",
+      "builder": "wf-coder (fixes)",
+      "critic": "wf-code-reviewer (fresh context), a second independent critic for the integrated run",
+      "judges": "3 blind A/B judges for every screen",
+      "dependsOn": "task-20261129-25, 26",
+      "budget": "$0",
+      "created": "2026-11-29",
+      "started": "",
+      "finished": "",
+      "file": "docs/tasks/pending/task-20261129-27.md"
+    }
+  ],
+  "taskCounts": {
+    "pending": 24,
+    "in-progress": 0,
+    "testing": 1,
+    "done": 2,
+    "failed": 0
+  },
+  "screenshots": [
+    {
+      "file": "evidence/task-20261129-03/boot-desktop-720.png",
+      "task": "task-20261129-03",
+      "screen": "boot",
+      "viewport": "desktop-720",
+      "caption": "",
+      "alt": "Screenshot of boot at desktop-720 from task-20261129-03"
+    },
+    {
+      "file": "evidence/task-20261129-03/boot-pixel-7-landscape.png",
+      "task": "task-20261129-03",
+      "screen": "boot",
+      "viewport": "pixel-7-landscape",
+      "caption": "",
+      "alt": "Screenshot of boot at pixel-7-landscape from task-20261129-03"
+    },
+    {
+      "file": "evidence/task-20261129-03/progress-page-desktop-720.png",
+      "task": "task-20261129-03",
+      "screen": "progress",
+      "viewport": "desktop-720",
+      "caption": "",
+      "alt": "Screenshot of progress at desktop-720 from task-20261129-03"
+    },
+    {
+      "file": "evidence/task-20261129-03/progress-page-iphone-14-portrait.png",
+      "task": "task-20261129-03",
+      "screen": "progress",
+      "viewport": "iphone-14-portrait",
+      "caption": "",
+      "alt": "Screenshot of progress at iphone-14-portrait from task-20261129-03"
+    },
+    {
+      "file": "evidence/task-20261129-03/sample-pair.png",
+      "task": "task-20261129-03",
+      "screen": "sample-pair",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of sample-pair from task-20261129-03"
+    },
+    {
+      "file": "evidence/task-20261129-02/boot-desktop-720.png",
+      "task": "task-20261129-02",
+      "screen": "boot",
+      "viewport": "desktop-720",
+      "caption": "Placeholder scene, local preview",
+      "alt": "Screenshot of boot at desktop-720 from task-20261129-02: Placeholder scene, local preview"
+    },
+    {
+      "file": "evidence/task-20261129-02/final-pages-desktop-720.png",
+      "task": "task-20261129-02",
+      "screen": "boot",
+      "viewport": "desktop-720",
+      "caption": "Placeholder scene on the deployed Pages site (critic capture)",
+      "alt": "Screenshot of boot at desktop-720 from task-20261129-02: Placeholder scene on the deployed Pages site (critic capture)"
+    },
+    {
+      "file": "evidence/task-20261129-02/pages-desktop-720-review.png",
+      "task": "task-20261129-02",
+      "screen": "boot",
+      "viewport": "desktop-720",
+      "caption": "GitHub Pages 404 at the first critic pass, before the deploy branch fix",
+      "alt": "Screenshot of boot at desktop-720 from task-20261129-02: GitHub Pages 404 at the first critic pass, before the deploy branch fix"
+    },
+    {
+      "file": "evidence/task-20261129-02/boot-pixel-7-landscape.png",
+      "task": "task-20261129-02",
+      "screen": "boot",
+      "viewport": "pixel-7-landscape",
+      "caption": "Placeholder scene, local preview",
+      "alt": "Screenshot of boot at pixel-7-landscape from task-20261129-02: Placeholder scene, local preview"
+    },
+    {
+      "file": "evidence/task-20261129-02/final-pages-pixel-7-landscape.png",
+      "task": "task-20261129-02",
+      "screen": "boot",
+      "viewport": "pixel-7-landscape",
+      "caption": "Placeholder scene on the deployed Pages site (critic capture)",
+      "alt": "Screenshot of boot at pixel-7-landscape from task-20261129-02: Placeholder scene on the deployed Pages site (critic capture)"
+    },
+    {
+      "file": "evidence/task-20261129-02/pages-pixel-7-landscape-review.png",
+      "task": "task-20261129-02",
+      "screen": "boot",
+      "viewport": "pixel-7-landscape",
+      "caption": "GitHub Pages 404 at the first critic pass, before the deploy branch fix",
+      "alt": "Screenshot of boot at pixel-7-landscape from task-20261129-02: GitHub Pages 404 at the first critic pass, before the deploy branch fix"
+    }
+  ],
+  "verdicts": [
+    {
+      "task": "task-20261129-02",
+      "critic": "wf-code-reviewer, gpt-5.6-terra, fresh context",
+      "result": "PASS",
+      "gap": "none for task 02. Gameplay, art and the progress page belong to later tasks.",
+      "commit": "1882f179ddcba868690e5665b874f979273a7436",
+      "evidence": "evidence/task-20261129-02/",
+      "source": "docs/tasks/task-20261129-02"
+    }
+  ],
+  "tests": [
+    {
+      "kind": "e2e",
+      "label": "Playwright (e2e-results.json)",
+      "result": "14 passed, 0 failed, 0 flaky, 0 skipped in 19923 ms",
+      "task": "task-20261129-03",
+      "file": "evidence/task-20261129-03/e2e-results.json",
+      "source": "evidence"
+    },
+    {
+      "kind": "unit",
+      "label": "Vitest (unit-tests.txt)",
+      "result": "Tests: 10 passed, 0 failed. Files: 3 passed, 0 failed. Duration 808ms",
+      "task": "task-20261129-03",
+      "file": "evidence/task-20261129-03/unit-tests.txt",
+      "source": "evidence"
+    },
+    {
+      "kind": "e2e",
+      "label": "Playwright (e2e-results.json)",
+      "result": "14 passed, 0 failed, 0 flaky, 0 skipped in 14887 ms",
+      "task": "task-20261129-02",
+      "file": "evidence/task-20261129-02/e2e-results.json",
+      "source": "evidence"
+    },
+    {
+      "kind": "e2e",
+      "label": "Playwright (final-clean-e2e-results.json)",
+      "result": "14 passed, 0 failed, 0 flaky, 0 skipped in 14190 ms",
+      "task": "task-20261129-02",
+      "file": "evidence/task-20261129-02/final-clean-e2e-results.json",
+      "source": "evidence"
+    },
+    {
+      "kind": "e2e",
+      "label": "Playwright (fresh-clone-e2e-results.json)",
+      "result": "14 passed, 0 failed, 0 flaky, 0 skipped in 18066 ms",
+      "task": "task-20261129-02",
+      "file": "evidence/task-20261129-02/fresh-clone-e2e-results.json",
+      "source": "evidence"
+    },
+    {
+      "kind": "unit",
+      "label": "Vitest (final-clean-unit-tests.txt)",
+      "result": "Tests: 8 passed, 0 failed. Files: 2 passed, 0 failed. Duration 573ms",
+      "task": "task-20261129-02",
+      "file": "evidence/task-20261129-02/final-clean-unit-tests.txt",
+      "source": "evidence"
+    },
+    {
+      "kind": "unit",
+      "label": "Vitest (unit-tests.txt)",
+      "result": "Tests: 8 passed, 0 failed. Files: 2 passed, 0 failed. Duration 343ms",
+      "task": "task-20261129-02",
+      "file": "evidence/task-20261129-02/unit-tests.txt",
+      "source": "evidence"
+    }
+  ],
+  "blockers": [],
+  "nextGaps": [],
+  "evidence": {
+    "task-20261129-02": [
+      {
+        "name": "boot-desktop-720.png",
+        "bytes": 11499
+      },
+      {
+        "name": "boot-pixel-7-landscape.png",
+        "bytes": 17811
+      },
+      {
+        "name": "build.txt",
+        "bytes": 406
+      },
+      {
+        "name": "e2e-results.json",
+        "bytes": 28330
+      },
+      {
+        "name": "e2e.txt",
+        "bytes": 5160
+      },
+      {
+        "name": "final-actions-run-46208344788.json",
+        "bytes": 7584
+      },
+      {
+        "name": "final-clean-build.txt",
+        "bytes": 790
+      },
+      {
+        "name": "final-clean-e2e-results.json",
+        "bytes": 30566
+      },
+      {
+        "name": "final-clean-e2e-snapshot-measurements.json",
+        "bytes": 3496
+      },
+      {
+        "name": "final-clean-e2e.txt",
+        "bytes": 3948
+      },
+      {
+        "name": "final-clean-gitignore-and-secrets.txt",
+        "bytes": 54
+      },
+      {
+        "name": "final-clean-head.txt",
+        "bytes": 86
+      },
+      {
+        "name": "final-clean-lint-sim-phaser-import-fails.txt",
+        "bytes": 760
+      },
+      {
+        "name": "final-clean-lint.txt",
+        "bytes": 92
+      },
+      {
+        "name": "final-clean-node-version.txt",
+        "bytes": 22
+      },
+      {
+        "name": "final-clean-npm-ci.txt",
+        "bytes": 304
+      },
+      {
+        "name": "final-clean-package-versions.json",
+        "bytes": 3428
+      },
+      {
+        "name": "final-clean-typecheck.txt",
+        "bytes": 110
+      },
+      {
+        "name": "final-clean-unit-tests.txt",
+        "bytes": 644
+      },
+      {
+        "name": "final-github-repo.json",
+        "bytes": 348
+      },
+      {
+        "name": "final-pages-desktop-720.png",
+        "bytes": 11499
+      },
+      {
+        "name": "final-pages-http.json",
+        "bytes": 466
+      },
+      {
+        "name": "final-pages-live-measurements.json",
+        "bytes": 5931
+      },
+      {
+        "name": "final-pages-pixel-7-landscape.png",
+        "bytes": 17811
+      },
+      {
+        "name": "fresh-clone-e2e-results.json",
+        "bytes": 30908
+      },
+      {
+        "name": "fresh-clone-e2e.txt",
+        "bytes": 1963
+      },
+      {
+        "name": "fresh-clone-security-and-ignore.txt",
+        "bytes": 110
+      },
+      {
+        "name": "fresh-clone-sim-phaser-lint.txt",
+        "bytes": 406
+      },
+      {
+        "name": "fresh-clone-validation.txt",
+        "bytes": 1067
+      },
+      {
+        "name": "github-actions-deploy-annotations.json",
+        "bytes": 982
+      },
+      {
+        "name": "github-actions-failed-log.txt",
+        "bytes": 734
+      },
+      {
+        "name": "github-actions-jobs.json",
+        "bytes": 8538
+      },
+      {
+        "name": "github-actions-run-summary.json",
+        "bytes": 706
+      },
+      {
+        "name": "github-actions-runs.json",
+        "bytes": 360
+      },
+      {
+        "name": "github-pages-api.json",
+        "bytes": 43484
+      },
+      {
+        "name": "github-repository.json",
+        "bytes": 173
+      },
+      {
+        "name": "gitignore-and-secrets.txt",
+        "bytes": 2206
+      },
+      {
+        "name": "lint-sim-phaser-import-fails.txt",
+        "bytes": 506
+      },
+      {
+        "name": "lint.txt",
+        "bytes": 74
+      },
+      {
+        "name": "pages-desktop-720-review.png",
+        "bytes": 19464
+      },
+      {
+        "name": "pages-pixel-7-inspection.json",
+        "bytes": 161
+      },
+      {
+        "name": "pages-pixel-7-landscape-review.png",
+        "bytes": 15501
+      },
+      {
+        "name": "scale-measurements.json",
+        "bytes": 2528
+      },
+      {
+        "name": "typecheck.txt",
+        "bytes": 88
+      },
+      {
+        "name": "unit-tests.txt",
+        "bytes": 289
+      }
+    ],
+    "task-20261129-03": [
+      {
+        "name": "boot-desktop-720.json",
+        "bytes": 1475
+      },
+      {
+        "name": "boot-desktop-720.png",
+        "bytes": 11499
+      },
+      {
+        "name": "boot-pixel-7-landscape.json",
+        "bytes": 1483
+      },
+      {
+        "name": "boot-pixel-7-landscape.png",
+        "bytes": 17811
+      },
+      {
+        "name": "build.txt",
+        "bytes": 396
+      },
+      {
+        "name": "capture-game-output.txt",
+        "bytes": 282
+      },
+      {
+        "name": "e2e-results.json",
+        "bytes": 28340
+      },
+      {
+        "name": "e2e.txt",
+        "bytes": 1963
+      },
+      {
+        "name": "lint.txt",
+        "bytes": 55
+      },
+      {
+        "name": "make-ab-20-runs-output.txt",
+        "bytes": 2240
+      },
+      {
+        "name": "make-ab-20-runs.json",
+        "bytes": 940
+      },
+      {
+        "name": "page-layout-checks.cjs",
+        "bytes": 1582
+      },
+      {
+        "name": "page-layout-checks.json",
+        "bytes": 2208
+      },
+      {
+        "name": "progress-page-desktop-720.json",
+        "bytes": 347
+      },
+      {
+        "name": "progress-page-desktop-720.png",
+        "bytes": 595506
+      },
+      {
+        "name": "progress-page-iphone-14-portrait.json",
+        "bytes": 351
+      },
+      {
+        "name": "progress-page-iphone-14-portrait.png",
+        "bytes": 483852
+      },
+      {
+        "name": "sample-pair.png",
+        "bytes": 61266
+      },
+      {
+        "name": "score-ab-fixture-output.txt",
+        "bytes": 261
+      },
+      {
+        "name": "score-ab-fixture-result.json",
+        "bytes": 2186
+      },
+      {
+        "name": "typecheck.txt",
+        "bytes": 69
+      },
+      {
+        "name": "unit-tests.txt",
+        "bytes": 249
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+
+> mamak-mania-2d@0.1.0 build
+> tsc --noEmit && vite build
+
+[36mvite v8.4.0 [32mbuilding client environment for production...[36m[39m
+transforming...
+✓ 11 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                    0.72 kB │ gzip:   0.45 kB
+dist/assets/index-BgAqYS8d.js  1,369.83 kB │ gzip: 358.25 kB
+
+[32m✓ built in 607ms[39m
+build exit 0 

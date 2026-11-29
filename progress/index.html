@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="commit" content="%COMMIT_SHA%" />
+    <meta name="theme-color" content="#141a33" />
+    <meta name="description" content="Live progress of Mamak Mania: latest build, screenshots, critic verdicts, test evidence, blockers and next gaps." />
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="style.css" />
+    <title>Mamak Mania progress</title>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="top">
+      <h1>Mamak Mania progress</h1>
+      <p class="lede">Live status of the build: what shipped, what the critics said, and what is still open.</p>
+      <nav aria-label="Sections">
+        <ul>
+          <li><a href="#build">Latest build</a></li>
+          <li><a href="#phases">Phase checklists</a></li>
+          <li><a href="#tasks">Task board</a></li>
+          <li><a href="#shots">Screenshots</a></li>
+          <li><a href="#verdicts">Critic verdicts</a></li>
+          <li><a href="#tests">Test evidence</a></li>
+          <li><a href="#gaps">Blockers and gaps</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main id="main">
+      <noscript><p class="notice">This page needs JavaScript to show progress/data.json.</p></noscript>
+      <p id="status" class="notice" role="status">Loading progress data...</p>
+      <section id="build" aria-labelledby="h-build"><h2 id="h-build">Latest build</h2><div data-slot></div></section>
+      <section id="phases" aria-labelledby="h-phases"><h2 id="h-phases">Phase checklists</h2><div data-slot></div></section>
+      <section id="tasks" aria-labelledby="h-tasks"><h2 id="h-tasks">Task board</h2><div data-slot></div></section>
+      <section id="shots" aria-labelledby="h-shots"><h2 id="h-shots">Screenshot timeline</h2><div data-slot></div></section>
+      <section id="verdicts" aria-labelledby="h-verdicts"><h2 id="h-verdicts">Critic verdicts</h2><div data-slot></div></section>
+      <section id="tests" aria-labelledby="h-tests"><h2 id="h-tests">Test evidence</h2><div data-slot></div></section>
+      <section id="gaps" aria-labelledby="h-gaps"><h2 id="h-gaps">Blockers and next gaps</h2><div data-slot></div></section>
+    </main>
+    <footer class="foot"><p>Built from <code>progress/data.json</code> (rebuilt by <code>scripts/progress/update.mjs</code>) and <code>build.json</code> (written by the build).</p></footer>
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -14,6 +14,9 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v7
+        with:
+          # The progress page lists the last 20 commits (scripts/progress/progress-plugin.ts).
+          fetch-depth: 25
       - uses: actions/setup-node@v7
         with:
           node-version: 24

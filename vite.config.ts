@@ -1,5 +1,6 @@
 import { execSync } from 'node:child_process';
 import { defineConfig } from 'vitest/config';
+import { progressPlugin } from './scripts/progress/progress-plugin.ts';
 
 function resolveCommit(): string {
   const fromCi = process.env['GITHUB_SHA'];
@@ -13,13 +14,16 @@ function resolveCommit(): string {
 
 const commit = resolveCommit();
 
+const base = '/mamak-mania-2d/';
+
 export default defineConfig({
   // GitHub Pages serves the project site under /mamak-mania-2d/ (SPEC 15.4).
-  base: '/mamak-mania-2d/',
+  base,
   define: {
     __COMMIT_SHA__: JSON.stringify(commit),
   },
   plugins: [
+    progressPlugin(base),
     {
       // Puts the commit SHA in the page source so a deployed build can be matched to a commit.
       name: 'mamak-commit-meta',

@@ -66,6 +66,10 @@ pending/ --builder starts--> in-progress/ --builder done--> testing/ --critic PA
 5. Store evidence under `progress/evidence/<task-id>/` (compressed WebP/PNG, JSON results, logs) and link it from the task file. Full-size raw captures stay in git-ignored `test-results/`.
 6. Every verdict ends with **the biggest remaining gap**, even on PASS.
 7. Report measured numbers only (fps, bytes, seconds, LUFS). Never estimate or round a number into a pass.
+8. **Critic tools** (all need the game served by `npm run build` then `npm run preview`, and Chromium installed):
+   - Capture: `node scripts/critic/capture.mjs --name <screen> --viewport <name>|all [--seed N] [--press "Space,ArrowLeft"] [--eval "<js>"] [--out <dir>]`. It opens `?debug=1&seed=N`, waits for `window.__MAMAK__.ready`, and writes `<out>/<screen>-<viewport>.png` plus a `.json` with the hook snapshot, frame stats, commit and console messages. Default `<out>` is `test-results/captures`. Use `--no-hook` for pages that are not the game.
+   - Pair: `node scripts/critic/make-ab.mjs --ours <png> --reference <png> [--out <dir>]`. It writes `<out>/pairs/pair-<id>.png` (give judges only this) and the sealed `<out>/keys/pair-<id>.key.json` (never give this to judges, and do not print which side is ours). Default `<out>` is `test-results/ab`.
+   - Score: write the judges' answers as `{"pair-<id>": [{"judge": "j1", "answer": "A|B|tie", "reasons": "...", "weakness": "..."}, ...three judges]}` and run `node scripts/critic/score-ab.mjs --answers <answers.json> [--keys <dir>] [--out <result.json>]`. Exit 0 means every pair passed (at least 2 of 3 judges preferred ours).
 
 ## 6. Commits
 - Commit after every finished task (and when a builder hands off to testing). Conventional messages, for example `feat(task-20261129-13): gameplay scene with HUD` or `docs: ...`.
@@ -76,7 +80,8 @@ pending/ --builder starts--> in-progress/ --builder done--> testing/ --critic PA
 
 ## 7. HANDOFFS.md and the progress page
 - When a task reaches `done/` (or `failed/`), append an entry to `docs/HANDOFFS.md`: date, task id and title, status, sub-agents and models (builder, critic, judges), what was done, evidence links, commits, next steps.
-- Update the progress page data (`progress/data.json` via `scripts/progress/update.mjs`, built in task 03) on every move to testing, done or failed: latest build, screenshots, critic verdicts, test evidence, blockers, next gaps.
+- Update the progress page data (`progress/data.json` via `npm run progress`, which runs `scripts/progress/update.mjs`) on every move to testing, done or failed, and commit it with the move. The script rebuilds the task board, phase checklists, screenshots, critic verdicts, test evidence, blockers and next gaps from `docs/tasks/*`, `progress/evidence/<task-id>/` and `progress/manual.json`; running it twice changes nothing. Screenshots in an evidence folder appear on the page by themselves; name them `<screen>-<viewport>.png` or register them with `--screenshot`. Test result files named `*e2e-results.json` (Playwright JSON) and `*unit-tests.txt` (Vitest output) are read automatically. Other records are added with options: `--verdict`, `--test`, `--blocker`, `--next-gap`, `--criterion F1 --status done` (see the header of the script). Commit SHA, message and recent commits are not in `data.json`; the build writes them to `dist/progress/build.json`.
+- The page is `progress/index.html` (static, no framework). The build copies `progress/` to `dist/progress/`, so it is live at `/mamak-mania-2d/progress/` on Pages and at `http://127.0.0.1:4173/mamak-mania-2d/progress/` in `npm run preview`.
 
 ## 8. Building rules
 - **Search before building.** For any unfamiliar feature, search GitHub for open-source projects first, compare at least two approaches, and record the comparison in `docs/research/<topic>.md` before writing code.
@@ -113,6 +118,7 @@ Node 24. Run from the repo root.
 | `npm run lint` | ESLint (flat config). Fails on a Phaser import inside `src/sim/` |
 | `npm run typecheck` | `tsc --noEmit`, strict |
 | `npm test` | Vitest unit tests in `tests/unit/`, single run |
+| `npm run progress` | Rebuild `progress/data.json` (progress page data). `node scripts/progress/update.mjs --check` exits 1 if it is out of date |
 | `npm run test:e2e` | Builds, starts preview, runs Playwright on every project in SPEC 16.2 (needs `npx playwright install chromium firefox webkit` once) |
 
 Debug hook: open the page with `?debug=1` (optionally `&seed=<number>`) to get `window.__MAMAK__` (`ready`, `commit`, `seed`, `snapshot()`, `frameStats()`). The build's commit SHA is also in `<meta name="commit">` in the page source.
