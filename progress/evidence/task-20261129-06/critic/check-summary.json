@@ -1,0 +1,5 @@
+﻿{
+  "method": "Independent critic run: scripts/assets/check.py assets/sprites/characters; each source sheet rendered with review_strip.py at nearest-neighbour 6x over night-3 and checkerboard with per-frame baseline.",
+  "sheets": 15,
+  "result": "pass"
+}

@@ -708,7 +708,7 @@
           "status": "pass",
           "problems": [],
           "detail": {
-            "coloursUsed": 30,
+            "coloursUsed": 24,
             "outside": 0
           }
         },
@@ -747,12 +747,12 @@
           "detail": {
             "heights": [
               52,
-              52,
               53,
-              52
+              52,
+              51
             ],
             "squashFrames": [],
-            "spread": 1
+            "spread": 2
           }
         },
         {
