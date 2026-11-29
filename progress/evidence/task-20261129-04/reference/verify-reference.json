@@ -297,8 +297,8 @@
         640,
         360
       ],
-      "coloursUsed": 67,
-      "isolatedPixelPct": 3.618
+      "coloursUsed": 58,
+      "isolatedPixelPct": 4.596
     },
     {
       "file": "R12b-settings-reset-confirm.phone.png",
@@ -308,8 +308,8 @@
         794,
         360
       ],
-      "coloursUsed": 65,
-      "isolatedPixelPct": 3.799
+      "coloursUsed": 62,
+      "isolatedPixelPct": 4.016
     },
     {
       "file": "R13-rotate-prompt.portrait.png",

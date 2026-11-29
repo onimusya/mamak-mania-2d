@@ -1,0 +1,15 @@
+{
+  "task": "task-20261129-04",
+  "source": "assets/ledger.csv",
+  "rows": 81,
+  "billedRows": 73,
+  "zeroCostRows": 8,
+  "totalUsd": "13.748",
+  "capUsd": "20",
+  "byModelUsd": {
+    "fal/fal-ai/flux-2-pro": "0.000",
+    "google/gemini-nano-banana-2.1": "0.295",
+    "openai/gpt-image-2": "13.278",
+    "openrouter/recraft/recraft-v4.1": "0.175"
+  }
+}
