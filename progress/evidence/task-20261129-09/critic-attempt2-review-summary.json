@@ -1,0 +1,38 @@
+{
+  "task": "task-20261129-09",
+  "attempt": 2,
+  "result": "FAIL",
+  "checks": {
+    "assetSheetsPassed": 49,
+    "assetSheetsTotal": 49,
+    "itemsAndHazardsInspected": 15,
+    "vfxInspected": 19,
+    "iconsInspected": 15,
+    "silhouetteGuessesCorrect": 10,
+    "silhouetteGuessesTotal": 15,
+    "metadataMismatches": 0,
+    "ledgerRows": 4,
+    "ledgerTotalUsd": 0.856,
+    "taskBudgetUsd": 8.0
+  },
+  "blockers": [
+    {
+      "id": "silhouette-identity",
+      "evidence": [
+        "critic-attempt2-silhouette-blind.png",
+        "critic-attempt2-silhouette-guesses.txt",
+        "critic-attempt2-silhouette-key.json"
+      ],
+      "detail": "Five of 15 shuffled silhouettes were misidentified: Teh Tarik as Bomb, Burger Special as Roti Canai, Cendol as Teh Tarik, Bomb as Cendol, and Roti Canai as Burger Special."
+    },
+    {
+      "id": "one-shot-preview-repetition",
+      "evidence": [
+        "critic-attempt2-one-shot-gif-timing.json",
+        "preview-report.txt"
+      ],
+      "detail": "Seven loop=false previews contain repeated cycles: each puddle spread and rain splash contains 3 cycles; each splat contains 2 cycles."
+    }
+  ],
+  "biggestRemainingGap": "The silhouette-only test still identifies only 10 of 15 items and hazards correctly, including confusing the bomb with food/drink silhouettes."
+}

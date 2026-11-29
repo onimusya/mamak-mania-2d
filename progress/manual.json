@@ -62,6 +62,15 @@
       "commit": "",
       "evidence": "evidence/task-20261129-09/critic-attempt1-review-summary.json",
       "source": "manual"
+    },
+    {
+      "task": "task-20261129-09",
+      "critic": "wf-code-reviewer (fresh context)",
+      "result": "FAIL",
+      "gap": "Silhouette-only test identified 10 of 15 assets; one-shot GIF previews repeat 2-3 cycles.",
+      "commit": "",
+      "evidence": "evidence/task-20261129-09/critic-attempt2-review-summary.json",
+      "source": "manual"
     }
   ],
   "tests": [

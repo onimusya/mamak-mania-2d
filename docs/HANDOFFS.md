@@ -133,3 +133,13 @@ pm run progress (scripts/progress/update.mjs, idempotent, --check); critic tools
 - Commits: c0882aa builder handoff; critic failure commit from this review.
 - Biggest remaining gap: the item animation language does not preserve at-a-glance identity. Roti is edge-on for 5 of 8 frames, and golden variants share the same silhouettes and motion as their normal versions.
 - Next: correct the four blockers in the task's Critic verdict section, regenerate affected sheets, JSON, previews and readability evidence, then return the task to testing.
+
+## 2026-11-29 · task-20261129-09 · Items, hazards, VFX and item icons
+- Status: failed (attempt 2)
+- Builder: wf-coder (claude-sonnet-5.5)
+- Critic: wf-code-reviewer (fresh context, model not exposed to session) · Judges: n/a
+- What was done: attempt 2 corrected the prior golden silhouettes, Roti Canai flat spin, bomb 4@16 metadata and production one-shot loop flags. The critic independently checked 49 sheets, inspected all item, VFX and icon frames, ran a shuffled silhouette test, checked the bomb in greyscale and composited assets over real Mamak and Pasar backgrounds at 640x360 and 2250x1020.
+- Evidence: `progress/evidence/task-20261129-09/critic-attempt2-*`
+- Commits: 61d33fc builder fix; critic failure commit from this review
+- Biggest remaining gap: the shuffled silhouette-only test identified only 10 of 15 assets correctly, including confusing the bomb with food/drink silhouettes.
+- Next: revise the five ambiguous silhouettes and/or baked motion, restore one-cycle previews for `loop: false`, regenerate evidence, and return the task to testing.

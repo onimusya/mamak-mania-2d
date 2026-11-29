@@ -1,0 +1,16 @@
+Blind silhouette guesses recorded before opening silhouette-key.json
+1. nasi lemak — triangular banana-leaf packet
+2. golden roti — round disc with two external four-point stars
+3. bomb — round body with fuse/spark projection; shape sways between samples
+4. durian — round fruit with spiky lower edge and stem
+5. apam balik — folded pancake, then edge-on flip
+6. roti canai — flat round disc rotating in its plane
+7. cili padi — curved tapered chilli rotating
+8. teh tarik — handled glass mug wobbling
+9. roti john — long horizontal sandwich
+10. golden apam balik — folded pancake with two external stars
+11. roti telur — folded square, then edge-on flip
+12. keropok lekor — long stick bundle rotating
+13. satay — three separated skewers rotating
+14. cendol — tall cup with lid/straw wobbling
+15. burger special — round wrapped burger rotating

@@ -1,0 +1,288 @@
+{
+  "items": {
+    "item_roti_canai": [
+      24,
+      24,
+      8,
+      16
+    ],
+    "item_roti_telur": [
+      24,
+      24,
+      8,
+      16
+    ],
+    "item_nasi_lemak": [
+      24,
+      24,
+      6,
+      12
+    ],
+    "item_satay": [
+      24,
+      24,
+      8,
+      20
+    ],
+    "item_teh_tarik": [
+      24,
+      24,
+      6,
+      12
+    ],
+    "item_golden_roti": [
+      24,
+      24,
+      8,
+      16
+    ],
+    "hazard_bomb": [
+      24,
+      24,
+      4,
+      16
+    ],
+    "item_apam_balik": [
+      24,
+      24,
+      8,
+      16
+    ],
+    "item_keropok_lekor": [
+      24,
+      24,
+      8,
+      18
+    ],
+    "item_roti_john": [
+      32,
+      24,
+      8,
+      14
+    ],
+    "item_burger_special": [
+      24,
+      24,
+      8,
+      20
+    ],
+    "item_cendol": [
+      24,
+      24,
+      6,
+      12
+    ],
+    "item_golden_apam_balik": [
+      24,
+      24,
+      8,
+      16
+    ],
+    "hazard_durian": [
+      24,
+      24,
+      4,
+      10
+    ],
+    "hazard_cili_padi": [
+      24,
+      24,
+      4,
+      16
+    ]
+  },
+  "vfx": {
+    "vfx_catch_puff": [
+      24,
+      16,
+      4,
+      20
+    ],
+    "vfx_perfect_burst": [
+      32,
+      32,
+      6,
+      20
+    ],
+    "vfx_splat_dough": [
+      32,
+      16,
+      6,
+      16
+    ],
+    "vfx_splat_rice": [
+      32,
+      16,
+      6,
+      16
+    ],
+    "vfx_splat_glass": [
+      32,
+      16,
+      6,
+      16
+    ],
+    "vfx_splat_generic": [
+      32,
+      16,
+      6,
+      16
+    ],
+    "vfx_explosion": [
+      64,
+      64,
+      8,
+      20
+    ],
+    "vfx_soot_cloud": [
+      32,
+      32,
+      6,
+      12
+    ],
+    "vfx_steam": [
+      16,
+      24,
+      6,
+      12
+    ],
+    "vfx_sparkle_trail": [
+      8,
+      8,
+      4,
+      16
+    ],
+    "vfx_puddle_teh_spread": [
+      40,
+      8,
+      4,
+      12
+    ],
+    "vfx_puddle_teh_idle": [
+      40,
+      8,
+      2,
+      4
+    ],
+    "vfx_puddle_cendol_spread": [
+      40,
+      8,
+      4,
+      12
+    ],
+    "vfx_puddle_cendol_idle": [
+      40,
+      8,
+      2,
+      4
+    ],
+    "vfx_rain_drop": [
+      4,
+      8,
+      3,
+      12
+    ],
+    "vfx_rain_splash": [
+      8,
+      4,
+      4,
+      12
+    ],
+    "vfx_confetti": [
+      8,
+      8,
+      6,
+      16
+    ],
+    "vfx_run_dust": [
+      12,
+      8,
+      4,
+      16
+    ],
+    "vfx_stun_stars": [
+      24,
+      12,
+      4,
+      10
+    ]
+  },
+  "icons": {
+    "icon_apam_balik": [
+      16,
+      16,
+      1
+    ],
+    "icon_bomb": [
+      16,
+      16,
+      1
+    ],
+    "icon_burger_special": [
+      16,
+      16,
+      1
+    ],
+    "icon_cendol": [
+      16,
+      16,
+      1
+    ],
+    "icon_cili_padi": [
+      16,
+      16,
+      1
+    ],
+    "icon_durian": [
+      16,
+      16,
+      1
+    ],
+    "icon_golden_apam_balik": [
+      16,
+      16,
+      1
+    ],
+    "icon_golden_roti": [
+      16,
+      16,
+      1
+    ],
+    "icon_keropok_lekor": [
+      16,
+      16,
+      1
+    ],
+    "icon_nasi_lemak": [
+      16,
+      16,
+      1
+    ],
+    "icon_roti_canai": [
+      16,
+      16,
+      1
+    ],
+    "icon_roti_john": [
+      16,
+      16,
+      1
+    ],
+    "icon_roti_telur": [
+      16,
+      16,
+      1
+    ],
+    "icon_satay": [
+      16,
+      16,
+      1
+    ],
+    "icon_teh_tarik": [
+      16,
+      16,
+      1
+    ]
+  },
+  "errors": []
+}

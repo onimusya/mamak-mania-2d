@@ -1,0 +1,140 @@
+{
+  "vfx_puddle_cendol_spread": {
+    "frames": 12,
+    "durations": [
+      80,
+      90,
+      80,
+      80,
+      90,
+      80,
+      80,
+      90,
+      80,
+      80,
+      90,
+      80
+    ],
+    "totalMs": 1000,
+    "loopForever": false,
+    "comment": "mamak-preview frames=4 fps=12 cycles=3"
+  },
+  "vfx_puddle_teh_spread": {
+    "frames": 12,
+    "durations": [
+      80,
+      90,
+      80,
+      80,
+      90,
+      80,
+      80,
+      90,
+      80,
+      80,
+      90,
+      80
+    ],
+    "totalMs": 1000,
+    "loopForever": false,
+    "comment": "mamak-preview frames=4 fps=12 cycles=3"
+  },
+  "vfx_rain_splash": {
+    "frames": 12,
+    "durations": [
+      80,
+      90,
+      80,
+      80,
+      90,
+      80,
+      80,
+      90,
+      80,
+      80,
+      90,
+      80
+    ],
+    "totalMs": 1000,
+    "loopForever": false,
+    "comment": "mamak-preview frames=4 fps=12 cycles=3"
+  },
+  "vfx_splat_dough": {
+    "frames": 12,
+    "durations": [
+      60,
+      60,
+      70,
+      60,
+      60,
+      70,
+      60,
+      60,
+      60,
+      60,
+      70,
+      60
+    ],
+    "totalMs": 750,
+    "loopForever": false,
+    "comment": "mamak-preview frames=6 fps=16 cycles=2"
+  },
+  "vfx_splat_generic": {
+    "frames": 12,
+    "durations": [
+      60,
+      60,
+      70,
+      60,
+      60,
+      70,
+      60,
+      60,
+      60,
+      60,
+      70,
+      60
+    ],
+    "totalMs": 750,
+    "loopForever": false,
+    "comment": "mamak-preview frames=6 fps=16 cycles=2"
+  },
+  "vfx_splat_glass": {
+    "frames": 10,
+    "durations": [
+      60,
+      60,
+      70,
+      60,
+      130,
+      60,
+      60,
+      60,
+      60,
+      130
+    ],
+    "totalMs": 750,
+    "loopForever": false,
+    "comment": "mamak-preview frames=6 fps=16 cycles=2"
+  },
+  "vfx_splat_rice": {
+    "frames": 12,
+    "durations": [
+      60,
+      60,
+      70,
+      60,
+      60,
+      70,
+      60,
+      60,
+      60,
+      60,
+      70,
+      60
+    ],
+    "totalMs": 750,
+    "loopForever": false,
+    "comment": "mamak-preview frames=6 fps=16 cycles=2"
+  }
+}
