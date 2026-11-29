@@ -1,8 +1,8 @@
 {
   "ok": true,
   "input": "C:\\Projects\\Web\\mamak-mania-2d\\assets\\_raw\\task-20261129-07\\built\\anneh_idle_flip.src.png",
-  "png": "C:\\Projects\\Web\\mamak-mania-2d\\.worktrees\\task-20261129-07\\assets\\sprites\\characters\\anneh_idle_flip.png",
-  "json": "C:\\Projects\\Web\\mamak-mania-2d\\.worktrees\\task-20261129-07\\assets\\sprites\\characters\\anneh_idle_flip.json",
+  "png": "C:\\Projects\\Web\\mamak-mania-2d\\assets\\_raw\\task-20261129-07\\built\\sheets\\anneh_idle_flip.png",
+  "json": "C:\\Projects\\Web\\mamak-mania-2d\\assets\\_raw\\task-20261129-07\\built\\sheets\\anneh_idle_flip.json",
   "name": "anneh_idle_flip",
   "kind": "character",
   "warnings": [],
@@ -128,5 +128,5 @@
   "outlinePixelsSet": 1155,
   "coloursMerged": 177,
   "align": "bottom",
-  "seconds": 1.17
+  "seconds": 1.0
 }

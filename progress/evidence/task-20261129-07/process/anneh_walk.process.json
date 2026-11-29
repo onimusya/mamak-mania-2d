@@ -1,8 +1,8 @@
 {
   "ok": true,
   "input": "C:\\Projects\\Web\\mamak-mania-2d\\assets\\_raw\\task-20261129-07\\built\\anneh_walk.src.png",
-  "png": "C:\\Projects\\Web\\mamak-mania-2d\\.worktrees\\task-20261129-07\\assets\\sprites\\characters\\anneh_walk.png",
-  "json": "C:\\Projects\\Web\\mamak-mania-2d\\.worktrees\\task-20261129-07\\assets\\sprites\\characters\\anneh_walk.json",
+  "png": "C:\\Projects\\Web\\mamak-mania-2d\\assets\\_raw\\task-20261129-07\\built\\sheets\\anneh_walk.png",
+  "json": "C:\\Projects\\Web\\mamak-mania-2d\\assets\\_raw\\task-20261129-07\\built\\sheets\\anneh_walk.json",
   "name": "anneh_walk",
   "kind": "character",
   "warnings": [],
@@ -128,5 +128,5 @@
   "outlinePixelsSet": 879,
   "coloursMerged": 147,
   "align": "bottom",
-  "seconds": 1.19
+  "seconds": 1.16
 }

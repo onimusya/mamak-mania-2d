@@ -4,11 +4,13 @@ Usage: python scripts/assets/anneh_build.py [--raw DIR] [--out-dir DIR] [sheet .
 Per sheet: take the cut cells of each chunk (optionally with --recentre or --shift), join them, close the narrow
 background-coloured slits the model leaves inside hair and cloth (`prefill`), then run process.py at the one fixed scale
 (--scale 6, a 384x480 source cell is exactly one 64x80 frame) so Anneh is the same size in every sheet.
+Loops: the five looping sheets are then rebuilt from locked pixels by scripts/art/anneh_loops.py (task 07, critic round 1).
 The raw files live in the main checkout's git-ignored assets/_raw/task-20261129-07.
 """
 from __future__ import annotations
 import argparse
 import json
+import shutil
 import subprocess
 import sys
 from pathlib import Path
@@ -31,7 +33,7 @@ SHEETS: dict[str, dict] = {
     "anneh_idle_flip": {"frames": 6, "fps": 8, "loop": True, "squash": [], "chunks": [("idle_flip_a", 1, {}), ("idle_flip_b", 1, {})]},
     "anneh_walk": {"frames": 6, "fps": 10, "loop": True, "squash": [], "chunks": [("walk_a", 1, {}), ("walk_b", 1, {})]},
     "anneh_windup": {"frames": 3, "fps": 12, "loop": False, "squash": [], "chunks": [("windup", 2, {})]},
-    "anneh_throw": {"frames": 3, "fps": 16, "loop": False, "squash": [], "chunks": [("throw", 2, {})]},
+    "anneh_throw": {"frames": 3, "fps": 16, "loop": False, "squash": [], "chunks": [("throw", 3, {})]},
     "anneh_react_drop": {"frames": 3, "fps": 10, "loop": False, "squash": [], "scale": 6.5, "chunks": [("react_drop", 2, {})]},
     "anneh_amuk_transform": {"frames": 6, "fps": 12, "loop": False, "squash": [], "chunks": [("amuk_transform_a", 1, {}), ("amuk_transform_b", 2, {})]},
     "anneh_amuk_idle": {"frames": 4, "fps": 12, "loop": True, "squash": [], "dx": [-6, 6, -6, 6], "chunks": [("amuk_idle", 1, {})]},
@@ -39,6 +41,7 @@ SHEETS: dict[str, dict] = {
     "anneh_pant": {"frames": 4, "fps": 8, "loop": True, "squash": [], "chunks": [("pant", 1, {})]},
     "anneh_happy": {"frames": 4, "fps": 8, "loop": False, "squash": [], "chunks": [("happy", 1, {})]},
 }
+LOOP_SHEETS = ("anneh_idle_flip", "anneh_walk", "anneh_amuk_idle", "anneh_rapid_throw", "anneh_pant")  # rebuilt in anneh_loops.py
 CONFIG = Path(__file__).with_name("anneh_build.json")  # optional overrides written by the builder: {"sheet": {...}}
 
 
@@ -162,8 +165,21 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--report-dir", type=Path, default=ROOT / "progress" / "evidence" / TASK / "process")
     a = ap.parse_args(argv)
     rc = 0
-    for name in a.sheets or list(SHEETS):
-        rc |= build(name, a.raw, a.out_dir, a.report_dir)
+    names = a.sheets or list(SHEETS)
+    stage = a.raw / "built" / "sheets"  # processed sheets straight from process.py, before the loop rebuild
+    for name in names:
+        rc |= build(name, a.raw, stage, a.report_dir)
+    if rc:
+        return rc
+    # The five looping sheets are rebuilt from locked pixels (scripts/art/anneh_loops.py); the others are copied.
+    loops = [n for n in names if n in LOOP_SHEETS]
+    a.out_dir.mkdir(parents=True, exist_ok=True)
+    for name in names:
+        if name not in LOOP_SHEETS:
+            shutil.copyfile(stage / f"{name}.png", a.out_dir / f"{name}.png")
+            shutil.copyfile(stage / f"{name}.json", a.out_dir / f"{name}.json")
+    if loops:
+        rc |= subprocess.run([sys.executable, str(ROOT / "scripts/art/anneh_loops.py"), "--src", str(stage), "--out", str(a.out_dir), *loops]).returncode
     return rc
 
 

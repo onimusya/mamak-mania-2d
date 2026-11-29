@@ -1,8 +1,8 @@
 {
   "ok": true,
   "input": "C:\\Projects\\Web\\mamak-mania-2d\\assets\\_raw\\task-20261129-07\\built\\anneh_react_drop.src.png",
-  "png": "C:\\Projects\\Web\\mamak-mania-2d\\.worktrees\\task-20261129-07\\assets\\sprites\\characters\\anneh_react_drop.png",
-  "json": "C:\\Projects\\Web\\mamak-mania-2d\\.worktrees\\task-20261129-07\\assets\\sprites\\characters\\anneh_react_drop.json",
+  "png": "C:\\Projects\\Web\\mamak-mania-2d\\assets\\_raw\\task-20261129-07\\built\\sheets\\anneh_react_drop.png",
+  "json": "C:\\Projects\\Web\\mamak-mania-2d\\assets\\_raw\\task-20261129-07\\built\\sheets\\anneh_react_drop.json",
   "name": "anneh_react_drop",
   "kind": "character",
   "warnings": [],
@@ -80,5 +80,5 @@
   "outlinePixelsSet": 503,
   "coloursMerged": 81,
   "align": "bottom",
-  "seconds": 0.58
+  "seconds": 0.53
 }

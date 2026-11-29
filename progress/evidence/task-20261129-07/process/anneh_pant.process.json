@@ -1,8 +1,8 @@
 {
   "ok": true,
   "input": "C:\\Projects\\Web\\mamak-mania-2d\\assets\\_raw\\task-20261129-07\\built\\anneh_pant.src.png",
-  "png": "C:\\Projects\\Web\\mamak-mania-2d\\.worktrees\\task-20261129-07\\assets\\sprites\\characters\\anneh_pant.png",
-  "json": "C:\\Projects\\Web\\mamak-mania-2d\\.worktrees\\task-20261129-07\\assets\\sprites\\characters\\anneh_pant.json",
+  "png": "C:\\Projects\\Web\\mamak-mania-2d\\assets\\_raw\\task-20261129-07\\built\\sheets\\anneh_pant.png",
+  "json": "C:\\Projects\\Web\\mamak-mania-2d\\assets\\_raw\\task-20261129-07\\built\\sheets\\anneh_pant.json",
   "name": "anneh_pant",
   "kind": "character",
   "warnings": [],
@@ -96,5 +96,5 @@
   "outlinePixelsSet": 602,
   "coloursMerged": 115,
   "align": "bottom",
-  "seconds": 0.79
+  "seconds": 0.68
 }

@@ -1,8 +1,8 @@
 {
   "ok": true,
   "input": "C:\\Projects\\Web\\mamak-mania-2d\\assets\\_raw\\task-20261129-07\\built\\anneh_rapid_throw.src.png",
-  "png": "C:\\Projects\\Web\\mamak-mania-2d\\.worktrees\\task-20261129-07\\assets\\sprites\\characters\\anneh_rapid_throw.png",
-  "json": "C:\\Projects\\Web\\mamak-mania-2d\\.worktrees\\task-20261129-07\\assets\\sprites\\characters\\anneh_rapid_throw.json",
+  "png": "C:\\Projects\\Web\\mamak-mania-2d\\assets\\_raw\\task-20261129-07\\built\\sheets\\anneh_rapid_throw.png",
+  "json": "C:\\Projects\\Web\\mamak-mania-2d\\assets\\_raw\\task-20261129-07\\built\\sheets\\anneh_rapid_throw.json",
   "name": "anneh_rapid_throw",
   "kind": "character",
   "warnings": [],
@@ -96,5 +96,5 @@
   "outlinePixelsSet": 803,
   "coloursMerged": 128,
   "align": "bottom",
-  "seconds": 0.79
+  "seconds": 0.69
 }

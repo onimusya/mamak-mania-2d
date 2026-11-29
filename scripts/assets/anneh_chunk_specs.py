@@ -21,6 +21,10 @@ NORMAL = (
     COMMON + " The top band, left to right: his large standing model drawing, the same standing pose at game size, a walking "
     "pose, and his face."
 )
+NORMAL_THROW = (
+    COMMON + " The top band, left to right: his large standing model drawing, the same standing pose at game size, the LAST FRAME "
+    "OF HIS WIND-UP (the pose the throw continues from: throwing arm raised behind his head, other arm pointing forward), and his face."
+)
 AMUK = (
     COMMON + " In the CHEF AMUK frames his face, neck, hands and forearms are a flushed tomato red (chilli red with a darker red "
     "shade) and white steam puffs blow out of both ears. CHEF AMUK is comic overwhelm from too many orders, never anger: wide round "
@@ -30,6 +34,7 @@ AMUK = (
     "model drawing (red), the chef amuk drawing at game size, and the chef amuk face."
 )
 NORMAL_TILES = ["anchor/a1/stand_crop.png", "anchor/a1/tile_snapped_6x.png", "anchor/a1/walk_crop.png", "anchor/a1/face_crop.png"]
+THROW_TILES = ["anchor/a1/stand_crop.png", "anchor/a1/tile_snapped_6x.png", "anchor/a1/windup_peak_6x.png", "anchor/a1/face_crop.png"]
 AMUK_TILES = ["anchor/a1/stand_crop.png", "anchor/a2/stand_crop.png", "anchor/a2/tile_snapped_6x.png", "anchor/a2/face_crop.png"]
 DOUGH = ("a thin round roti dough disc, pale cream-yellow with a darker golden edge, about as wide as his shoulders, a part of "
          "this animation")
@@ -58,11 +63,12 @@ chunks = {
         "WIND-UP 1 of 3, start: showman stance leaning back a little, his throwing arm (the arm nearer the viewer) drawn back beside his hip with the hand open and cupped palm-up as if holding a roti (nothing is drawn in the hand), the other arm out in front for balance, knees slightly bent, eyes locked on the player, a confident grin.",
         "WIND-UP 2 of 3, coil: knees bent more, torso leaning back and twisting, the throwing arm cocked far back behind his shoulder at head height with the open cupped hand, the other arm pointing forward at the player, a big readable preparation pose, a determined grin.",
         "WIND-UP 3 of 3, peak: the biggest coil, body arched back, the throwing arm stretched fully back and up behind his head with the open cupped hand, the other arm pointing forward, one foot lifting, chest out, a wide mischievous grin, a clear tell that the throw is about to come."]),
-    # throw, 3 frames, 16 fps: "release and follow-through"
-    "throw": ("N", [
-        "THROW 1 of 3, release: body snapping forward, the throwing arm (the arm nearer the viewer) fully extended forward at shoulder height with the hand open and fingers spread just after letting go (nothing is drawn in the hand), the other arm back for balance, front knee bent, a focused grin.",
-        "THROW 2 of 3, follow-through: the throwing arm sweeps on forward and down, the torso leaning far forward, the back foot lifting off the ground, the sarong swinging, mouth open in a cheerful shout.",
-        "THROW 3 of 3, recovery: the arm settles low in front, the body straightening, weight back on both feet, a proud smile, the sarong still swinging."]),
+    # throw, 3 frames, 16 fps: "release and follow-through". Take 3 (critic round 1): the same arm that winds up throws, so the
+    # held item follows one continuous hand path. The third tile is the last windup frame (windup_peak_6x).
+    "throw": ("T", [
+        "THROW 1 of 3, whip: the continuation of the pose in the third top tile. The SAME throwing arm (the arm on the LEFT side of the picture, raised high behind his head in the third tile) now swings up and forward over his head as a straight arm, the open hand about one head-height above his head and just in front of his face, the body snapping forward, the other arm (the one that pointed forward in the third tile) pulled back beside his hip for balance, front knee bending, a focused grin. Nothing is drawn in the hand.",
+        "THROW 2 of 3, release: the same throwing arm is now fully extended forward at shoulder height with the hand open and fingers spread just after letting go (nothing is drawn in the hand), the body leaning forward, the other arm back for balance, front knee bent, a focused grin.",
+        "THROW 3 of 3, follow-through: the same throwing arm sweeps on forward and down across his body, the torso leaning far forward, the back foot lifting off the ground, the sarong swinging, mouth open in a cheerful shout."]),
     # react_drop, 3 frames, 10 fps: "facepalm"
     "react_drop": ("N", [
         "REACT TO A DROPPED ITEM 1 of 3: both hands lifted beside his head, eyes huge and round, mouth open in a startled 'aiyo!', one blue-white sweat drop, body leaning back.",
@@ -109,12 +115,15 @@ SIZE_LOCK = ("SIZE LOCK: draw him exactly as large as in the second top tile (th
              "including both feet and the sandals is fully inside its cell, with the feet about 16 px above the bottom edge of the "
              "cell, and no hand, arm or foot touches or crosses any cell edge (keep at least 30 px of free magenta on every side).")
 EXTRA = {"windup": SIZE_LOCK + " The arm that points toward the player is bent at the elbow and short: the hand stays well inside the cell.",
-         "throw": SIZE_LOCK + " The extended throwing arm ends with the hand well inside the cell, so lean his body to the left of the cell centre.",
-         "react_drop": SIZE_LOCK,\n         "amuk_transform_b": SIZE_LOCK + " Both feet stay flat on the ground in every frame, never on tiptoes; his bare feet and ankles are red like his hands, the sandals stay brown. The steam puffs are small separate white clouds beside his ears, clearly apart from his raised hands, and they are not white sleeves or cuffs."}
+         "throw": SIZE_LOCK + " (The third top tile is the last wind-up frame, not a running pose.) The extended throwing arm ends with the hand well inside the cell, so lean his body to the left of the cell centre.",
+         "react_drop": SIZE_LOCK,
+         "amuk_transform_b": SIZE_LOCK + " Both feet stay flat on the ground in every frame, never on tiptoes; his bare feet and ankles are red like his hands, the sandals stay brown. The steam puffs are small separate white clouds beside his ears, clearly apart from his raised hands, and they are not white sleeves or cuffs."}
 for key, (kind, poses) in chunks.items():
     spec = {"task": "task-20261129-07", "sheet": sheet_of.get(key, f"anneh_{key}"), "chunk": key, "cap": 10,
-            "frame_size": "64x80", "k": 6, "tiles": NORMAL_TILES if kind == "N" else AMUK_TILES,
-            "character": NORMAL if kind == "N" else AMUK, "poses": poses}\n    if key in EXTRA:\n        spec["extra"] = EXTRA[key]
+            "frame_size": "64x80", "k": 6, "tiles": {"N": NORMAL_TILES, "T": THROW_TILES, "A": AMUK_TILES}[kind],
+            "character": AMUK if kind == "A" else (NORMAL_THROW if kind == "T" else NORMAL), "poses": poses}
+    if key in EXTRA:
+        spec["extra"] = EXTRA[key]
     with open(f"{raw}/specs/anneh_{key}.json", "w", encoding="utf-8") as f:
         f.write(json.dumps(spec, indent=1))
 print(len(chunks))

@@ -1,8 +1,8 @@
 {
   "ok": true,
   "input": "C:\\Projects\\Web\\mamak-mania-2d\\assets\\_raw\\task-20261129-07\\built\\anneh_amuk_transform.src.png",
-  "png": "C:\\Projects\\Web\\mamak-mania-2d\\.worktrees\\task-20261129-07\\assets\\sprites\\characters\\anneh_amuk_transform.png",
-  "json": "C:\\Projects\\Web\\mamak-mania-2d\\.worktrees\\task-20261129-07\\assets\\sprites\\characters\\anneh_amuk_transform.json",
+  "png": "C:\\Projects\\Web\\mamak-mania-2d\\assets\\_raw\\task-20261129-07\\built\\sheets\\anneh_amuk_transform.png",
+  "json": "C:\\Projects\\Web\\mamak-mania-2d\\assets\\_raw\\task-20261129-07\\built\\sheets\\anneh_amuk_transform.json",
   "name": "anneh_amuk_transform",
   "kind": "character",
   "warnings": [],
@@ -128,5 +128,5 @@
   "outlinePixelsSet": 1284,
   "coloursMerged": 169,
   "align": "bottom",
-  "seconds": 1.13
+  "seconds": 1.05
 }

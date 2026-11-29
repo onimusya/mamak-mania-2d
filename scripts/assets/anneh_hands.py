@@ -53,13 +53,12 @@ def find_hand(frame: np.ndarray, colours: list[str], side: str) -> tuple[int, in
 # {sheet: {frame: (x, y)}}
 MANUAL = {
     "anneh_windup": {0: (8, 43), 1: (10, 27)},
-    "anneh_throw": {1: (54, 57), 2: (47, 54)},
-    "anneh_rapid_throw": {3: (52, 33)},
+    "anneh_throw": {0: (36, 21), 1: (54, 45), 2: (47, 62)},
 }
 
 SHEETS = {
     "anneh_windup": ("left", SKIN, None),
-    "anneh_throw": ("right", SKIN, 0),
+    "anneh_throw": ("right", SKIN, 1),
     "anneh_rapid_throw": ("right", RED, 0),
 }
 

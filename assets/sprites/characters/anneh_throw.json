@@ -9,23 +9,22 @@
     "y": 79
   },
   "squashFrames": [
-    0,
-    2
+    0
   ],
   "ground": true,
   "hand": [
     {
-      "x": 58,
-      "y": 32
+      "x": 36,
+      "y": 21
     },
     {
       "x": 54,
-      "y": 57
+      "y": 45
     },
     {
       "x": 47,
-      "y": 54
+      "y": 62
     }
   ],
-  "releaseFrame": 0
+  "releaseFrame": 1
 }

@@ -1,0 +1,80 @@
+{
+ "hands": [
+  {
+   "sheet": "windup",
+   "frame": 0,
+   "x": 8,
+   "y": 43
+  },
+  {
+   "sheet": "windup",
+   "frame": 1,
+   "x": 10,
+   "y": 27
+  },
+  {
+   "sheet": "windup",
+   "frame": 2,
+   "x": 14,
+   "y": 14
+  },
+  {
+   "sheet": "throw",
+   "frame": 0,
+   "x": 36,
+   "y": 21
+  },
+  {
+   "sheet": "throw",
+   "frame": 1,
+   "x": 54,
+   "y": 45
+  },
+  {
+   "sheet": "throw",
+   "frame": 2,
+   "x": 47,
+   "y": 62
+  }
+ ],
+ "steps": [
+  {
+   "from": "windup0",
+   "to": "windup1",
+   "dx": 2,
+   "dy": -16,
+   "distance": 16.1
+  },
+  {
+   "from": "windup1",
+   "to": "windup2",
+   "dx": 4,
+   "dy": -13,
+   "distance": 13.6
+  },
+  {
+   "from": "windup2",
+   "to": "throw0",
+   "dx": 22,
+   "dy": 7,
+   "distance": 23.1
+  },
+  {
+   "from": "throw0",
+   "to": "throw1",
+   "dx": 18,
+   "dy": 24,
+   "distance": 30.0
+  },
+  {
+   "from": "throw1",
+   "to": "throw2",
+   "dx": -7,
+   "dy": 17,
+   "distance": 18.4
+  }
+ ],
+ "throwReleaseFrame": 1,
+ "maxStep": 30.0,
+ "critic_round1_step": 47.539
+}

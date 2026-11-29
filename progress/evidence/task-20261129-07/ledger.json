@@ -1,12 +1,12 @@
 {
   "task": "task-20261129-07",
   "source": "assets/ledger.csv",
-  "rows": 19,
-  "billedRows": 19,
+  "rows": 20,
+  "billedRows": 20,
   "zeroCostRows": 0,
-  "totalUsd": "4.37",
+  "totalUsd": "4.60",
   "capUsd": "10",
   "byModelUsd": {
-    "openai/gpt-image-2": "4.37"
+    "openai/gpt-image-2": "4.60"
   }
 }
