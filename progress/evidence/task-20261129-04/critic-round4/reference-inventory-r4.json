@@ -1,0 +1,293 @@
+{
+  "logicalPngCount": 35,
+  "previewPngCount": 35,
+  "logicalDimensions": {
+    "R01-preloader.desktop.png": [
+      640,
+      360
+    ],
+    "R01-preloader.phone.png": [
+      794,
+      360
+    ],
+    "R02-title.desktop.png": [
+      640,
+      360
+    ],
+    "R02-title.phone.png": [
+      794,
+      360
+    ],
+    "R03-mode-select.desktop.png": [
+      640,
+      360
+    ],
+    "R03-mode-select.phone.png": [
+      794,
+      360
+    ],
+    "R04-how-to-play.desktop.png": [
+      640,
+      360
+    ],
+    "R04-how-to-play.phone.png": [
+      794,
+      360
+    ],
+    "R04b-how-to-play-p2.desktop.png": [
+      640,
+      360
+    ],
+    "R04b-how-to-play-p2.phone.png": [
+      794,
+      360
+    ],
+    "R05-gameplay-early.desktop.png": [
+      640,
+      360
+    ],
+    "R05-gameplay-early.phone.png": [
+      794,
+      360
+    ],
+    "R06-gameplay-chaos.desktop.png": [
+      640,
+      360
+    ],
+    "R06-gameplay-chaos.phone.png": [
+      794,
+      360
+    ],
+    "R07-chef-amuk.desktop.png": [
+      640,
+      360
+    ],
+    "R07-chef-amuk.phone.png": [
+      794,
+      360
+    ],
+    "R08-bomb-hit.desktop.png": [
+      640,
+      360
+    ],
+    "R08-bomb-hit.phone.png": [
+      794,
+      360
+    ],
+    "R09-pause.desktop.png": [
+      640,
+      360
+    ],
+    "R09-pause.phone.png": [
+      794,
+      360
+    ],
+    "R10-results.desktop.png": [
+      640,
+      360
+    ],
+    "R10-results.phone.png": [
+      794,
+      360
+    ],
+    "R11-high-scores.desktop.png": [
+      640,
+      360
+    ],
+    "R11-high-scores.phone.png": [
+      794,
+      360
+    ],
+    "R12-settings.desktop.png": [
+      640,
+      360
+    ],
+    "R12-settings.phone.png": [
+      794,
+      360
+    ],
+    "R12b-settings-reset-confirm.desktop.png": [
+      640,
+      360
+    ],
+    "R12b-settings-reset-confirm.phone.png": [
+      794,
+      360
+    ],
+    "R13-rotate-prompt.portrait.png": [
+      195,
+      332
+    ],
+    "R14-pasar-unlock.desktop.png": [
+      640,
+      360
+    ],
+    "R14-pasar-unlock.phone.png": [
+      794,
+      360
+    ],
+    "R15-gameplay-pasar.desktop.png": [
+      640,
+      360
+    ],
+    "R15-gameplay-pasar.phone.png": [
+      794,
+      360
+    ],
+    "R16-burger-rush.desktop.png": [
+      640,
+      360
+    ],
+    "R16-burger-rush.phone.png": [
+      794,
+      360
+    ]
+  },
+  "previewDimensions": {
+    "R01-preloader.desktop@3x.png": [
+      1920,
+      1080
+    ],
+    "R01-preloader.phone@3x.png": [
+      2382,
+      1080
+    ],
+    "R02-title.desktop@3x.png": [
+      1920,
+      1080
+    ],
+    "R02-title.phone@3x.png": [
+      2382,
+      1080
+    ],
+    "R03-mode-select.desktop@3x.png": [
+      1920,
+      1080
+    ],
+    "R03-mode-select.phone@3x.png": [
+      2382,
+      1080
+    ],
+    "R04-how-to-play.desktop@3x.png": [
+      1920,
+      1080
+    ],
+    "R04-how-to-play.phone@3x.png": [
+      2382,
+      1080
+    ],
+    "R04b-how-to-play-p2.desktop@3x.png": [
+      1920,
+      1080
+    ],
+    "R04b-how-to-play-p2.phone@3x.png": [
+      2382,
+      1080
+    ],
+    "R05-gameplay-early.desktop@3x.png": [
+      1920,
+      1080
+    ],
+    "R05-gameplay-early.phone@3x.png": [
+      2382,
+      1080
+    ],
+    "R06-gameplay-chaos.desktop@3x.png": [
+      1920,
+      1080
+    ],
+    "R06-gameplay-chaos.phone@3x.png": [
+      2382,
+      1080
+    ],
+    "R07-chef-amuk.desktop@3x.png": [
+      1920,
+      1080
+    ],
+    "R07-chef-amuk.phone@3x.png": [
+      2382,
+      1080
+    ],
+    "R08-bomb-hit.desktop@3x.png": [
+      1920,
+      1080
+    ],
+    "R08-bomb-hit.phone@3x.png": [
+      2382,
+      1080
+    ],
+    "R09-pause.desktop@3x.png": [
+      1920,
+      1080
+    ],
+    "R09-pause.phone@3x.png": [
+      2382,
+      1080
+    ],
+    "R10-results.desktop@3x.png": [
+      1920,
+      1080
+    ],
+    "R10-results.phone@3x.png": [
+      2382,
+      1080
+    ],
+    "R11-high-scores.desktop@3x.png": [
+      1920,
+      1080
+    ],
+    "R11-high-scores.phone@3x.png": [
+      2382,
+      1080
+    ],
+    "R12-settings.desktop@3x.png": [
+      1920,
+      1080
+    ],
+    "R12-settings.phone@3x.png": [
+      2382,
+      1080
+    ],
+    "R12b-settings-reset-confirm.desktop@3x.png": [
+      1920,
+      1080
+    ],
+    "R12b-settings-reset-confirm.phone@3x.png": [
+      2382,
+      1080
+    ],
+    "R13-rotate-prompt.portrait@3x.png": [
+      585,
+      996
+    ],
+    "R14-pasar-unlock.desktop@3x.png": [
+      1920,
+      1080
+    ],
+    "R14-pasar-unlock.phone@3x.png": [
+      2382,
+      1080
+    ],
+    "R15-gameplay-pasar.desktop@3x.png": [
+      1920,
+      1080
+    ],
+    "R15-gameplay-pasar.phone@3x.png": [
+      2382,
+      1080
+    ],
+    "R16-burger-rush.desktop@3x.png": [
+      1920,
+      1080
+    ],
+    "R16-burger-rush.phone@3x.png": [
+      2382,
+      1080
+    ]
+  },
+  "largestOpenedReferenceBytes": 304816,
+  "oversizeReferenceExcludedWithoutOpening": {
+    "_contact-sheet.png": 7018956
+  },
+  "contactSheetWebpBytes": 1228384
+}

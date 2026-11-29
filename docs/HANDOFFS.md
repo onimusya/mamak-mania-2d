@@ -52,3 +52,14 @@ pm run progress (scripts/progress/update.mjs, idempotent, --check); critic tools
 - Commits: 4d5c910 feat: live progress page and critic tooling; 31289d3 fix: preview binds 127.0.0.1; da6ee98 fix: verdict attempt order; plus the finalize commit.
 - Biggest remaining gap: none for this task.
 - Next: tasks that depend on 03 (style and reference work, task 04) proceed.
+
+---
+## 2026-11-29 · task-20261129-04 · Style exploration and the full reference screen set
+- Status: done (critic PASS in round 4; user approved the style from the contact sheet at 894c0e1)
+- Builder: wf-coder, 5 runs: style exploration, R01-R16 set, review rounds 1 to 3 (model not recorded for the earlier runs; this run, review round 3: claude-sonnet-5.5). Setup, explore and tally steps: model not recorded.
+- Critic: wf-code-reviewer (gpt-5.6-terra, round 4 PASS; rounds 1 to 3 CHANGES_REQUESTED, models not recorded) · Judges: 3 blind wf-code-reviewer judges (claude-sonnet-5.5, gpt-5.6-sol, claude-opus-5). Lead: top-level session.
+- What was done: 12 style candidates from 3 models (gpt-image-2, Nano Banana 2.1, Recraft V4.1) judged blind; gpt-image-2 won 12 of 12 screen picks and 3 of 3 overall. 35 true-size references (R01-R16 desktop 640x360 and phone 794x360, R13 portrait 195x332, plus R04b and R12b) with @3x previews, snapped to the 88-colour palette, a contact sheet, prompts in assets/prompts/task-20261129-04/. Spend $14.176 of $20 (83 ledger rows).
+- Evidence: progress/evidence/task-20261129-04/ (style-judging/, reference/, critic-round4/, ledger-summary.json); review .agents/tasks/task-20261129-04/review-r4.md
+- Commits: bc88c25 style candidates and snap script; b52deb9 judging; e9ae059 R01-R16; e4778c2 round 1; 2178b19 round 2; 626b4e3 waiver; a4497df user approval; 8e17f34 round 3 (hashes after rebase onto ed1b66e); plus the finalize commit.
+- Biggest remaining gap: No blocker remains. Later implementation tasks still need to turn these references into live screens and run real-output blind A/B checks.
+- Next: tasks 05 onward (asset pipeline, sprite sheets 06-11) use these references as the bar.

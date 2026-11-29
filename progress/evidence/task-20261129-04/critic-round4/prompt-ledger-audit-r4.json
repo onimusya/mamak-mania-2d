@@ -1,0 +1,45 @@
+{
+  "task": "task-20261129-04",
+  "ledgerRows": 83,
+  "promptRecords": 83,
+  "directOutputMatchedRows": 79,
+  "failedNoOutputMetadataMatchedRows": 4,
+  "unmatchedLedgerRows": [],
+  "unlinkedPromptRecords": [],
+  "failedNoOutputCorrelations": [
+    {
+      "rowOrdinal": 1,
+      "ledgerNote": "style exploration R05 desktop 1920x1080; FAILED: fal account balance exhausted (API_ERROR), no image, not billed",
+      "promptFile": "assets/prompts/task-20261129-04/style-R05-gameplay-early.desktop.flux-2-pro.json",
+      "promptSize": "1920x1080",
+      "promptResultOk": false
+    },
+    {
+      "rowOrdinal": 2,
+      "ledgerNote": "style exploration R05 phone 2112x960; FAILED: fal account balance exhausted (API_ERROR), no image, not billed",
+      "promptFile": "assets/prompts/task-20261129-04/style-R05-gameplay-early.phone.flux-2-pro.json",
+      "promptSize": "2112x960",
+      "promptResultOk": false
+    },
+    {
+      "rowOrdinal": 3,
+      "ledgerNote": "style exploration R02 desktop 1920x1080; FAILED: fal account balance exhausted (API_ERROR), no image, not billed",
+      "promptFile": "assets/prompts/task-20261129-04/style-R02-title.desktop.flux-2-pro.json",
+      "promptSize": "1920x1080",
+      "promptResultOk": false
+    },
+    {
+      "rowOrdinal": 4,
+      "ledgerNote": "style exploration R02 phone 2112x960; FAILED: fal account balance exhausted (API_ERROR), no image, not billed",
+      "promptFile": "assets/prompts/task-20261129-04/style-R02-title.phone.flux-2-pro.json",
+      "promptSize": "2112x960",
+      "promptResultOk": false
+    }
+  ],
+  "approvedWaiver": {
+    "promptFile": "assets/prompts/task-20261129-04/smoke-heart-low.json",
+    "id": "smoke-heart-low",
+    "costUsd": 0.01,
+    "reason": "Added in review round 1 (finding CONNECTIVITY_PROMPT_NOT_SAVED). The prompt text is unrecoverable; this record states that instead of inventing one. Waiver granted by the lead on 2026-11-29: the call was a connectivity smoke test and its output is not used in any asset."
+  }
+}

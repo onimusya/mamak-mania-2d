@@ -237,8 +237,8 @@
       "id": "task-20261129-04",
       "number": 4,
       "title": "Style exploration and the full reference screen set",
-      "folder": "pending",
-      "statusField": "pending",
+      "folder": "done",
+      "statusField": "done",
       "statusMatchesFolder": true,
       "phase": "1 Foundation",
       "builder": "wf-coder (loads the `media-generation` skill)",
@@ -247,9 +247,9 @@
       "dependsOn": "task-20261129-01 (plan approved). Can run in parallel with 02 and 03",
       "budget": "$20",
       "created": "2026-11-29",
-      "started": "",
-      "finished": "",
-      "file": "docs/tasks/pending/task-20261129-04.md"
+      "started": "2026-11-29",
+      "finished": "2026-11-29",
+      "file": "docs/tasks/done/task-20261129-04.md"
     },
     {
       "id": "task-20261129-05",
@@ -667,13 +667,237 @@
     }
   ],
   "taskCounts": {
-    "pending": 24,
+    "pending": 23,
     "in-progress": 0,
     "testing": 0,
-    "done": 3,
+    "done": 4,
     "failed": 0
   },
   "screenshots": [
+    {
+      "file": "evidence/task-20261129-04/critic-round4/contact-sheet-r4.webp",
+      "task": "task-20261129-04",
+      "screen": "critic-round4-contact-sheet-r4",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round4-contact-sheet-r4 from task-20261129-04"
+    },
+    {
+      "file": "evidence/task-20261129-04/critic-round4/round3-fixes-r4.webp",
+      "task": "task-20261129-04",
+      "screen": "critic-round4-round3-fixes-r4",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round4-round3-fixes-r4 from task-20261129-04"
+    },
+    {
+      "file": "evidence/task-20261129-04/reference/contact-sheet.webp",
+      "task": "task-20261129-04",
+      "screen": "reference-contact-sheet",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of reference-contact-sheet from task-20261129-04"
+    },
+    {
+      "file": "evidence/task-20261129-04/reference/touch-controls-check.png",
+      "task": "task-20261129-04",
+      "screen": "reference-touch-controls-check",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of reference-touch-controls-check from task-20261129-04"
+    },
+    {
+      "file": "evidence/task-20261129-04/style-judging/candidates/A.png",
+      "task": "task-20261129-04",
+      "screen": "style-judging-candidates-a",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of style-judging-candidates-a from task-20261129-04"
+    },
+    {
+      "file": "evidence/task-20261129-04/style-judging/candidates/A@3x.png",
+      "task": "task-20261129-04",
+      "screen": "style-judging-candidates-a-3x",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of style-judging-candidates-a-3x from task-20261129-04"
+    },
+    {
+      "file": "evidence/task-20261129-04/style-judging/candidates/B.png",
+      "task": "task-20261129-04",
+      "screen": "style-judging-candidates-b",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of style-judging-candidates-b from task-20261129-04"
+    },
+    {
+      "file": "evidence/task-20261129-04/style-judging/candidates/B@3x.png",
+      "task": "task-20261129-04",
+      "screen": "style-judging-candidates-b-3x",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of style-judging-candidates-b-3x from task-20261129-04"
+    },
+    {
+      "file": "evidence/task-20261129-04/style-judging/candidates/C.png",
+      "task": "task-20261129-04",
+      "screen": "style-judging-candidates-c",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of style-judging-candidates-c from task-20261129-04"
+    },
+    {
+      "file": "evidence/task-20261129-04/style-judging/candidates/C@3x.png",
+      "task": "task-20261129-04",
+      "screen": "style-judging-candidates-c-3x",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of style-judging-candidates-c-3x from task-20261129-04"
+    },
+    {
+      "file": "evidence/task-20261129-04/style-judging/candidates/D.png",
+      "task": "task-20261129-04",
+      "screen": "style-judging-candidates-d",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of style-judging-candidates-d from task-20261129-04"
+    },
+    {
+      "file": "evidence/task-20261129-04/style-judging/candidates/D@3x.png",
+      "task": "task-20261129-04",
+      "screen": "style-judging-candidates-d-3x",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of style-judging-candidates-d-3x from task-20261129-04"
+    },
+    {
+      "file": "evidence/task-20261129-04/style-judging/candidates/E.png",
+      "task": "task-20261129-04",
+      "screen": "style-judging-candidates-e",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of style-judging-candidates-e from task-20261129-04"
+    },
+    {
+      "file": "evidence/task-20261129-04/style-judging/candidates/E@3x.png",
+      "task": "task-20261129-04",
+      "screen": "style-judging-candidates-e-3x",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of style-judging-candidates-e-3x from task-20261129-04"
+    },
+    {
+      "file": "evidence/task-20261129-04/style-judging/candidates/F.png",
+      "task": "task-20261129-04",
+      "screen": "style-judging-candidates-f",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of style-judging-candidates-f from task-20261129-04"
+    },
+    {
+      "file": "evidence/task-20261129-04/style-judging/candidates/F@3x.png",
+      "task": "task-20261129-04",
+      "screen": "style-judging-candidates-f-3x",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of style-judging-candidates-f-3x from task-20261129-04"
+    },
+    {
+      "file": "evidence/task-20261129-04/style-judging/candidates/G.png",
+      "task": "task-20261129-04",
+      "screen": "style-judging-candidates-g",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of style-judging-candidates-g from task-20261129-04"
+    },
+    {
+      "file": "evidence/task-20261129-04/style-judging/candidates/G@3x.png",
+      "task": "task-20261129-04",
+      "screen": "style-judging-candidates-g-3x",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of style-judging-candidates-g-3x from task-20261129-04"
+    },
+    {
+      "file": "evidence/task-20261129-04/style-judging/candidates/H.png",
+      "task": "task-20261129-04",
+      "screen": "style-judging-candidates-h",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of style-judging-candidates-h from task-20261129-04"
+    },
+    {
+      "file": "evidence/task-20261129-04/style-judging/candidates/H@3x.png",
+      "task": "task-20261129-04",
+      "screen": "style-judging-candidates-h-3x",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of style-judging-candidates-h-3x from task-20261129-04"
+    },
+    {
+      "file": "evidence/task-20261129-04/style-judging/candidates/I.png",
+      "task": "task-20261129-04",
+      "screen": "style-judging-candidates-i",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of style-judging-candidates-i from task-20261129-04"
+    },
+    {
+      "file": "evidence/task-20261129-04/style-judging/candidates/I@3x.png",
+      "task": "task-20261129-04",
+      "screen": "style-judging-candidates-i-3x",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of style-judging-candidates-i-3x from task-20261129-04"
+    },
+    {
+      "file": "evidence/task-20261129-04/style-judging/candidates/J.png",
+      "task": "task-20261129-04",
+      "screen": "style-judging-candidates-j",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of style-judging-candidates-j from task-20261129-04"
+    },
+    {
+      "file": "evidence/task-20261129-04/style-judging/candidates/J@3x.png",
+      "task": "task-20261129-04",
+      "screen": "style-judging-candidates-j-3x",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of style-judging-candidates-j-3x from task-20261129-04"
+    },
+    {
+      "file": "evidence/task-20261129-04/style-judging/candidates/K.png",
+      "task": "task-20261129-04",
+      "screen": "style-judging-candidates-k",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of style-judging-candidates-k from task-20261129-04"
+    },
+    {
+      "file": "evidence/task-20261129-04/style-judging/candidates/K@3x.png",
+      "task": "task-20261129-04",
+      "screen": "style-judging-candidates-k-3x",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of style-judging-candidates-k-3x from task-20261129-04"
+    },
+    {
+      "file": "evidence/task-20261129-04/style-judging/candidates/L.png",
+      "task": "task-20261129-04",
+      "screen": "style-judging-candidates-l",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of style-judging-candidates-l from task-20261129-04"
+    },
+    {
+      "file": "evidence/task-20261129-04/style-judging/candidates/L@3x.png",
+      "task": "task-20261129-04",
+      "screen": "style-judging-candidates-l-3x",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of style-judging-candidates-l-3x from task-20261129-04"
+    },
     {
       "file": "evidence/task-20261129-03/boot-desktop-720.png",
       "task": "task-20261129-03",
@@ -829,6 +1053,16 @@
   ],
   "verdicts": [
     {
+      "task": "task-20261129-04",
+      "critic": "wf-code-reviewer, model gpt-5.6-terra, fresh context, round 4, reviewed d513f29",
+      "result": "PASS",
+      "gap": "No blocker remains for the reference-screen task. Later implementation tasks still need to turn these references into live screens and run the required real-output blind A/B checks.",
+      "commit": "",
+      "evidence": "evidence/task-20261129-04/",
+      "source": "docs/tasks/task-20261129-04",
+      "attempt": 1
+    },
+    {
       "task": "task-20261129-03",
       "critic": "wf-code-reviewer",
       "result": "PASS",
@@ -936,7 +1170,13 @@
     }
   ],
   "blockers": [],
-  "nextGaps": [],
+  "nextGaps": [
+    {
+      "task": "task-20261129-04",
+      "text": "No blocker remains for the reference-screen task. Later implementation tasks still need to turn these references into live screens and run the required real-output blind A/B checks.",
+      "source": "verdict PASS"
+    }
+  ],
   "evidence": {
     "task-20261129-02": [
       {
@@ -949,7 +1189,7 @@
       },
       {
         "name": "build.txt",
-        "bytes": 406
+        "bytes": 393
       },
       {
         "name": "e2e-results.json",
@@ -957,7 +1197,7 @@
       },
       {
         "name": "e2e.txt",
-        "bytes": 5160
+        "bytes": 5099
       },
       {
         "name": "final-actions-run-46208344788.json",
@@ -981,7 +1221,7 @@
       },
       {
         "name": "final-clean-gitignore-and-secrets.txt",
-        "bytes": 54
+        "bytes": 53
       },
       {
         "name": "final-clean-head.txt",
@@ -1041,7 +1281,7 @@
       },
       {
         "name": "fresh-clone-e2e.txt",
-        "bytes": 1963
+        "bytes": 1962
       },
       {
         "name": "fresh-clone-security-and-ignore.txt",
@@ -1049,15 +1289,15 @@
       },
       {
         "name": "fresh-clone-sim-phaser-lint.txt",
-        "bytes": 406
+        "bytes": 405
       },
       {
         "name": "fresh-clone-validation.txt",
-        "bytes": 1067
+        "bytes": 1057
       },
       {
         "name": "github-actions-deploy-annotations.json",
-        "bytes": 982
+        "bytes": 956
       },
       {
         "name": "github-actions-failed-log.txt",
@@ -1065,7 +1305,7 @@
       },
       {
         "name": "github-actions-jobs.json",
-        "bytes": 8538
+        "bytes": 8390
       },
       {
         "name": "github-actions-run-summary.json",
@@ -1073,27 +1313,27 @@
       },
       {
         "name": "github-actions-runs.json",
-        "bytes": 360
+        "bytes": 350
       },
       {
         "name": "github-pages-api.json",
-        "bytes": 43484
+        "bytes": 43084
       },
       {
         "name": "github-repository.json",
-        "bytes": 173
+        "bytes": 172
       },
       {
         "name": "gitignore-and-secrets.txt",
-        "bytes": 2206
+        "bytes": 2131
       },
       {
         "name": "lint-sim-phaser-import-fails.txt",
-        "bytes": 506
+        "bytes": 492
       },
       {
         "name": "lint.txt",
-        "bytes": 74
+        "bytes": 70
       },
       {
         "name": "pages-desktop-720-review.png",
@@ -1101,7 +1341,7 @@
       },
       {
         "name": "pages-pixel-7-inspection.json",
-        "bytes": 161
+        "bytes": 156
       },
       {
         "name": "pages-pixel-7-landscape-review.png",
@@ -1113,11 +1353,11 @@
       },
       {
         "name": "typecheck.txt",
-        "bytes": 88
+        "bytes": 84
       },
       {
         "name": "unit-tests.txt",
-        "bytes": 289
+        "bytes": 276
       }
     ],
     "task-20261129-03": [
@@ -1139,7 +1379,7 @@
       },
       {
         "name": "build.txt",
-        "bytes": 396
+        "bytes": 395
       },
       {
         "name": "capture-default-url-after-fix.txt",
@@ -1147,7 +1387,7 @@
       },
       {
         "name": "capture-game-output.txt",
-        "bytes": 282
+        "bytes": 280
       },
       {
         "name": "critic-capture-default-url.txt",
@@ -1191,7 +1431,7 @@
       },
       {
         "name": "critic-round2-latest-verdict-reproduction.json",
-        "bytes": 586
+        "bytes": 563
       },
       {
         "name": "critic-round2-make-ab.json",
@@ -1199,7 +1439,7 @@
       },
       {
         "name": "critic-round2-progress-captures.txt",
-        "bytes": 26
+        "bytes": 25
       },
       {
         "name": "critic-round2-progress-deployed-desktop-720.json",
@@ -1235,7 +1475,7 @@
       },
       {
         "name": "critic-round2-update-final.txt",
-        "bytes": 322
+        "bytes": 321
       },
       {
         "name": "critic-round2-update-idempotency.txt",
@@ -1255,7 +1495,7 @@
       },
       {
         "name": "critic-round3-make-ab.json",
-        "bytes": 253
+        "bytes": 240
       },
       {
         "name": "critic-round3-progress-deployed-desktop-720.png",
@@ -1271,11 +1511,11 @@
       },
       {
         "name": "critic-round3-score-execution.json",
-        "bytes": 414
+        "bytes": 405
       },
       {
         "name": "critic-round3-score-output.txt",
-        "bytes": 264
+        "bytes": 260
       },
       {
         "name": "critic-round3-score-result.json",
@@ -1303,11 +1543,11 @@
       },
       {
         "name": "critic-tools-exit-codes.txt",
-        "bytes": 67
+        "bytes": 66
       },
       {
         "name": "critic-update-idempotency.txt",
-        "bytes": 303
+        "bytes": 302
       },
       {
         "name": "e2e-results.json",
@@ -1315,27 +1555,27 @@
       },
       {
         "name": "e2e.txt",
-        "bytes": 2088
+        "bytes": 2065
       },
       {
         "name": "lint.txt",
-        "bytes": 48
+        "bytes": 44
       },
       {
         "name": "make-ab-20-runs-output.txt",
-        "bytes": 2240
+        "bytes": 2220
       },
       {
         "name": "make-ab-20-runs.json",
-        "bytes": 940
+        "bytes": 903
       },
       {
         "name": "page-layout-checks.cjs",
-        "bytes": 1582
+        "bytes": 1581
       },
       {
         "name": "page-layout-checks.json",
-        "bytes": 2208
+        "bytes": 2119
       },
       {
         "name": "preview-listen.txt",
@@ -1387,7 +1627,7 @@
       },
       {
         "name": "score-ab-fixture-output.txt",
-        "bytes": 261
+        "bytes": 257
       },
       {
         "name": "score-ab-fixture-result.json",
@@ -1395,15 +1635,193 @@
       },
       {
         "name": "typecheck.txt",
-        "bytes": 57
+        "bytes": 53
       },
       {
         "name": "unit-tests.txt",
-        "bytes": 251
+        "bytes": 238
       },
       {
         "name": "update-idempotent.txt",
-        "bytes": 297
+        "bytes": 291
+      }
+    ],
+    "task-20261129-04": [
+      {
+        "name": "critic-round4/contact-sheet-r4.webp",
+        "bytes": 1228384
+      },
+      {
+        "name": "critic-round4/ledger-summary-r4.json",
+        "bytes": 368
+      },
+      {
+        "name": "critic-round4/ledger-summary-r4.txt",
+        "bytes": 738
+      },
+      {
+        "name": "critic-round4/prompt-ledger-audit-r4.json",
+        "bytes": 2058
+      },
+      {
+        "name": "critic-round4/r05-fix-boundary-r4.json",
+        "bytes": 299
+      },
+      {
+        "name": "critic-round4/reference-inventory-r4.json",
+        "bytes": 5228
+      },
+      {
+        "name": "critic-round4/round3-fixes-r4.webp",
+        "bytes": 190720
+      },
+      {
+        "name": "critic-round4/verify-reference-r4.json",
+        "bytes": 7214
+      },
+      {
+        "name": "critic-round4/verify-reference-r4.txt",
+        "bytes": 5138
+      },
+      {
+        "name": "ledger-summary.json",
+        "bytes": 353
+      },
+      {
+        "name": "reference/contact-sheet.webp",
+        "bytes": 1228384
+      },
+      {
+        "name": "reference/touch-controls-check.png",
+        "bytes": 686232
+      },
+      {
+        "name": "reference/verify-reference.json",
+        "bytes": 7214
+      },
+      {
+        "name": "style-judging/README.md",
+        "bytes": 2063
+      },
+      {
+        "name": "style-judging/candidates/A.png",
+        "bytes": 105701
+      },
+      {
+        "name": "style-judging/candidates/A@3x.png",
+        "bytes": 150374
+      },
+      {
+        "name": "style-judging/candidates/B.png",
+        "bytes": 192003
+      },
+      {
+        "name": "style-judging/candidates/B@3x.png",
+        "bytes": 257188
+      },
+      {
+        "name": "style-judging/candidates/C.png",
+        "bytes": 150690
+      },
+      {
+        "name": "style-judging/candidates/C@3x.png",
+        "bytes": 208175
+      },
+      {
+        "name": "style-judging/candidates/D.png",
+        "bytes": 88131
+      },
+      {
+        "name": "style-judging/candidates/D@3x.png",
+        "bytes": 126531
+      },
+      {
+        "name": "style-judging/candidates/E.png",
+        "bytes": 85045
+      },
+      {
+        "name": "style-judging/candidates/E@3x.png",
+        "bytes": 121815
+      },
+      {
+        "name": "style-judging/candidates/F.png",
+        "bytes": 182443
+      },
+      {
+        "name": "style-judging/candidates/F@3x.png",
+        "bytes": 247903
+      },
+      {
+        "name": "style-judging/candidates/G.png",
+        "bytes": 80036
+      },
+      {
+        "name": "style-judging/candidates/G@3x.png",
+        "bytes": 115656
+      },
+      {
+        "name": "style-judging/candidates/H.png",
+        "bytes": 59316
+      },
+      {
+        "name": "style-judging/candidates/H@3x.png",
+        "bytes": 87978
+      },
+      {
+        "name": "style-judging/candidates/I.png",
+        "bytes": 126000
+      },
+      {
+        "name": "style-judging/candidates/I@3x.png",
+        "bytes": 174733
+      },
+      {
+        "name": "style-judging/candidates/J.png",
+        "bytes": 89277
+      },
+      {
+        "name": "style-judging/candidates/J@3x.png",
+        "bytes": 126293
+      },
+      {
+        "name": "style-judging/candidates/K.png",
+        "bytes": 90534
+      },
+      {
+        "name": "style-judging/candidates/K@3x.png",
+        "bytes": 128773
+      },
+      {
+        "name": "style-judging/candidates/L.png",
+        "bytes": 100427
+      },
+      {
+        "name": "style-judging/candidates/L@3x.png",
+        "bytes": 143741
+      },
+      {
+        "name": "style-judging/candidates/index.txt",
+        "bytes": 1948
+      },
+      {
+        "name": "style-judging/judge-1.md",
+        "bytes": 7202
+      },
+      {
+        "name": "style-judging/judge-2.md",
+        "bytes": 5964
+      },
+      {
+        "name": "style-judging/judge-3.md",
+        "bytes": 10108
+      },
+      {
+        "name": "style-judging/results.json",
+        "bytes": 4082
+      },
+      {
+        "name": "style-judging/style-key.json",
+        "bytes": 9524
       }
     ]
   }
