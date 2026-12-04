@@ -16,15 +16,15 @@
     {
       "id": "btn_play",
       "x": 234,
-      "y": 163,
+      "y": 191,
       "w": 172,
-      "h": 42,
+      "h": 43,
       "kind": "button"
     },
     {
       "id": "btn_how_to_play",
       "x": 234,
-      "y": 206,
+      "y": 240,
       "w": 172,
       "h": 28,
       "kind": "button"
@@ -32,7 +32,7 @@
     {
       "id": "btn_high_scores",
       "x": 234,
-      "y": 240,
+      "y": 271,
       "w": 172,
       "h": 28,
       "kind": "button"

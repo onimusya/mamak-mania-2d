@@ -32,17 +32,17 @@
     {
       "id": "btn_high_scores",
       "x": 307,
-      "y": 240,
+      "y": 265,
       "w": 180,
-      "h": 28,
+      "h": 35,
       "kind": "button"
     },
     {
       "id": "btn_settings",
       "x": 307,
-      "y": 275,
+      "y": 300,
       "w": 180,
-      "h": 28,
+      "h": 35,
       "kind": "button"
     },
     {
