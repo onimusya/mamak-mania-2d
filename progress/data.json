@@ -664,10 +664,28 @@
       "started": "",
       "finished": "",
       "file": "docs/tasks/pending/task-20261129-27.md"
+    },
+    {
+      "id": "task-20261129-28",
+      "number": 28,
+      "title": "Clean-plate screen backgrounds from the approved references",
+      "folder": "pending",
+      "statusField": "pending",
+      "statusMatchesFolder": true,
+      "phase": "1 Foundation (added by the lead after the blind A/B of tasks 13 and 14)",
+      "builder": "wf-coder (loads the `media-generation` skill)",
+      "critic": "wf-code-reviewer (fresh context, vision)",
+      "judges": "optional",
+      "dependsOn": "task-20261129-04, task-20261129-05, task-20261129-11",
+      "budget": "$12",
+      "created": "2026-11-29",
+      "started": "",
+      "finished": "",
+      "file": "docs/tasks/pending/task-20261129-28.md"
     }
   ],
   "taskCounts": {
-    "pending": 15,
+    "pending": 16,
     "in-progress": 0,
     "testing": 0,
     "done": 12,
