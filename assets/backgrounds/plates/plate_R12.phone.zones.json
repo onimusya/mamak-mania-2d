@@ -1,0 +1,73 @@
+{
+  "screen": "R12",
+  "size": "phone",
+  "logicalWidth": 794,
+  "logicalHeight": 360,
+  "note": "Approximate UI zone positions. Verify against reference images before use.",
+  "zones": [
+    {
+      "id": "screen_title",
+      "x": 40,
+      "y": 8,
+      "w": 714,
+      "h": 28,
+      "kind": "label"
+    },
+    {
+      "id": "setting_music",
+      "x": 30,
+      "y": 48,
+      "w": 734,
+      "h": 40,
+      "kind": "panel"
+    },
+    {
+      "id": "setting_sfx",
+      "x": 30,
+      "y": 96,
+      "w": 734,
+      "h": 40,
+      "kind": "panel"
+    },
+    {
+      "id": "setting_voice",
+      "x": 30,
+      "y": 144,
+      "w": 734,
+      "h": 40,
+      "kind": "panel"
+    },
+    {
+      "id": "setting_shake",
+      "x": 30,
+      "y": 192,
+      "w": 734,
+      "h": 40,
+      "kind": "panel"
+    },
+    {
+      "id": "setting_motion",
+      "x": 30,
+      "y": 240,
+      "w": 734,
+      "h": 40,
+      "kind": "panel"
+    },
+    {
+      "id": "btn_reset",
+      "x": 297,
+      "y": 296,
+      "w": 200,
+      "h": 40,
+      "kind": "button"
+    },
+    {
+      "id": "btn_back",
+      "x": 8,
+      "y": 302,
+      "w": 80,
+      "h": 40,
+      "kind": "button"
+    }
+  ]
+}

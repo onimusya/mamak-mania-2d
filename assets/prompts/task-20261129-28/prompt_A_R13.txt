@@ -1,0 +1,1 @@
+Remove all baked-in text from this pixel art rotate-prompt screen: the 'Rotate your phone to play' instruction text and the 'Pusing sikit!' Malaysian caption. Keep the rotating phone animation illustration, the Ali character illustration, and all decorative elements. Leave the text areas blank. Do not add any new text.

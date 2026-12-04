@@ -1,0 +1,33 @@
+{
+  "screen": "R03",
+  "size": "desktop",
+  "logicalWidth": 640,
+  "logicalHeight": 360,
+  "note": "Approximate UI zone positions. Verify against reference images before use.",
+  "zones": [
+    {
+      "id": "card_mamak",
+      "x": 30,
+      "y": 20,
+      "w": 272,
+      "h": 290,
+      "kind": "panel"
+    },
+    {
+      "id": "card_pasar",
+      "x": 338,
+      "y": 20,
+      "w": 272,
+      "h": 290,
+      "kind": "panel"
+    },
+    {
+      "id": "btn_back",
+      "x": 8,
+      "y": 305,
+      "w": 80,
+      "h": 40,
+      "kind": "button"
+    }
+  ]
+}

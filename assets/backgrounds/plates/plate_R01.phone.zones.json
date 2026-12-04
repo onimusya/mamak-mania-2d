@@ -1,0 +1,25 @@
+{
+  "screen": "R01",
+  "size": "phone",
+  "logicalWidth": 794,
+  "logicalHeight": 360,
+  "note": "Approximate UI zone positions. Verify against reference images before use.",
+  "zones": [
+    {
+      "id": "progress_bar",
+      "x": 120,
+      "y": 295,
+      "w": 554,
+      "h": 24,
+      "kind": "panel"
+    },
+    {
+      "id": "tap_to_start",
+      "x": 220,
+      "y": 326,
+      "w": 354,
+      "h": 20,
+      "kind": "label"
+    }
+  ]
+}

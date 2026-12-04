@@ -1,0 +1,1 @@
+﻿Remove all baked-in text, numbers and button labels from this pixel art game screen. Keep the painted scene, characters, decorative frames and atmospheric elements unchanged. Fill removed text areas with the surrounding painted scene. Do not add any new content.

@@ -1,0 +1,25 @@
+{
+  "screen": "R01",
+  "size": "desktop",
+  "logicalWidth": 640,
+  "logicalHeight": 360,
+  "note": "Approximate UI zone positions. Verify against reference images before use.",
+  "zones": [
+    {
+      "id": "progress_bar",
+      "x": 100,
+      "y": 295,
+      "w": 440,
+      "h": 24,
+      "kind": "panel"
+    },
+    {
+      "id": "tap_to_start",
+      "x": 180,
+      "y": 326,
+      "w": 280,
+      "h": 20,
+      "kind": "label"
+    }
+  ]
+}

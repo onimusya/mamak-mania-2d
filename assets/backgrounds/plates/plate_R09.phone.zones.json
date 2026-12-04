@@ -1,0 +1,57 @@
+{
+  "screen": "R09",
+  "size": "phone",
+  "logicalWidth": 794,
+  "logicalHeight": 360,
+  "note": "Approximate UI zone positions. Verify against reference images before use.",
+  "zones": [
+    {
+      "id": "panel_pause",
+      "x": 227,
+      "y": 48,
+      "w": 340,
+      "h": 264,
+      "kind": "panel"
+    },
+    {
+      "id": "panel_title",
+      "x": 243,
+      "y": 52,
+      "w": 308,
+      "h": 24,
+      "kind": "label"
+    },
+    {
+      "id": "btn_resume",
+      "x": 243,
+      "y": 86,
+      "w": 308,
+      "h": 36,
+      "kind": "button"
+    },
+    {
+      "id": "btn_restart",
+      "x": 243,
+      "y": 132,
+      "w": 308,
+      "h": 36,
+      "kind": "button"
+    },
+    {
+      "id": "btn_settings",
+      "x": 243,
+      "y": 178,
+      "w": 308,
+      "h": 36,
+      "kind": "button"
+    },
+    {
+      "id": "btn_quit",
+      "x": 243,
+      "y": 224,
+      "w": 308,
+      "h": 36,
+      "kind": "button"
+    }
+  ]
+}

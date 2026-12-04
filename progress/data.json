@@ -669,8 +669,8 @@
       "id": "task-20261129-28",
       "number": 28,
       "title": "Clean-plate screen backgrounds from the approved references",
-      "folder": "pending",
-      "statusField": "pending",
+      "folder": "testing",
+      "statusField": "testing",
       "statusMatchesFolder": true,
       "phase": "1 Foundation (added by the lead after the blind A/B of tasks 13 and 14)",
       "builder": "wf-coder (loads the `media-generation` skill)",
@@ -679,15 +679,15 @@
       "dependsOn": "task-20261129-04, task-20261129-05, task-20261129-11",
       "budget": "$12",
       "created": "2026-11-29",
-      "started": "",
+      "started": "2026-11-29",
       "finished": "",
-      "file": "docs/tasks/pending/task-20261129-28.md"
+      "file": "docs/tasks/testing/task-20261129-28.md"
     }
   ],
   "taskCounts": {
-    "pending": 16,
+    "pending": 15,
     "in-progress": 0,
-    "testing": 0,
+    "testing": 1,
     "done": 12,
     "failed": 0
   },
@@ -16005,6 +16005,7 @@
         "name": "unit-tests.txt",
         "bytes": 21639
       }
-    ]
+    ],
+    "task-20261129-28": []
   }
 }

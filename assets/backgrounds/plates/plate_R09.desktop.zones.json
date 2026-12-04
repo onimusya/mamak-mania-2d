@@ -1,0 +1,57 @@
+{
+  "screen": "R09",
+  "size": "desktop",
+  "logicalWidth": 640,
+  "logicalHeight": 360,
+  "note": "Approximate UI zone positions. Verify against reference images before use.",
+  "zones": [
+    {
+      "id": "panel_pause",
+      "x": 170,
+      "y": 48,
+      "w": 300,
+      "h": 264,
+      "kind": "panel"
+    },
+    {
+      "id": "panel_title",
+      "x": 186,
+      "y": 52,
+      "w": 268,
+      "h": 24,
+      "kind": "label"
+    },
+    {
+      "id": "btn_resume",
+      "x": 186,
+      "y": 86,
+      "w": 268,
+      "h": 36,
+      "kind": "button"
+    },
+    {
+      "id": "btn_restart",
+      "x": 186,
+      "y": 132,
+      "w": 268,
+      "h": 36,
+      "kind": "button"
+    },
+    {
+      "id": "btn_settings",
+      "x": 186,
+      "y": 178,
+      "w": 268,
+      "h": 36,
+      "kind": "button"
+    },
+    {
+      "id": "btn_quit",
+      "x": 186,
+      "y": 224,
+      "w": 268,
+      "h": 36,
+      "kind": "button"
+    }
+  ]
+}
