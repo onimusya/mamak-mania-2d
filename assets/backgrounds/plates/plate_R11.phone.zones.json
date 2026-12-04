@@ -3,7 +3,7 @@
   "size": "phone",
   "logicalWidth": 794,
   "logicalHeight": 360,
-  "measuredFrom": "reference image (diff analysis + visual re-measurement)",
+  "measuredFrom": "OCR at 3x NN upscale (rapidocr-onnxruntime 1.4.4), 6px padding per side, attempt 7",
   "zones": [
     {
       "id": "title_panel",
@@ -18,7 +18,7 @@
       "x": 92,
       "y": 50,
       "w": 160,
-      "h": 28,
+      "h": 44,
       "kind": "button"
     },
     {
@@ -26,7 +26,7 @@
       "x": 260,
       "y": 50,
       "w": 204,
-      "h": 28,
+      "h": 44,
       "kind": "button"
     },
     {

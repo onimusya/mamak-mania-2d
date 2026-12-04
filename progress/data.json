@@ -1157,6 +1157,86 @@
       "alt": "Screenshot of critic-round5-r11-desktop-tabs-leak-plate from task-20261129-28"
     },
     {
+      "file": "evidence/task-20261129-28/critic-review-round6/r02-phone-howtoplay-leak.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round6-r02-phone-howtoplay-leak",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round6-r02-phone-howtoplay-leak from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round6/r03-phone-selected-leak.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round6-r03-phone-selected-leak",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round6-r03-phone-selected-leak from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round6/r04-desktop-nav-leak.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round6-r04-desktop-nav-leak",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round6-r04-desktop-nav-leak from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round6/r04-phone-back-leak.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round6-r04-phone-back-leak",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round6-r04-phone-back-leak from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round6/r04-phone-nav-leak-visual.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round6-r04-phone-nav-leak-visual",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round6-r04-phone-nav-leak-visual from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round6/r04b-desktop-back-fully-legible.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round6-r04b-desktop-back-fully-legible",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round6-r04b-desktop-back-fully-legible from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round6/r04b-desktop-livesbombs-truncated.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round6-r04b-desktop-livesbombs-truncated",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round6-r04b-desktop-livesbombs-truncated from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round6/r10-desktop-newbest-leak.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round6-r10-desktop-newbest-leak",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round6-r10-desktop-newbest-leak from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round6/r10-phone-jumlah-leak.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round6-r10-phone-jumlah-leak",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round6-r10-phone-jumlah-leak from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round6/r11-phone-tabs-leak.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round6-r11-phone-tabs-leak",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round6-r11-phone-tabs-leak from task-20261129-28"
+    },
+    {
       "file": "evidence/task-20261129-28/zones-overlay.png",
       "task": "task-20261129-28",
       "screen": "zones-overlay",
@@ -16496,6 +16576,10 @@
         "bytes": 37983
       },
       {
+        "name": "check-report-attempt7.json",
+        "bytes": 37983
+      },
+      {
         "name": "check-report-round5.json",
         "bytes": 36878
       },
@@ -16768,6 +16852,58 @@
         "bytes": 6290
       },
       {
+        "name": "critic-review-round6/CRITIC-REVIEW.md",
+        "bytes": 6213
+      },
+      {
+        "name": "critic-review-round6/check-fresh-round6.json",
+        "bytes": 36878
+      },
+      {
+        "name": "critic-review-round6/guard-fresh-round6.txt",
+        "bytes": 2698
+      },
+      {
+        "name": "critic-review-round6/r02-phone-howtoplay-leak.png",
+        "bytes": 56890
+      },
+      {
+        "name": "critic-review-round6/r03-phone-selected-leak.png",
+        "bytes": 33872
+      },
+      {
+        "name": "critic-review-round6/r04-desktop-nav-leak.png",
+        "bytes": 43646
+      },
+      {
+        "name": "critic-review-round6/r04-phone-back-leak.png",
+        "bytes": 17894
+      },
+      {
+        "name": "critic-review-round6/r04-phone-nav-leak-visual.png",
+        "bytes": 78182
+      },
+      {
+        "name": "critic-review-round6/r04b-desktop-back-fully-legible.png",
+        "bytes": 12349
+      },
+      {
+        "name": "critic-review-round6/r04b-desktop-livesbombs-truncated.png",
+        "bytes": 102906
+      },
+      {
+        "name": "critic-review-round6/r10-desktop-newbest-leak.png",
+        "bytes": 12106
+      },
+      {
+        "name": "critic-review-round6/r10-phone-jumlah-leak.png",
+        "bytes": 13686
+      },
+      {
+        "name": "critic-review-round6/r11-phone-tabs-leak.png",
+        "bytes": 32388
+      },
+      {
         "name": "guard-report-attempt4.json",
         "bytes": 3106
       },
@@ -16778,6 +16914,14 @@
       {
         "name": "guard-report-attempt6.json",
         "bytes": 3106
+      },
+      {
+        "name": "guard-report-attempt7.json",
+        "bytes": 3106
+      },
+      {
+        "name": "leak-report-attempt7.json",
+        "bytes": 1498
       },
       {
         "name": "zones-overlay.png",

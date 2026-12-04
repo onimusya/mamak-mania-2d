@@ -3,7 +3,7 @@
   "size": "desktop",
   "logicalWidth": 640,
   "logicalHeight": 360,
-  "measuredFrom": "reference image (diff analysis + visual re-measurement)",
+  "measuredFrom": "OCR at 3x NN upscale (rapidocr-onnxruntime 1.4.4), 6px padding per side, attempt 7",
   "zones": [
     {
       "id": "title_panel",
@@ -25,7 +25,7 @@
       "id": "tab_pasar",
       "x": 178,
       "y": 43,
-      "w": 186,
+      "w": 210,
       "h": 41,
       "kind": "button"
     },

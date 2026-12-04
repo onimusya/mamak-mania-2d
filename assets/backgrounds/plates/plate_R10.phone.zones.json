@@ -3,30 +3,30 @@
   "size": "phone",
   "logicalWidth": 794,
   "logicalHeight": 360,
-  "measuredFrom": "reference image (diff analysis + visual re-measurement)",
+  "measuredFrom": "OCR at 3x NN upscale (rapidocr-onnxruntime 1.4.4), 6px padding per side, attempt 7",
   "zones": [
     {
       "id": "receipt_panel",
       "x": 268,
       "y": 16,
       "w": 251,
-      "h": 136,
+      "h": 200,
       "kind": "panel"
     },
     {
       "id": "score_total",
-      "x": 332,
-      "y": 217,
-      "w": 73,
-      "h": 47,
+      "x": 273,
+      "y": 215,
+      "w": 200,
+      "h": 55,
       "kind": "number"
     },
     {
       "id": "new_best_stamp",
-      "x": 446,
-      "y": 182,
-      "w": 46,
-      "h": 24,
+      "x": 476,
+      "y": 208,
+      "w": 96,
+      "h": 74,
       "kind": "label"
     },
     {

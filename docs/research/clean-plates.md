@@ -95,3 +95,49 @@ For the production prompts, each screen gets a customised prompt explaining what
 ## Code-based clean-up option (noted)
 
 If Approach A leaves residual text artefacts after snapping, a code-based pass using the `snap-reference.py` pipeline's palette-distance output can identify anomalous high-frequency colour regions (likely text) and inpaint with neighbouring pixels. This was not needed in the research tests.
+
+---
+
+## Round 7 method change: OCR-derived zone generation
+
+**Problem (rounds 1-6):** Hand-measured zone coordinates converged to the wrong values in
+each round — fixing known leaks exposed different leaks the next round. The root cause
+was that zones were estimated from DESIGN.md descriptions or by eye, never from the
+actual pixel positions of the reference text.
+
+**New approach:** Derive zone coordinates from OCR detections on the reference image,
+padded by 6px per side.  Approaches compared on 3 screens (R02.phone, R10.desktop,
+R11.phone):
+
+| Approach | Tool | Upscale | Recall (R02.ph) | Recall (R10.dt) | Recall (R11.ph) |
+|---|---|---|---|---|---|
+| A: OCR at 1x | rapidocr-onnxruntime 1.4.4 | none | 11 boxes | 19 boxes | 61 boxes |
+| B: OCR at 3x | rapidocr-onnxruntime 1.4.4 | NN 3x | 12 boxes | 19 boxes | 58 boxes |
+
+Both approaches detect all leaked captions confirmed by round-6 critic (HOW TO PLAY,
+NEXT, BACK, 1/2, SELECTED badge, JUMLAH, NEW BEST!, tab captions, score table rows).
+3x upscale is preferred: nearest-neighbour enlargement sharpens pixelated letter edges,
+improving detection of small glyphs near zone boundaries (e.g., MAMRK/PASAR tabs on
+R11.phone, HOW TO PL AY on R02.phone).
+
+**Protected regions** (text in these areas must not become fill zones):
+- R01: entire background (y=0-290) — game logo "MAMAK MANIA 24 JAM" stays; critic
+  round-6 confirmed R01 correct with logo visible.
+- R02: building signboard (y=90-210) — "RESTORAN MAMAK MANIA 24 JAM" is painted world
+  architecture.
+- R04/R04b content_area (y=78-314) — tutorial illustrations with explanatory text that
+  DESIGN.md requires to stay painted.
+- R11 left-side strip (x=0-85) — restaurant background scene outside the score table.
+- R13 rotation graphic (y=0-220) — the rotation arrow/phone illustration.
+
+**Decision:** Use OCR at 3x (Approach B) for zone generation.  Zones are padded by 6px
+each side.  Manual override for the R10 desktop NEW BEST! rotated stamp (pad extended
+to 20px to capture off-axis corners; OCR axis-aligned box misses rotated corners).
+
+**Automated leak detector** (`scripts/assets/plate_leak_detect.py`): runs OCR at 3x on
+each finished plate, skips boxes in protected regions and boxes that are mostly inside a
+declared fill zone (row-copy fill patterns can produce false OCR detections).  Reports
+all remaining text as leaks.  Exits 0 only when every plate is clean.
+
+**Round-7 results:** 17/17 plates PASS guard, check and leak detector.  Zero OCR
+detections outside protected regions on any plate after applying OCR-derived zones.

@@ -3,7 +3,7 @@
   "size": "phone",
   "logicalWidth": 794,
   "logicalHeight": 360,
-  "measuredFrom": "reference image (diff analysis + visual re-measurement)",
+  "measuredFrom": "OCR at 3x NN upscale (rapidocr-onnxruntime 1.4.4), 6px padding per side, attempt 7",
   "zones": [
     {
       "id": "page_title",
@@ -23,26 +23,26 @@
     },
     {
       "id": "btn_prev",
-      "x": 12,
-      "y": 316,
-      "w": 112,
-      "h": 38,
+      "x": 156,
+      "y": 314,
+      "w": 63,
+      "h": 32,
       "kind": "button"
     },
     {
       "id": "btn_back",
-      "x": 670,
-      "y": 316,
-      "w": 112,
-      "h": 38,
+      "x": 577,
+      "y": 311,
+      "w": 87,
+      "h": 37,
       "kind": "button"
     },
     {
       "id": "page_dots",
-      "x": 357,
-      "y": 338,
-      "w": 80,
-      "h": 20,
+      "x": 371,
+      "y": 323,
+      "w": 50,
+      "h": 31,
       "kind": "label"
     }
   ]
