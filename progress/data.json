@@ -933,6 +933,126 @@
       "alt": "Screenshot of critic-round3-r09-phone-ref-rightbtns-native from task-20261129-28"
     },
     {
+      "file": "evidence/task-20261129-28/critic-review-round4/r02-desktop-allbuttons-plate.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round4-r02-desktop-allbuttons-plate",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round4-r02-desktop-allbuttons-plate from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round4/r02-desktop-allbuttons-ref.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round4-r02-desktop-allbuttons-ref",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round4-r02-desktop-allbuttons-ref from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round4/r02-desktop-settings-zonebox.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round4-r02-desktop-settings-zonebox",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round4-r02-desktop-settings-zonebox from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round4/r03-phone-title-plate.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round4-r03-phone-title-plate",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round4-r03-phone-title-plate from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round4/r03-phone-title-ref.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round4-r03-phone-title-ref",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round4-r03-phone-title-ref from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round4/r04-desktop-title-plate.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round4-r04-desktop-title-plate",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round4-r04-desktop-title-plate from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round4/r04-desktop-title-ref.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round4-r04-desktop-title-ref",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round4-r04-desktop-title-ref from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round4/r04-phone-title-plate.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round4-r04-phone-title-plate",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round4-r04-phone-title-plate from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round4/r04-phone-title-ref.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round4-r04-phone-title-ref",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round4-r04-phone-title-ref from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round4/r04b-desktop-title-plate.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round4-r04b-desktop-title-plate",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round4-r04b-desktop-title-plate from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round4/r04b-phone-title-plate.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round4-r04b-phone-title-plate",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round4-r04b-phone-title-plate from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round4/r10-desktop-receipt-plate.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round4-r10-desktop-receipt-plate",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round4-r10-desktop-receipt-plate from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round4/r10-desktop-receipt-ref.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round4-r10-desktop-receipt-ref",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round4-r10-desktop-receipt-ref from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round4/r11-desktop-table-plate.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round4-r11-desktop-table-plate",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round4-r11-desktop-table-plate from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round4/r11-desktop-table-ref.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round4-r11-desktop-table-ref",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round4-r11-desktop-table-ref from task-20261129-28"
+    },
+    {
       "file": "evidence/task-20261129-28/zones-overlay.png",
       "task": "task-20261129-28",
       "screen": "zones-overlay",
@@ -16264,6 +16384,10 @@
         "bytes": 37983
       },
       {
+        "name": "check-report-attempt5.json",
+        "bytes": 37983
+      },
+      {
         "name": "check-report.json",
         "bytes": 41875
       },
@@ -16392,8 +16516,80 @@
         "bytes": 15142
       },
       {
+        "name": "critic-review-round4/CRITIC-REVIEW.md",
+        "bytes": 9744
+      },
+      {
+        "name": "critic-review-round4/guard-fresh.json",
+        "bytes": 3106
+      },
+      {
+        "name": "critic-review-round4/r02-desktop-allbuttons-plate.png",
+        "bytes": 18903
+      },
+      {
+        "name": "critic-review-round4/r02-desktop-allbuttons-ref.png",
+        "bytes": 37145
+      },
+      {
+        "name": "critic-review-round4/r02-desktop-settings-zonebox.png",
+        "bytes": 16205
+      },
+      {
+        "name": "critic-review-round4/r03-phone-title-plate.png",
+        "bytes": 13637
+      },
+      {
+        "name": "critic-review-round4/r03-phone-title-ref.png",
+        "bytes": 15492
+      },
+      {
+        "name": "critic-review-round4/r04-desktop-title-plate.png",
+        "bytes": 11865
+      },
+      {
+        "name": "critic-review-round4/r04-desktop-title-ref.png",
+        "bytes": 16467
+      },
+      {
+        "name": "critic-review-round4/r04-phone-title-plate.png",
+        "bytes": 18566
+      },
+      {
+        "name": "critic-review-round4/r04-phone-title-ref.png",
+        "bytes": 26303
+      },
+      {
+        "name": "critic-review-round4/r04b-desktop-title-plate.png",
+        "bytes": 18305
+      },
+      {
+        "name": "critic-review-round4/r04b-phone-title-plate.png",
+        "bytes": 16585
+      },
+      {
+        "name": "critic-review-round4/r10-desktop-receipt-plate.png",
+        "bytes": 29603
+      },
+      {
+        "name": "critic-review-round4/r10-desktop-receipt-ref.png",
+        "bytes": 42777
+      },
+      {
+        "name": "critic-review-round4/r11-desktop-table-plate.png",
+        "bytes": 45662
+      },
+      {
+        "name": "critic-review-round4/r11-desktop-table-ref.png",
+        "bytes": 60871
+      },
+      {
         "name": "guard-report-attempt4.json",
         "bytes": 3106
+      },
+      {
+        "name": "guard-report-attempt5.json",
+        "bytes": 3105
       },
       {
         "name": "zones-overlay.png",
