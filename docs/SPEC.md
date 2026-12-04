@@ -485,3 +485,4 @@ Content from these sources was summarised and rephrased for compliance with lice
 ## Change log
 - 2026-11-29: v1.0 written from the approved requirements summary.
 - 2026-11-29: plan approved by the user; generation budget raised from $50 to $100 (all generation, audio included).
+- 2026-11-29: jump apex tuned to 44 px; throw interval defined release-to-release.

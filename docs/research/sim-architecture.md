@@ -139,6 +139,7 @@ export function createSim(seed: number, mode?: GameMode): Sim;
 
 Renderers read `sim.state` every frame and consume events returned from `step()`. They never call any method that changes rules. `SimState` is fully typed and read-only from outside the sim.
 
+- 2026-11-29 lead rulings from the spec-pin run: (1) jump tuned so the sim measures the SPEC 5.1 apex: `HERO_GRAVITY` 1302.4 -> 1368 and `HERO_JUMP_VY0` -338.3 -> -352.7 px/s give a 44.0 px apex and 62 frames (0.517 s) at 1/120 s; (2) SPEC 7.1 "time between throws" is release-to-release: after a release the rest timer is `max(0, interval - 0.25)`, so the 0.25 s wind-up (SPEC 7.3) runs inside the interval and releases are 1.2 / 0.8 / 0.45 s apart at L1 / L5 / L10.
 ---
 
 ## 7. References

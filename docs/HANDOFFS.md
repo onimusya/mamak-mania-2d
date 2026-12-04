@@ -203,3 +203,12 @@ pm run progress (scripts/progress/update.mjs, idempotent, --check); critic tools
 - Checks: npm run lint, typecheck, test (265 passed) and build all pass.
 - Findings for the lead (not changed): jump apex measures 42.6 px against SPEC 44 px (120 Hz integrator); the throw timer of 1.2 s runs before the 0.25 s wind-up, so throws are about 1.45 s apart at L1; `trayY()` and `reachableDistance()` hardcode numbers instead of reading the config. Details in the mutation file.
 - Biggest remaining gap: the two SPEC readings above (jump apex, time between throws) need a lead decision.
+---
+## 2026-11-29 · lead hotfix (no task file) · Sim readings: jump apex and release-to-release throw interval
+- Status: done
+- Agent: wf-coder sub-agent (Kiro, model: Claude Opus 4.x family; exact model id not exposed to the agent)
+- What was done: lead rulings from the spec-pin run. Jump: `HERO_GRAVITY` 1368 and `HERO_JUMP_VY0` -352.7 give a measured apex of 44.0 px and 62 frames (0.517 s) at 1/120 s. Throw interval: SPEC 7.1 is release-to-release, so after a release the rest timer is `max(0, interval - 0.25)` (`restBeforeWindup` in `src/sim/director.ts`) and the 0.25 s wind-up runs inside the interval. The step that starts the wind-up now counts as its first step, with a 1e-9 s timer tolerance, so spacing is exact in sim steps. Releases measure 1.2 / 0.8 / 0.45 s apart at L1 / L5 / L10 (feints included). Double throws share one release; feints use the same rest timer; golden roti has its own timer and is unchanged; bomb proximity and reachability code is unchanged and its tests pass. Pin tests updated; SPEC change log and `docs/research/sim-architecture.md` record the rulings.
+- Mutation proof (touched lines only): 8 of 8 killed, see `progress/evidence/task-20261129-12/mutation-pins.md`.
+- Checks: npm run lint, typecheck, test (266 passed, including the 200-seed fairness and determinism tests, unchanged), test:assets and build.
+- Sim rules changed: tasks 13 and 14 should rebase onto master.
+- Biggest remaining gap: the jump apex and the interval are pinned only in the sim; a visual check that the hero and chef animations still match the new timings (shorter wind-up gap at L10) has not been done.

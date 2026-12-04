@@ -24,6 +24,7 @@ import {
   scaledFlightTime,
   speedMultiplier,
   throwInterval,
+  restBeforeWindup,
 } from '../../src/sim/director.js';
 import { detectBomb, detectCatch, itemXAt, reachableDistance, spawnItem, trayY } from '../../src/sim/items.js';
 import * as G from '../../src/config/gameplay.js';
@@ -142,7 +143,7 @@ describe('SPEC 5.1 movement pins', () => {
     expect(w.state.hero.vx).toBeCloseTo(128, 3);
   });
 
-  it('jump apex is 44 px at the design value; the 120 Hz integrator measures 42-44.5 px', () => {
+  it('jump apex is 44 px (within 0.5 px) and airtime 0.52 s (within 0.02 s), measured at the 1/120 s step', () => {
     const w = freshWorld();
     let minY = 999;
     let frames = 1;
@@ -153,11 +154,8 @@ describe('SPEC 5.1 movement pins', () => {
       frames++;
     }
     const apex = 304 - minY;
-    expect(apex).toBeGreaterThan(42);
-    expect(apex).toBeLessThan(44.5);
-    // about 0.52 s airtime (SPEC): 62-64 frames at 120 Hz
-    expect(frames).toBeGreaterThanOrEqual(62);
-    expect(frames).toBeLessThanOrEqual(64);
+    expect(Math.abs(apex - 44)).toBeLessThanOrEqual(0.5);
+    expect(Math.abs(frames / 120 - 0.52)).toBeLessThanOrEqual(0.02);
   });
 
   it('dive: 0.25 s lunge, 0.35 s slide, 0.15 s get-up (30 + 42 + 18 frames = 0.75 s)', () => {
@@ -644,18 +642,31 @@ describe('SPEC 7.1 level table pins', () => {
     expect(interpolateLevel(10, 10, 20, 60)).toBe(60);
   });
 
-  it('director wires the table into play: after a throw the timer is 1.2 / 0.8 / 0.45 s at L1 / L5 / L10', () => {
+  it('director wires the table into play: release-to-release interval is 1.2 / 0.8 / 0.45 s at L1 / L5 / L10', () => {
     for (const [level, interval] of [[1, 1.2], [5, 0.8], [10, 0.45]] as const) {
       const w = new World(7);
       w._setScore({ lives: 99 });
       if (level > 1) w.debug.setLevel(level);
-      let guard = 0;
-      while (w.state.items.length === 0 && guard++ < 1000) w.step(STILL);
-      expect(w.state.items.length).toBeGreaterThan(0);
-      expect(w.state.director.throwTimer).toBeCloseTo(interval, 6);
+      // A release (or feint) is the frame the wind-up timer runs out.
+      const releases: number[] = [];
+      let prevWindup = w.state.director.windupTimer;
+      for (let f = 0; f < 6000 && releases.length < 8; f++) {
+        w.step(STILL);
+        if (prevWindup > 0 && w.state.director.windupTimer === 0) releases.push(f);
+        prevWindup = w.state.director.windupTimer;
+      }
+      expect(releases.length).toBeGreaterThanOrEqual(6);
+      for (let i = 1; i < releases.length; i++) {
+        const gap = (releases[i]! - releases[i - 1]!) / 120;
+        expect(Math.abs(gap - interval), 'L' + level + ' gap ' + gap).toBeLessThanOrEqual(1 / 120 + 1e-9);
+      }
     }
   });
-
+  it('the wind-up never starts before the previous release, even if the interval is shorter than the wind-up', () => {
+    expect(restBeforeWindup(1)).toBeCloseTo(0.95, 9);
+    expect(restBeforeWindup(10)).toBeCloseTo(0.2, 9);
+    expect(restBeforeWindup(10)).toBeGreaterThanOrEqual(0);
+  });
   it('director wires flight speed: item flight time x multiplier is a SPEC base time (L5 x1.25, L10 x1.6)', () => {
     const bases = [1.7, 1.5, 2.3, 1.0, 1.9, 1.7 / 1.3];
     for (const [level, mult] of [[1, 1.0], [5, 1.25], [10, 1.6]] as const) {

@@ -96,3 +96,17 @@ Result: 80 mutations, 80 killed, 0 survived.
 - Level 2 starts on frame 3601, not 3600, because 3600 additions of 1/120 give 29.99999... s. The pin allows a 20-frame window.
 - Duplicated numbers outside the config: `trayY()` in `src/sim/hero.ts` hardcodes 24 (the config `TRAY_Y_OFFSET` is not read by it), and `reachableDistance()` in `src/sim/items.ts` hardcodes 220, 0.25 and 100. Both are pinned by behaviour here and by mutations 67-70 and 80.
 - Not covered: strict versus non-strict comparison at the exact boundary value (for example `<= 15` versus `< 15` at exactly 15.0 px). The pins test 0.1 px either side of each boundary.
+
+## Follow-up 2026-11-29: jump numbers and wind-up offset (branch task/sim-readings)
+The lead ruled on the first two notes above. Jump: `HERO_GRAVITY` 1368, `HERO_JUMP_VY0` -352.7 (measured apex 44.0 px, 62 frames = 0.517 s). Throw interval: release-to-release, the wind-up runs inside it (`restBeforeWindup = max(0, interval - 0.25)`). The pins now assert both. Mutation run on the touched lines only (full suite, one run per row, file restored after each):
+| # | Mutation | Tests failed | First failing test |
+|---|---|---|---|
+| 1 | HERO_GRAVITY: 1368 -> 1400 | 1 | 5.1 movement pins jump apex is 44 px (within 0.5 px) and airtime 0.52 s (within 0.02 s) |
+| 2 | HERO_GRAVITY: 1368 -> 1302.4 (old value) | 1 | same jump pin |
+| 3 | HERO_JUMP_VY0: -352.7 -> -345 | 1 | same jump pin |
+| 4 | HERO_JUMP_VY0: -352.7 -> -360 | 1 | same jump pin |
+| 5 | wind-up offset removed (`throwInterval(level)` only) | 2 | 7.1 level table pins director wires the table into play: release-to-release interval is 1.2 / 0.8 / 0.45 s |
+| 6 | wind-up offset 0.25 -> 0.2 | 2 | same release-to-release pin |
+| 7 | wind-up offset 0.25 -> 0.3 | 2 | same release-to-release pin |
+| 8 | first wind-up step not counted (`windupTimer -= dt` removed from the start step) | 5 | Determinism 3-minute seeded input log (the pin also fails) |
+8 of 8 killed. Double throws share one release, feints use the same rest timer, so spacing is the same for both. The 200-seed fairness and determinism tests passed unchanged.

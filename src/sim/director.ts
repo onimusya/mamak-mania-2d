@@ -80,6 +80,14 @@ export function throwInterval(level: number): number {
   return interpolateLevel(level, THROW_INTERVAL_L1, THROW_INTERVAL_L5, THROW_INTERVAL_L10);
 }
 
+/**
+ * Rest (s) between a release and the start of the next wind-up. The throw
+ * interval is release-to-release (SPEC 7.1), so the 0.25 s wind-up runs inside
+ * it. Clamped at 0 so a wind-up never starts before the previous release.
+ */
+export function restBeforeWindup(level: number): number {
+  return Math.max(0, throwInterval(level) - FAIRNESS_WIND_UP_TIME);
+}
 /** Current flight speed multiplier at the given integer level. */
 export function speedMultiplier(level: number): number {
   return interpolateLevel(level, SPEED_MULT_L1, SPEED_MULT_L5, SPEED_MULT_L10);
@@ -186,6 +194,8 @@ export function createDirector(rng: () => number, elapsedS: number): DirectorSta
 // ---------------------------------------------------------------------------
 // Step
 // ---------------------------------------------------------------------------
+/** Tolerance for float drift in the throw and wind-up timers (s). */
+const TIMER_EPS = 1e-9;
 
 /**
  * Advance the director by one timestep.
@@ -211,23 +221,23 @@ export function stepDirector(
   stepGoldenRoti(dir, state, rng, nextId, events, dt);
 
   // --- Throw timer ---
-  if (dir.windupTimer > 0) {
-    dir.windupTimer -= dt;
-    if (dir.windupTimer <= 0) {
-      dir.windupTimer = 0;
-      // Execute the throw (or feint).
-      executeThrow(dir, state, nextId);
+  // The rest timer and the wind-up together make up the release-to-release
+  // interval (SPEC 7.1). TIMER_EPS absorbs float drift so the spacing is exact
+  // in whole sim steps. The step that starts the wind-up is its first step.
+  if (dir.windupTimer === 0) {
+    if (dir.throwTimer > TIMER_EPS) {
+      dir.throwTimer -= dt;
+      return;
     }
-    return;
+    // Timer expired: start wind-up.
+    startWindup(dir, state, rng, level, events);
   }
-
-  if (dir.throwTimer > 0) {
-    dir.throwTimer -= dt;
-    return;
+  dir.windupTimer -= dt;
+  if (dir.windupTimer <= TIMER_EPS) {
+    dir.windupTimer = 0;
+    // Execute the throw (or feint).
+    executeThrow(dir, state, nextId);
   }
-
-  // Timer expired: start wind-up.
-  startWindup(dir, state, rng, level, events);
 }
 
 // ---------------------------------------------------------------------------
@@ -349,7 +359,7 @@ function executeThrow(
   if (!pending || pending.isFeint) {
     // Feint: no throw. Reset timer.
     dir.pendingThrow = null;
-    dir.throwTimer = throwInterval(state.level);
+    dir.throwTimer = restBeforeWindup(state.level);
     return;
   }
 
@@ -374,7 +384,7 @@ function executeThrow(
   }
 
   dir.pendingThrow = null;
-  dir.throwTimer = throwInterval(state.level);
+  dir.throwTimer = restBeforeWindup(state.level);
 }
 
 // ---------------------------------------------------------------------------

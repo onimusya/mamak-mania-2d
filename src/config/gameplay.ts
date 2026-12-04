@@ -41,11 +41,12 @@ export const HERO_DECEL = 2200;
 export const HERO_AIR_CONTROL = 0.8;
 
 /** Jump initial vertical velocity (px/s, upward = negative).
- *  Derived: apex = 44 px, airtime ≈ 0.52 s → g = 88/0.26² ≈ 1302 px/s²
- *  vy0 = -sqrt(2 × 1302 × 44) ≈ -338.3 px/s */
-export const HERO_GRAVITY = 1302.4;        // px/s²
-export const HERO_JUMP_APEX = 44;          // px above standing (SPEC)
-export const HERO_JUMP_VY0 = -Math.sqrt(2 * HERO_GRAVITY * HERO_JUMP_APEX); // ≈ -338.3
+ *  Tuned against the real 1/120 s integrator (semi-implicit Euler) so the
+ *  measured apex is 44.0 px and the airtime 62 frames = 0.517 s (SPEC 5.1).
+ *  The analytic values (g = 1302, vy0 = -338) measure only 42.6 px at 1/120 s. */
+export const HERO_GRAVITY = 1368;          // px/s²
+export const HERO_JUMP_APEX = 44;          // px above standing (SPEC, measured in the sim)
+export const HERO_JUMP_VY0 = -352.7;       // px/s
 
 /** Dive lunge phase: 0.25 s at 400 px/s, then slide 0.35 s, then get-up 0.15 s. */
 export const DIVE_LUNGE_TIME = 0.25;       // s
