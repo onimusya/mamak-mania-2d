@@ -68,7 +68,9 @@ async function main() {
     try {
       const json = await response.json();
       errMsg = json?.error?.message || errMsg;
-    } catch {}
+    } catch {
+      // response body wasn't JSON; keep the HTTP status as errMsg
+    }
     console.error(JSON.stringify({ ok: false, error: errMsg }));
     process.exit(1);
   }
