@@ -9625,7 +9625,7 @@
     {
       "kind": "unit",
       "label": "Vitest (unit-tests.txt)",
-      "result": "Tests: 198 passed, 0 failed. Files: 9 passed, 0 failed. Duration 11.11s",
+      "result": "Tests: 198 passed, 0 failed. Files: 9 passed, 0 failed. Duration 10.51s",
       "task": "task-20261129-12",
       "file": "evidence/task-20261129-12/unit-tests.txt",
       "source": "evidence"
@@ -15981,11 +15981,11 @@
     "task-20261129-12": [
       {
         "name": "coverage-report.txt",
-        "bytes": 1338
+        "bytes": 1473
       },
       {
         "name": "unit-tests.txt",
-        "bytes": 225
+        "bytes": 21639
       }
     ]
   }

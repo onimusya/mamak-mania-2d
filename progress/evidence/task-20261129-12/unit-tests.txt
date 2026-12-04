@@ -1,9 +1,211 @@
 ﻿
+> mamak-mania-2d@0.1.0 test
+> vitest run --reporter=verbose
+
+
  RUN  v5.1.2 C:/Projects/Web/mamak-mania-2d/.worktrees/task-20261129-12
 
+ Γ£ô tests/unit/sim-fairness.test.ts > 7.4 Fairness constraints (200 seeds) > 7.4.1 every food item is reachable at its level (200 seeds) 131ms
+ Γ£ô tests/unit/params.test.ts > parseDebugParams > is off by default 3ms
+ Γ£ô tests/unit/params.test.ts > parseDebugParams > turns on with ?debug=1 or an E2E build 1ms
+ Γ£ô tests/unit/params.test.ts > parseDebugParams > honours ?seed= only when debug is on 1ms
+ Γ£ô tests/unit/params.test.ts > parseDebugParams > rejects malformed seeds 2ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > has every piece DESIGN section 9 asks for 4ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > icon_arrows.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > icon_check.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > icon_chef.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > icon_close.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > icon_combo_flame.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > icon_crown.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > icon_dive.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > icon_heart.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > icon_home.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > icon_jump.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > icon_lock.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > icon_meter.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > icon_music.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > icon_page_dot.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > icon_pause.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > icon_play.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > icon_retry.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > icon_settings.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > icon_sfx.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > icon_star.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > icon_trophy.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > icon_voice.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > logo_large.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > logo_small.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > logo_wordmark.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > ui_button_danger.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > ui_button_primary.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > ui_button_secondary.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > ui_callout_aiyo.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > ui_callout_alamak.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > ui_callout_chef_amuk.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > ui_callout_fuyoh.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > ui_callout_level_up.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > ui_callout_mantap.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > ui_callout_new_best.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > ui_callout_pedas.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > ui_callout_puas_hati.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > ui_callout_shiok.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > ui_callout_terbaik.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > ui_cursor_hand.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > ui_cursor_hand_2x.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > ui_panel_marble.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > ui_panel_receipt.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > ui_panel_songket.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > ui_panel_steel.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > ui_panel_steel_dark.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > ui_radio.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > ui_slider_knob.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > ui_slider_track.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > ui_tile_marble.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > ui_toggle.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > ui_touch_dive.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > ui_touch_jump.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > ui_touch_left.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > ui_touch_pause.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > ui_touch_right.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > ui_trim_dashes.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > ui_trim_receipt_bottom.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > ui_trim_receipt_top.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > ui_trim_songket.png matches its JSON 1ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > UI kit sheets (assets/ui) > keeps the button states in the order the engine expects 6ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > bitmap fonts (assets/fonts) > has a display and a body font, each with an OFL licence file and sizes 8, 12, 16, 24 3ms
+ Γ£ô tests/unit/ui-kit-assets.test.ts > bitmap fonts (assets/fonts) > writes complete BMFont XML with fixed-width digits that points at an existing atlas 24ms
+ Γ£ô tests/unit/score-ab.test.ts > score-ab.mjs > scores the fixture: 2 of 3 judges preferring ours passes, anything less fails 161ms
+ Γ£ô tests/unit/sim-determinism.test.ts > Determinism (SPEC ┬º7.4.4, ┬º15.3) > 3-minute seeded input log replays to identical event log and final state 28ms
+ Γ£ô tests/unit/sim-determinism.test.ts > Determinism (SPEC ┬º7.4.4, ┬º15.3) > two independent World instances with same seed produce identical outputs 5ms
+ Γ£ô tests/unit/sim-determinism.test.ts > Determinism (SPEC ┬º7.4.4, ┬º15.3) > different seeds produce different item sequences 9ms
+ Γ£ô tests/unit/sim.test.ts > 5.1 Movement > 5.1 max run speed is 220 px/s 6ms
+ Γ£ô tests/unit/sim.test.ts > 5.1 Movement > 5.1 acceleration from rest reaches halfway-speed before max 1ms
+ Γ£ô tests/unit/sim.test.ts > 5.1 Movement > 5.1 deceleration stops the hero 1ms
+ Γ£ô tests/unit/sim.test.ts > 5.1 Movement > 5.1 air control is 80% of ground acceleration 1ms
+ Γ£ô tests/unit/sim.test.ts > 5.1 Movement > 5.1 jump apex is approximately 44 px above floor 1ms
+ Γ£ô tests/unit/sim.test.ts > 5.1 Movement > 5.1 jump airtime is approximately 0.52 s 1ms
+ Γ£ô tests/unit/sim.test.ts > 5.1 Movement > 5.1 dive lunge lasts 0.25 s at 400 px/s 1ms
+ Γ£ô tests/unit/sim.test.ts > 5.1 Movement > 5.1 dive cooldown prevents immediate second dive 1ms
+ Γ£ô tests/unit/sim.test.ts > 5.1 Movement > 5.1 dive cooldown expires after 1 s 1ms
+ Γ£ô tests/unit/sim.test.ts > 5.1 Movement > 5.1 no actions allowed during the 0.75 s dive sequence 3ms
+ Γ£ô tests/unit/sim.test.ts > 6.1 Catching > 6.1 item caught when centre is exactly on tray surface (0 px offset) 1ms
+ Γ£ô tests/unit/sim.test.ts > 6.1 Catching > 6.1 item caught when centre is at ┬▒4 px vertical tolerance 0ms
+ Γ£ô tests/unit/sim.test.ts > 6.1 Catching > 6.1 item NOT caught when centre is 5 px below tray 0ms
+ Γ£ô tests/unit/sim.test.ts > 6.1 Catching > 6.1 catch on tray right edge (15 px offset) succeeds 0ms
+ Γ£ô tests/unit/sim.test.ts > 6.1 Catching > 6.1 miss when item centre is 16 px outside tray 0ms
+ Γ£ô tests/unit/sim.test.ts > 6.1 Catching > 6.1 item NOT caught when vy <= 0 (rising) 0ms
+ Γ£ô tests/unit/sim.test.ts > 6.1 Catching > 6.1 bomb cannot be caught as food 0ms
+ Γ£ô tests/unit/sim.test.ts > 6.1 Catching > 6.1 perfect catch: centre within ┬▒5 px of tray centre 0ms
+ Γ£ô tests/unit/sim.test.ts > 6.1 Catching > 6.1 NOT perfect: centre 6 px from tray centre 0ms
+ Γ£ô tests/unit/sim.test.ts > 6.1 Catching > 6.1 tray catches during jump (tray moves with hero) 0ms
+ Γ£ô tests/unit/sim.test.ts > 6.2 Scoring and combo > 6.2 catches 1-4 use x1 multiplier 0ms
+ Γ£ô tests/unit/sim.test.ts > 6.2 Scoring and combo > 6.2 combo x2 from the 5th catch 0ms
+ Γ£ô tests/unit/sim.test.ts > 6.2 Scoring and combo > 6.2 combo x3 from the 10th catch 0ms
+ Γ£ô tests/unit/sim.test.ts > 6.2 Scoring and combo > 6.2 catch that reaches threshold ALREADY gets new multiplier 1ms
+ Γ£ô tests/unit/sim.test.ts > 6.2 Scoring and combo > 6.2 combo resets on drop 1ms
+ Γ£ô tests/unit/sim.test.ts > 6.2 Scoring and combo > 6.2 combo resets on bomb hit 0ms
+ Γ£ô tests/unit/sim.test.ts > 6.2 Scoring and combo > 6.2 score = (food_pts + perfect_bonus) ├ù combo_multiplier 0ms
+ Γ£ô tests/unit/sim.test.ts > 6.2 Scoring and combo > 6.2 no combo tier event when tier stays at 1 0ms
+ Γ£ô tests/unit/sim.test.ts > 6.2 Scoring and combo > 6.2 combo_tier event emitted when streak reaches 5 0ms
+ Γ£ô tests/unit/sim.test.ts > 6.3 Lives and Boss Marah meter > 6.3 starts with 3 lives 0ms
+ Γ£ô tests/unit/sim.test.ts > 6.3 Lives and Boss Marah meter > 6.3 extra life at exactly 2500 points 0ms
+ Γ£ô tests/unit/sim.test.ts > 6.3 Lives and Boss Marah meter > 6.3 extra life milestone repeats (5000, 7500, ...) 0ms
+ Γ£ô tests/unit/sim.test.ts > 6.3 Lives and Boss Marah meter > 6.3 at max lives (5) milestone gives +250 points 0ms
+ Γ£ô tests/unit/sim.test.ts > 6.3 Lives and Boss Marah meter > 6.3 maximum lives is 5 0ms
+ Γ£ô tests/unit/sim.test.ts > 6.3 Lives and Boss Marah meter > 6.3 drop fills one Marah segment 1ms
+ Γ£ô tests/unit/sim.test.ts > 6.3 Lives and Boss Marah meter > 6.3 marah meter full (3 segments) loses 1 life and resets 1ms
+ Γ£ô tests/unit/sim.test.ts > 6.3 Lives and Boss Marah meter > 6.3 bomb does NOT fill Marah meter 1ms
+ Γ£ô tests/unit/sim.test.ts > 6.3 Lives and Boss Marah meter > 6.3 bomb touch costs 1 life 0ms
+ Γ£ô tests/unit/sim.test.ts > 6.3 Lives and Boss Marah meter > 6.3 bomb blast at exactly 26 px costs 1 life 0ms
+ Γ£ô tests/unit/sim.test.ts > 6.3 Lives and Boss Marah meter > 6.3 bomb blast at 27 px does NOT cost a life 0ms
+ Γ£ô tests/unit/sim.test.ts > 6.3 Lives and Boss Marah meter > 6.3 invulnerability lasts 1.5 s after life lost 1ms
+ Γ£ô tests/unit/sim.test.ts > 6.3 Lives and Boss Marah meter > 6.3 invulnerable hero cannot lose life to bomb blast 0ms
+ Γ£ô tests/unit/sim.test.ts > 6.3 Lives and Boss Marah meter > 6.3 drops still fill Marah meter during invulnerability 1ms
+ Γ£ô tests/unit/sim.test.ts > 6.3 Lives and Boss Marah meter > 6.3 game over at 0 lives 1ms
+ Γ£ô tests/unit/sim.test.ts > 6.4 Item scores > 6.4 roti_canai gives +10 points 0ms
+ Γ£ô tests/unit/sim.test.ts > 6.4 Item scores > 6.4 roti_telur gives +20 points 0ms
+ Γ£ô tests/unit/sim.test.ts > 6.4 Item scores > 6.4 nasi_lemak gives +30 points 0ms
+ Γ£ô tests/unit/sim.test.ts > 6.4 Item scores > 6.4 satay gives +40 points 0ms
+ Γ£ô tests/unit/sim.test.ts > 6.4 Item scores > 6.4 teh_tarik gives +50 points 0ms
+ Γ£ô tests/unit/sim.test.ts > 6.4 Item scores > 6.4 golden_roti gives +100 points 0ms
+ Γ£ô tests/unit/sim.test.ts > 6.4 Item scores > 6.4 bomb gives 0 points 0ms
+ Γ£ô tests/unit/sim.test.ts > 6.4 Item scores > 6.4 perfect catch adds +10 bonus 0ms
+ Γ£ô tests/unit/sim.test.ts > 6.4 Item scores > 6.4 Teh Tarik uses wavy path 0ms
+ Γ£ô tests/unit/sim.test.ts > 6.4 Item scores > 6.4 Nasi Lemak has longer flight time than Roti Canai (high lob) 0ms
+ Γ£ô tests/unit/sim.test.ts > 6.4 Item scores > 6.4 Satay has shorter flight time than Roti Canai (line drive) 0ms
+ Γ£ô tests/unit/sim.test.ts > 7.1 Levels > 7.1 level 1 at t=0 0ms
+ Γ£ô tests/unit/sim.test.ts > 7.1 Levels > 7.1 level 2 at t=30 s 0ms
+ Γ£ô tests/unit/sim.test.ts > 7.1 Levels > 7.1 level 10 at t=270 s 0ms
+ Γ£ô tests/unit/sim.test.ts > 7.1 Levels > 7.1 level stays at 10 after t=270 s 0ms
+ Γ£ô tests/unit/sim.test.ts > 7.1 Levels > 7.1 throw interval decreases with level 0ms
+ Γ£ô tests/unit/sim.test.ts > 7.1 Levels > 7.1 speed multiplier interpolates correctly between L1 and L10 0ms
+ Γ£ô tests/unit/sim.test.ts > 7.1 Levels > 7.1 airborne cap 4 at L1-L3 0ms
+ Γ£ô tests/unit/sim.test.ts > 7.1 Levels > 7.1 airborne cap 6 at L4-L7 0ms
+ Γ£ô tests/unit/sim.test.ts > 7.1 Levels > 7.1 airborne cap 8 at L8-L10 0ms
+ Γ£ô tests/unit/sim.test.ts > 7.1 Levels > 7.1 bomb share grows by 1% per 30 s after L10 0ms
+ Γ£ô tests/unit/sim.test.ts > 7.1 Levels > 7.1 double throws start at L4 with 15% 0ms
+ Γ£ô tests/unit/sim.test.ts > 7.1 Levels > 7.1 feints start at L6 with 10% 0ms
+ Γ£ô tests/unit/sim.test.ts > 7.1 Levels > 7.1 level_up event emitted when level increments 0ms
+ Γ£ô tests/unit/sim.test.ts > 7.2 Item weights > 7.2 Roti Canai weight is highest at L1 (45) 0ms
+ Γ£ô tests/unit/sim.test.ts > 7.2 Item weights > 7.2 weights interpolate smoothly between keyframes 0ms
+ Γ£ô tests/unit/sim.test.ts > 7.3 Chef movement > 7.3 chef stays within x 64-576 4ms
+ Γ£ô tests/unit/sim.test.ts > 7.3 Chef movement > 7.3 chef speed increases with level 0ms
+ Γ£ô tests/unit/sim.test.ts > 7.4 Fairness constraints > 7.4.1 reachableDistance: Roti Canai at L1 (1.7 s flight) 0ms
+ Γ£ô tests/unit/sim.test.ts > 7.4 Fairness constraints > 7.4.1 reachableDistance: Satay at L10 (0.625 s flight) 0ms
+ Γ£ô tests/unit/sim.test.ts > 7.4 Fairness constraints > 7.4.2 bomb proximity constants match SPEC 0ms
+ Γ£ô tests/unit/sim.test.ts > 7.4 Fairness constraints > 7.4.3 airborne cap is never exceeded in a 60 s run 80ms
+ Γ£ô tests/unit/sim-coverage.test.ts > index.ts public API > createSim returns a Sim interface 5ms
+ Γ£ô tests/unit/sim-coverage.test.ts > index.ts public API > createTestSim returns a World with test helpers 1ms
+ Γ£ô tests/unit/sim-coverage.test.ts > index.ts public API > replay() produces same events as original run 5ms
+ Γ£ô tests/unit/sim-coverage.test.ts > index.ts public API > ItemType const object has correct string values 1ms
+ Γ£ô tests/unit/sim-coverage.test.ts > rng.ts coverage > randInt produces integers in [min, max] 6ms
+ Γ£ô tests/unit/sim-coverage.test.ts > rng.ts coverage > randFloat produces floats in [min, max) 2ms
+ Γ£ô tests/unit/sim-coverage.test.ts > items.ts analytical helpers > itemYAt: item at t=0 is at startY 0ms
+ Γ£ô tests/unit/sim-coverage.test.ts > items.ts analytical helpers > itemYAt: item at t=flightTime is at targetY 0ms
+ Γ£ô tests/unit/sim-coverage.test.ts > items.ts analytical helpers > itemXAt: wavy path returns x with sinusoidal component 0ms
+ Γ£ô tests/unit/sim-coverage.test.ts > items.ts analytical helpers > itemXAt: standard path at t=flightTime reaches targetX 0ms
+ Γ£ô tests/unit/sim-coverage.test.ts > world.ts debug methods > debug.setLevel changes level and elapsedS 0ms
+ Γ£ô tests/unit/sim-coverage.test.ts > world.ts debug methods > debug.spawnItem adds an item at the given targetX 0ms
+ Γ£ô tests/unit/sim-coverage.test.ts > world.ts debug methods > debug.spawnItem teh_tarik uses wavy path 0ms
+ Γ£ô tests/unit/sim-coverage.test.ts > world.ts golden roti paths > golden roti catch clears goldenRotiAirborne flag 0ms
+ Γ£ô tests/unit/sim-coverage.test.ts > world.ts golden roti paths > golden roti drop clears goldenRotiAirborne and fills marah meter 0ms
+ Γ£ô tests/unit/sim-coverage.test.ts > world.ts blast invulnerability path > invulnerable hero survives bomb blast at hero position 0ms
+ Γ£ô tests/unit/sim-coverage.test.ts > director.ts feint execution > running at level 6 for 2 minutes triggers at least one feint or no crash 5ms
+ Γ£ô tests/unit/sim-coverage.test.ts > director.ts feint execution > getComboTier boundary: streak 0 returns 1 0ms
+ Γ£ô tests/unit/sim-coverage.test.ts > SIM_DT constant > SIM_DT is 1/120 0ms
+ Γ£ô tests/unit/display.test.ts > logicalSizeFor > uses 640x360 at 16:9 2ms
+ Γ£ô tests/unit/display.test.ts > logicalSizeFor > extends the width on wide phone screens 0ms
+ Γ£ô tests/unit/display.test.ts > logicalSizeFor > clamps to 640 for narrow screens and 864 for ultra-wide screens 0ms
+ Γ£ô tests/unit/display.test.ts > logicalSizeFor > falls back to 640x360 for unusable viewports 0ms
+ Γ£ô tests/unit/sim.test.ts > 7.4 Fairness constraints > 7.4.4 same seed + same input ΓåÆ same result (determinism) 2ms
+ Γ£ô tests/unit/sim.test.ts > Item path physics > Standard arc: item reaches floor at targetX after flightTime 0ms
+ Γ£ô tests/unit/sim.test.ts > Item path physics > Wavy path: item lands near targetX (sinusoidal offset integrates to 0) 0ms
+ Γ£ô tests/unit/sim.test.ts > Item path physics > Nasi Lemak (high lob): apex is near top of screen (y < 100) 0ms
+ Γ£ô tests/unit/sim.test.ts > Bomb detection > Bomb touch when item overlaps tray zone 0ms
+ Γ£ô tests/unit/sim.test.ts > Bomb detection > Bomb blast at exactly 26 px 0ms
+ Γ£ô tests/unit/sim.test.ts > Bomb detection > Bomb blast at 27 px misses 0ms
+ Γ£ô tests/unit/sim.test.ts > Bomb detection > Bomb touch half-width is 15 px 0ms
+ Γ£ô tests/unit/sim.test.ts > Bomb detection > Item half-size is 12 px (item is 24├ù24) 0ms
+ Γ£ô tests/unit/sim.test.ts > RNG > mulberry32 is deterministic for the same seed 1ms
+ Γ£ô tests/unit/sim.test.ts > RNG > mulberry32 produces values in [0, 1) 15ms
+ Γ£ô tests/unit/sim.test.ts > RNG > mulberry32 different seeds produce different sequences 0ms
+ Γ£ô tests/unit/sim.test.ts > RNG > weightedPick respects relative weights 1ms
+ Γ£ô tests/unit/sim.test.ts > Bot interface > NaiveBot.decide returns a valid SimInput 0ms
+ Γ£ô tests/unit/sim.test.ts > Bot interface > NaiveBot moves toward nearest item 0ms
+ Γ£ô tests/unit/sim.test.ts > Bot interface > StillBot always returns no input 0ms
+ Γ£ô tests/unit/sim.test.ts > Bot interface > NaiveBot can run a sim for 60 s without throwing 12ms
+ Γ£ô tests/unit/sim.test.ts > Phase 2/3 hooks > phase2 director fields exist on director state 0ms
+ Γ£ô tests/unit/sim.test.ts > Phase 2/3 hooks > pasar_malam_unlock event emitted when score reaches 2000 (phase 3 hook) 0ms
+ Γ£ô tests/unit/score-ab.test.ts > score-ab.mjs > rejects an answers file that does not have exactly 3 judges 110ms
+ Γ£ô tests/unit/sim-fairness.test.ts > 7.4 Fairness constraints (200 seeds) > 7.4.2 no bomb lands within 32 px of food within ┬▒0.35 s (200 seeds) 195ms
+ Γ£ô tests/unit/sim-fairness.test.ts > 7.4 Fairness constraints (200 seeds) > 7.4.3 airborne cap never exceeded (200 seeds) 49ms
+ Γ£ô tests/unit/sim-fairness.test.ts > 7.4 Fairness constraints (200 seeds) > 7.4.4 determinism holds over 200 seeds (100 steps each) 114ms
+ Γ£ô tests/unit/sim-fairness.test.ts > 7.4 Fairness constraints (200 seeds) > items land on the floor line y=304 (all 200 seeds) 20ms
+ Γ£ô tests/unit/sim-fairness.test.ts > 7.4 Fairness constraints (200 seeds) > every item has a valid flight time > 0 20ms
+ Γ£ô tests/unit/asset-pipeline.test.ts > asset pipeline (scripts/assets, 9 checks, process, preview) > passes the Python unit tests in tests/assets 9664ms
 
  Test Files  9 passed (9)
       Tests  198 passed (198)
-   Start at  10:51:57
-   Duration  11.11s (tests 92%, import 7%, worker 1%, transform 1%)
+   Start at  11:05:11
+   Duration  10.51s (tests 92%, import 7%, transform 1%, worker 1%)
 

@@ -286,7 +286,7 @@ function stepGoldenRoti(
 
   // Spawn golden roti.
   const ft = scaledFlightTime('golden_roti', state.level);
-  const targetX = pickTarget(rng, state.hero, ft, false, state.items, state.level);
+  const targetX = pickTarget(rng, state.hero, ft, false, state.items, state.level, state.elapsedS);
   const id = nextId.value++;
   const item = spawnItem({
     id,
@@ -318,7 +318,7 @@ function startWindup(
     const isDouble = !isBomb && randBool(rng, doubleThrowChance(level));
     const type1: ItemType = isBomb ? 'bomb' : pickFoodType(rng, level);
     const ft1 = scaledFlightTime(type1, level);
-    const target1 = pickTarget(rng, state.hero, ft1, isBomb, state.items, level);
+    const target1 = pickTarget(rng, state.hero, ft1, isBomb, state.items, level, state.elapsedS);
 
     const throwItems: PendingThrow['items'] = [
       { type: type1, targetX: target1, flightTime: ft1 },
@@ -327,7 +327,7 @@ function startWindup(
     if (isDouble) {
       const type2 = pickFoodType(rng, level);
       const ft2   = scaledFlightTime(type2, level);
-      const target2 = pickTarget(rng, state.hero, ft2, false, state.items, level);
+      const target2 = pickTarget(rng, state.hero, ft2, false, state.items, level, state.elapsedS);
       throwItems.push({ type: type2, targetX: target2, flightTime: ft2 });
     }
 
@@ -388,6 +388,7 @@ function pickTarget(
   isBomb: boolean,
   existingItems: ItemState[],
   level: number,
+  elapsedS: number,
 ): number {
   const reach = reachableDistance(flightTime);
   const isStretch = level >= 5 && randBool(rng, STRETCH_THROW_PROB);
@@ -416,7 +417,8 @@ function pickTarget(
 
     // 7.4.2: bomb cannot land within 32 px / ±0.35 s of food.
     if (isBomb) {
-      const landingTime = flightTime;  // approximate: bomb lands after flightTime
+      // Absolute landing time: current sim time + wind-up delay + flight time.
+      const landingTime = elapsedS + FAIRNESS_WIND_UP_TIME + flightTime;
       let tooClose = false;
       for (const other of existingItems) {
         if (other.caught || other.landed || other.type === 'bomb') continue;

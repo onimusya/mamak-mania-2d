@@ -87,7 +87,8 @@ describe('7.4 Fairness constraints (200 seeds)', () => {
     const violations: string[] = [];
 
     for (let seed = 0; seed < 200; seed++) {
-      const { items } = collectSpawnedItems(seed, 600);
+      // Use 7200 frames (60 s) to reach L3 and generate enough bombs to exercise the constraint.
+      const { items } = collectSpawnedItems(seed, 7200);
 
       const bombs = items.filter(i => i.type === 'bomb');
       const foods = items.filter(i => i.type !== 'bomb' && i.type !== 'golden_roti');
