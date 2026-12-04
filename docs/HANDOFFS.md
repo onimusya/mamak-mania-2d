@@ -193,3 +193,13 @@ pm run progress (scripts/progress/update.mjs, idempotent, --check); critic tools
 - Commits: 42d556c..4c73994 (rounds 1-15, builder fixes and critic verdicts); this entry's commit moves the task to done with the lead ruling and final review recorded.
 - Biggest remaining gap: on the fully-raised-arm frames the lead ruling exempts, the raised arm still reads as one continuous skin tone from shoulder to hand; a future polish pass could add a cream cuff at the biceps to match Ali's raised-tray-arm pose.
 - Next: integrate the sheets into a running scene; revisit the raised-arm sleeve cuff only as a cosmetic polish item, not a blocker.
+
+---
+## 2026-12-04 · lead hotfix (no task file) · Spec pins for the rules core (follow-up to task-20261129-12)
+- Status: done
+- Agent: wf-coder sub-agent (Kiro, model: Claude Opus 4.x family; exact model id not exposed to the agent)
+- What was done: added `tests/unit/sim-spec-pins.test.ts` (67 tests). It asserts the literal SPEC 5.1, 6.1-6.4, 7.1-7.4 numbers against the real sim with hardcoded values and does not import tunables. Behaviour pins: tray edge at 14.9 and 15.1 px, catch tolerance 3.9 and 4.1 px, perfect zone 4.9 and 5.1 px, combo at the 4th/5th and 9th/10th catch, blast hit at 25.9 px and miss at 26.1 px, invulnerability window, meter of 3 drops, extra life at 2,500 and +250 at 5 lives, dive phase frame counts, dive cooldown, level table, caps. No tunable or rule was changed.
+- Mutation proof: 80 single-value mutations (config and sim) run in a temp copy of the repo; 80 killed, 0 survived. Table: `progress/evidence/task-20261129-12/mutation-pins.md`.
+- Checks: npm run lint, typecheck, test (265 passed) and build all pass.
+- Findings for the lead (not changed): jump apex measures 42.6 px against SPEC 44 px (120 Hz integrator); the throw timer of 1.2 s runs before the 0.25 s wind-up, so throws are about 1.45 s apart at L1; `trayY()` and `reachableDistance()` hardcode numbers instead of reading the config. Details in the mutation file.
+- Biggest remaining gap: the two SPEC readings above (jump apex, time between throws) need a lead decision.
