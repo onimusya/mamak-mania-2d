@@ -1,0 +1,143 @@
+{
+  "passed": 17,
+  "failed": 0,
+  "total": 17,
+  "plates": [
+    {
+      "plate": "plate_R01.desktop",
+      "ok": true,
+      "changed_pixels": 0,
+      "total_outside_pixels": 213992,
+      "changed_pct": 0.0,
+      "zone_count": 2
+    },
+    {
+      "plate": "plate_R01.phone",
+      "ok": true,
+      "changed_pixels": 0,
+      "total_outside_pixels": 264880,
+      "changed_pct": 0.0,
+      "zone_count": 2
+    },
+    {
+      "plate": "plate_R02.desktop",
+      "ok": true,
+      "changed_pixels": 0,
+      "total_outside_pixels": 162607,
+      "changed_pct": 0.0,
+      "zone_count": 6
+    },
+    {
+      "plate": "plate_R02.phone",
+      "ok": true,
+      "changed_pixels": 0,
+      "total_outside_pixels": 215730,
+      "changed_pct": 0.0,
+      "zone_count": 6
+    },
+    {
+      "plate": "plate_R03.desktop",
+      "ok": true,
+      "changed_pixels": 0,
+      "total_outside_pixels": 71072,
+      "changed_pct": 0.0,
+      "zone_count": 4
+    },
+    {
+      "plate": "plate_R03.phone",
+      "ok": true,
+      "changed_pixels": 0,
+      "total_outside_pixels": 106618,
+      "changed_pct": 0.0,
+      "zone_count": 4
+    },
+    {
+      "plate": "plate_R04.desktop",
+      "ok": true,
+      "changed_pixels": 0,
+      "total_outside_pixels": 64146,
+      "changed_pct": 0.0,
+      "zone_count": 5
+    },
+    {
+      "plate": "plate_R04.phone",
+      "ok": true,
+      "changed_pixels": 0,
+      "total_outside_pixels": 80116,
+      "changed_pct": 0.0,
+      "zone_count": 5
+    },
+    {
+      "plate": "plate_R04b.desktop",
+      "ok": true,
+      "changed_pixels": 0,
+      "total_outside_pixels": 72784,
+      "changed_pct": 0.0,
+      "zone_count": 5
+    },
+    {
+      "plate": "plate_R04b.phone",
+      "ok": true,
+      "changed_pixels": 0,
+      "total_outside_pixels": 75860,
+      "changed_pct": 0.0,
+      "zone_count": 5
+    },
+    {
+      "plate": "plate_R10.desktop",
+      "ok": true,
+      "changed_pixels": 0,
+      "total_outside_pixels": 192590,
+      "changed_pct": 0.0,
+      "zone_count": 5
+    },
+    {
+      "plate": "plate_R10.phone",
+      "ok": true,
+      "changed_pixels": 0,
+      "total_outside_pixels": 233729,
+      "changed_pct": 0.0,
+      "zone_count": 5
+    },
+    {
+      "plate": "plate_R11.desktop",
+      "ok": true,
+      "changed_pixels": 0,
+      "total_outside_pixels": 137087,
+      "changed_pct": 0.0,
+      "zone_count": 6
+    },
+    {
+      "plate": "plate_R11.phone",
+      "ok": true,
+      "changed_pixels": 0,
+      "total_outside_pixels": 112584,
+      "changed_pct": 0.0,
+      "zone_count": 6
+    },
+    {
+      "plate": "plate_R12.desktop",
+      "ok": true,
+      "changed_pixels": 0,
+      "total_outside_pixels": 50896,
+      "changed_pct": 0.0,
+      "zone_count": 10
+    },
+    {
+      "plate": "plate_R12.phone",
+      "ok": true,
+      "changed_pixels": 0,
+      "total_outside_pixels": 26136,
+      "changed_pct": 0.0,
+      "zone_count": 10
+    },
+    {
+      "plate": "plate_R13.portrait",
+      "ok": true,
+      "changed_pixels": 0,
+      "total_outside_pixels": 3304,
+      "changed_pct": 0.0,
+      "zone_count": 3
+    }
+  ]
+}

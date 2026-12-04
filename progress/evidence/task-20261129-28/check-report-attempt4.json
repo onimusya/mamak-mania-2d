@@ -1,0 +1,1451 @@
+{
+  "sheets": [
+    {
+      "file": "C:\\Projects\\Web\\mamak-mania-2d\\.worktrees\\task-20261129-28\\assets\\backgrounds\\plates\\plate_R01.desktop.png",
+      "kind": "reference",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 79,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              640,
+              360
+            ],
+            "logical": [
+              640,
+              360
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "file": "C:\\Projects\\Web\\mamak-mania-2d\\.worktrees\\task-20261129-28\\assets\\backgrounds\\plates\\plate_R01.phone.png",
+      "kind": "reference",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 73,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              794,
+              360
+            ],
+            "logical": [
+              794,
+              360
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "file": "C:\\Projects\\Web\\mamak-mania-2d\\.worktrees\\task-20261129-28\\assets\\backgrounds\\plates\\plate_R02.desktop.png",
+      "kind": "reference",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 81,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              640,
+              360
+            ],
+            "logical": [
+              640,
+              360
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "file": "C:\\Projects\\Web\\mamak-mania-2d\\.worktrees\\task-20261129-28\\assets\\backgrounds\\plates\\plate_R02.phone.png",
+      "kind": "reference",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 84,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              794,
+              360
+            ],
+            "logical": [
+              794,
+              360
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "file": "C:\\Projects\\Web\\mamak-mania-2d\\.worktrees\\task-20261129-28\\assets\\backgrounds\\plates\\plate_R03.desktop.png",
+      "kind": "reference",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 66,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              640,
+              360
+            ],
+            "logical": [
+              640,
+              360
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "file": "C:\\Projects\\Web\\mamak-mania-2d\\.worktrees\\task-20261129-28\\assets\\backgrounds\\plates\\plate_R03.phone.png",
+      "kind": "reference",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 64,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              794,
+              360
+            ],
+            "logical": [
+              794,
+              360
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "file": "C:\\Projects\\Web\\mamak-mania-2d\\.worktrees\\task-20261129-28\\assets\\backgrounds\\plates\\plate_R04.desktop.png",
+      "kind": "reference",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 75,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              640,
+              360
+            ],
+            "logical": [
+              640,
+              360
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "file": "C:\\Projects\\Web\\mamak-mania-2d\\.worktrees\\task-20261129-28\\assets\\backgrounds\\plates\\plate_R04.phone.png",
+      "kind": "reference",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 72,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              794,
+              360
+            ],
+            "logical": [
+              794,
+              360
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "file": "C:\\Projects\\Web\\mamak-mania-2d\\.worktrees\\task-20261129-28\\assets\\backgrounds\\plates\\plate_R04b.desktop.png",
+      "kind": "reference",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 71,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              640,
+              360
+            ],
+            "logical": [
+              640,
+              360
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "file": "C:\\Projects\\Web\\mamak-mania-2d\\.worktrees\\task-20261129-28\\assets\\backgrounds\\plates\\plate_R04b.phone.png",
+      "kind": "reference",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 73,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              794,
+              360
+            ],
+            "logical": [
+              794,
+              360
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "file": "C:\\Projects\\Web\\mamak-mania-2d\\.worktrees\\task-20261129-28\\assets\\backgrounds\\plates\\plate_R10.desktop.png",
+      "kind": "reference",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 74,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              640,
+              360
+            ],
+            "logical": [
+              640,
+              360
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "file": "C:\\Projects\\Web\\mamak-mania-2d\\.worktrees\\task-20261129-28\\assets\\backgrounds\\plates\\plate_R10.phone.png",
+      "kind": "reference",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 79,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              794,
+              360
+            ],
+            "logical": [
+              794,
+              360
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "file": "C:\\Projects\\Web\\mamak-mania-2d\\.worktrees\\task-20261129-28\\assets\\backgrounds\\plates\\plate_R11.desktop.png",
+      "kind": "reference",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 69,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              640,
+              360
+            ],
+            "logical": [
+              640,
+              360
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "file": "C:\\Projects\\Web\\mamak-mania-2d\\.worktrees\\task-20261129-28\\assets\\backgrounds\\plates\\plate_R11.phone.png",
+      "kind": "reference",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 72,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              794,
+              360
+            ],
+            "logical": [
+              794,
+              360
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "file": "C:\\Projects\\Web\\mamak-mania-2d\\.worktrees\\task-20261129-28\\assets\\backgrounds\\plates\\plate_R12.desktop.png",
+      "kind": "reference",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 65,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              640,
+              360
+            ],
+            "logical": [
+              640,
+              360
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "file": "C:\\Projects\\Web\\mamak-mania-2d\\.worktrees\\task-20261129-28\\assets\\backgrounds\\plates\\plate_R12.phone.png",
+      "kind": "reference",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 49,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              794,
+              360
+            ],
+            "logical": [
+              794,
+              360
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "file": "C:\\Projects\\Web\\mamak-mania-2d\\.worktrees\\task-20261129-28\\assets\\backgrounds\\plates\\plate_R13.portrait.png",
+      "kind": "reference",
+      "ok": true,
+      "error": null,
+      "checks": [
+        {
+          "id": 1,
+          "name": "alpha is binary (0 or 255)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "softPixels": 0
+          }
+        },
+        {
+          "id": 2,
+          "name": "every opaque colour is in the master palette",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "coloursUsed": 71,
+            "outside": 0
+          }
+        },
+        {
+          "id": 3,
+          "name": "image size equals frame size x frame count",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 4,
+          "name": "ground animations keep the feet baseline on one row",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 5,
+          "name": "silhouette height varies at most 2 px between frames (squash frames excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 6,
+          "name": "no stray single pixels (sparkle VFX excepted)",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 7,
+          "name": "colour count per frame within the limit",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 8,
+          "name": "at least 90% of silhouette edge pixels use an outline or darkest-shade colour",
+          "status": "n/a",
+          "problems": [],
+          "detail": {}
+        },
+        {
+          "id": 9,
+          "name": "reference screens are true pixel art at their logical size (grid check at scale 1)",
+          "status": "pass",
+          "problems": [],
+          "detail": {
+            "size": [
+              195,
+              332
+            ],
+            "logical": [
+              195,
+              332
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "passed": 17,
+  "failed": 0
+}

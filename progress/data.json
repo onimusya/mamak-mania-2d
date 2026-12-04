@@ -821,6 +821,118 @@
       "alt": "Screenshot of critic-round2-r09-phone-ref-full from task-20261129-28"
     },
     {
+      "file": "evidence/task-20261129-28/critic-review-round3/r04b-plate-bottomtext.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round3-r04b-plate-bottomtext",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round3-r04b-plate-bottomtext from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round3/r04b-plate-lives.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round3-r04b-plate-lives",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round3-r04b-plate-lives from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round3/r04b-plate-title.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round3-r04b-plate-title",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round3-r04b-plate-title from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round3/r04b-ref-bottomtext.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round3-r04b-ref-bottomtext",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round3-r04b-ref-bottomtext from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round3/r04b-ref-lives.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round3-r04b-ref-lives",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round3-r04b-ref-lives from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round3/r04b-ref-title.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round3-r04b-ref-title",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round3-r04b-ref-title from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round3/r09-desk-plate-menu.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round3-r09-desk-plate-menu",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round3-r09-desk-plate-menu from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round3/r09-desk-ref-menu.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round3-r09-desk-ref-menu",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round3-r09-desk-ref-menu from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round3/r09-phone-plate-leftarrows.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round3-r09-phone-plate-leftarrows",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round3-r09-phone-plate-leftarrows from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round3/r09-phone-plate-mystery.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round3-r09-phone-plate-mystery",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round3-r09-phone-plate-mystery from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round3/r09-phone-plate-rightbtns-native.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round3-r09-phone-plate-rightbtns-native",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round3-r09-phone-plate-rightbtns-native from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round3/r09-phone-ref-leftarrows.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round3-r09-phone-ref-leftarrows",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round3-r09-phone-ref-leftarrows from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round3/r09-phone-ref-mystery.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round3-r09-phone-ref-mystery",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round3-r09-phone-ref-mystery from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round3/r09-phone-ref-rightbtns-native.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round3-r09-phone-ref-rightbtns-native",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round3-r09-phone-ref-rightbtns-native from task-20261129-28"
+    },
+    {
       "file": "evidence/task-20261129-28/zones-overlay.png",
       "task": "task-20261129-28",
       "screen": "zones-overlay",
@@ -16148,6 +16260,10 @@
         "bytes": 1624004
       },
       {
+        "name": "check-report-attempt4.json",
+        "bytes": 37983
+      },
+      {
         "name": "check-report.json",
         "bytes": 41875
       },
@@ -16214,6 +16330,70 @@
       {
         "name": "critic-review-round2/r09-phone-ref-full.png",
         "bytes": 168596
+      },
+      {
+        "name": "critic-review-round3/CRITIC-REVIEW.md",
+        "bytes": 8804
+      },
+      {
+        "name": "critic-review-round3/r04b-plate-bottomtext.png",
+        "bytes": 17451
+      },
+      {
+        "name": "critic-review-round3/r04b-plate-lives.png",
+        "bytes": 15061
+      },
+      {
+        "name": "critic-review-round3/r04b-plate-title.png",
+        "bytes": 11448
+      },
+      {
+        "name": "critic-review-round3/r04b-ref-bottomtext.png",
+        "bytes": 17159
+      },
+      {
+        "name": "critic-review-round3/r04b-ref-lives.png",
+        "bytes": 15396
+      },
+      {
+        "name": "critic-review-round3/r04b-ref-title.png",
+        "bytes": 11571
+      },
+      {
+        "name": "critic-review-round3/r09-desk-plate-menu.png",
+        "bytes": 9830
+      },
+      {
+        "name": "critic-review-round3/r09-desk-ref-menu.png",
+        "bytes": 8868
+      },
+      {
+        "name": "critic-review-round3/r09-phone-plate-leftarrows.png",
+        "bytes": 10569
+      },
+      {
+        "name": "critic-review-round3/r09-phone-plate-mystery.png",
+        "bytes": 17780
+      },
+      {
+        "name": "critic-review-round3/r09-phone-plate-rightbtns-native.png",
+        "bytes": 15969
+      },
+      {
+        "name": "critic-review-round3/r09-phone-ref-leftarrows.png",
+        "bytes": 10662
+      },
+      {
+        "name": "critic-review-round3/r09-phone-ref-mystery.png",
+        "bytes": 26646
+      },
+      {
+        "name": "critic-review-round3/r09-phone-ref-rightbtns-native.png",
+        "bytes": 15142
+      },
+      {
+        "name": "guard-report-attempt4.json",
+        "bytes": 3106
       },
       {
         "name": "zones-overlay.png",
