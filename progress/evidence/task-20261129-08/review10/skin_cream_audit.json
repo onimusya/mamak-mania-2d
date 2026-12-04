@@ -1,0 +1,108 @@
+{
+  "ateh_idle_pull": {
+    "analysis": [
+      {
+        "label": "ateh_idle_pull_f0",
+        "opaque": 902,
+        "skin_count": 215,
+        "cream_count": 119,
+        "skin_row_min": 24,
+        "skin_row_max": 66,
+        "cream_row_min": 17,
+        "cream_row_max": 67
+      },
+      {
+        "label": "ateh_idle_pull_f4",
+        "opaque": 838,
+        "skin_count": 213,
+        "cream_count": 120,
+        "skin_row_min": 21,
+        "skin_row_max": 77,
+        "cream_row_min": 15,
+        "cream_row_max": 62
+      }
+    ],
+    "consecutive_diff_pct": [
+      76.25,
+      81.02,
+      86.76,
+      95.46,
+      78.07,
+      88.14,
+      77.17
+    ]
+  },
+  "ateh_throw": {
+    "analysis": [
+      {
+        "label": "ateh_throw_f0",
+        "opaque": 1040,
+        "skin_count": 173,
+        "cream_count": 200,
+        "skin_row_min": 24,
+        "skin_row_max": 77,
+        "cream_row_min": 24,
+        "cream_row_max": 57
+      },
+      {
+        "label": "ateh_throw_f2",
+        "opaque": 1038,
+        "skin_count": 241,
+        "cream_count": 171,
+        "skin_row_min": 32,
+        "skin_row_max": 77,
+        "cream_row_min": 25,
+        "cream_row_max": 53
+      },
+      {
+        "label": "ateh_throw_f3",
+        "opaque": 835,
+        "skin_count": 145,
+        "cream_count": 144,
+        "skin_row_min": 29,
+        "skin_row_max": 77,
+        "cream_row_min": 24,
+        "cream_row_max": 68
+      }
+    ]
+  },
+  "ateh_cheer": {
+    "analysis": [
+      {
+        "label": "ateh_cheer_f0",
+        "opaque": 1082,
+        "skin_count": 228,
+        "cream_count": 120,
+        "skin_row_min": 24,
+        "skin_row_max": 77,
+        "cream_row_min": 22,
+        "cream_row_max": 59
+      },
+      {
+        "label": "ateh_cheer_f2",
+        "opaque": 1082,
+        "skin_count": 242,
+        "cream_count": 175,
+        "skin_row_min": 27,
+        "skin_row_max": 77,
+        "cream_row_min": 22,
+        "cream_row_max": 62
+      },
+      {
+        "label": "ateh_cheer_f3",
+        "opaque": 1308,
+        "skin_count": 302,
+        "cream_count": 233,
+        "skin_row_min": 27,
+        "skin_row_max": 77,
+        "cream_row_min": 22,
+        "cream_row_max": 60
+      }
+    ],
+    "consecutive_diff_pct": [
+      86.52,
+      64.07,
+      79.71
+    ]
+  }
+}

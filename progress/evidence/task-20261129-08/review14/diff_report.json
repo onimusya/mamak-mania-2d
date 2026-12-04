@@ -1,0 +1,130 @@
+{
+  "ateh_idle_pull": {
+    "meta": {
+      "frameWidth": 64,
+      "frameHeight": 80,
+      "frames": 8,
+      "fps": 10,
+      "loop": true,
+      "anchor": {
+        "x": 32.0,
+        "y": 79
+      },
+      "squashFrames": [],
+      "ground": true
+    },
+    "diffs": [
+      [
+        0,
+        1,
+        91.61
+      ],
+      [
+        1,
+        2,
+        68.98
+      ],
+      [
+        2,
+        3,
+        79.2
+      ],
+      [
+        3,
+        4,
+        96.45
+      ],
+      [
+        4,
+        5,
+        70.3
+      ],
+      [
+        5,
+        6,
+        88.69
+      ],
+      [
+        6,
+        7,
+        85.92
+      ],
+      [
+        7,
+        0,
+        89.95
+      ]
+    ]
+  },
+  "ateh_throw": {
+    "meta": {
+      "frameWidth": 64,
+      "frameHeight": 80,
+      "frames": 4,
+      "fps": 15,
+      "loop": false,
+      "anchor": {
+        "x": 32.0,
+        "y": 79
+      },
+      "squashFrames": [],
+      "ground": true
+    },
+    "diffs": [
+      [
+        0,
+        1,
+        85.08
+      ],
+      [
+        1,
+        2,
+        69.18
+      ],
+      [
+        2,
+        3,
+        85.77
+      ]
+    ]
+  },
+  "ateh_cheer": {
+    "meta": {
+      "frameWidth": 64,
+      "frameHeight": 80,
+      "frames": 4,
+      "fps": 8,
+      "loop": true,
+      "anchor": {
+        "x": 32.0,
+        "y": 79
+      },
+      "squashFrames": [
+        0
+      ],
+      "ground": true
+    },
+    "diffs": [
+      [
+        0,
+        1,
+        87.65
+      ],
+      [
+        1,
+        2,
+        70.45
+      ],
+      [
+        2,
+        3,
+        79.53
+      ],
+      [
+        3,
+        0,
+        88.66
+      ]
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "ateh_idle_pull": {
+    "frames": 8,
+    "consecutive_diff_pct": [
+      71.04,
+      77.53,
+      83.6,
+      91.08,
+      73.62,
+      83.9,
+      72.75
+    ]
+  },
+  "ateh_throw": {
+    "frames": 4,
+    "consecutive_diff_pct": [
+      72.53,
+      71.92,
+      84.33
+    ]
+  },
+  "ateh_cheer": {
+    "frames": 4,
+    "consecutive_diff_pct": [
+      83.26,
+      60.1,
+      73.66
+    ]
+  }
+}
