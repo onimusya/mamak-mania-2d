@@ -173,6 +173,16 @@ pm run progress (scripts/progress/update.mjs, idempotent, --check); critic tools
 - Biggest remaining gap: live game integration must confirm the 20 fps rapid-throw loop and four release events stay readable with actual item sprites.
 - Next: the gameplay scene task spawns real item sprites from the recorded hand and release points and checks the rapid-throw readability.
 ---
+## 2026-12-04 · task-20261129-12 · Game rules core (headless simulation) and unit tests
+- Status: done (critic PASS, one round of revisions then PASS on second builder submission)
+- Builder: wf-coder (claude-sonnet-4.6)
+- Critic: wf-code-reviewer (claude-opus-4.6, fresh context) · Judges: n/a
+- What was done: Complete headless game-rules simulation in `src/sim/` — seeded RNG, fixed 1/120 s timestep, hero movement (run/jump/dive/slide/cooldown), item flight paths (arc, high-lob, wavy Teh Tarik), catch detection with perfect zone, scoring and combo system (×1/×2/×3), lives and extra-life milestones, Boss Marah meter, bombs (touch and blast), invulnerability, level progression (L1–L10), item weights and interpolation, chef movement, director with fairness constraints, game-over, phase 2/3 event hooks. `createSim()` public API, typed event stream, input log record and replay, bot interface. All gameplay numbers in `src/config/gameplay.ts`; all player-facing strings in `src/i18n/en.ts`. Architecture rule enforced: no Phaser/DOM imports in `src/sim/`. 198 unit tests in 9 files (sim.test.ts, sim-determinism.test.ts, sim-fairness.test.ts, sim-coverage.test.ts) covering every SPEC §5.1, §6.1–6.4, §7.1–7.4 clause with boundary values. First critic run raised BLOCKER F1 (§7.4.2 bomb proximity used relative flight time instead of absolute sim time); builder fixed by threading `elapsedS` through `pickTarget()` and extending the fairness window to 7200 frames.
+- Evidence: `progress/evidence/task-20261129-12/unit-tests.txt`, `progress/evidence/task-20261129-12/coverage-report.txt`
+- Commits: c7cfa9a feat(task-20261129-12): headless sim, unit tests, fairness checks; dde2a14 fix(task-20261129-12): absolute bomb landing time in pickTarget (SPEC 7.4.2)
+- Biggest remaining gap: tests use imported config constants rather than hardcoded SPEC literal values for boundary assertions — a config-pinning test block would fully close the gap.
+- Next: task-20261129-13 (gameplay scene rendering) wires this sim into Phaser and runs at 60 fps.
+
 ## 2026-12-03 · task-20261129-08 · Supporting cast sprite sheets
 - Status: done (closed by lead ruling, not a critic PASS on the original criterion wording)
 - Builder: wf-coder — rounds 1-15 (the earlier sonnet builder), then claude-sonnet-5 for the final fix round in this run

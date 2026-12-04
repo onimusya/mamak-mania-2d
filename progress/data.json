@@ -381,8 +381,8 @@
       "id": "task-20261129-12",
       "number": 12,
       "title": "Game rules core (headless simulation) and unit tests",
-      "folder": "testing",
-      "statusField": "testing",
+      "folder": "done",
+      "statusField": "done",
       "statusMatchesFolder": true,
       "phase": "1 Foundation",
       "builder": "wf-coder",
@@ -393,7 +393,7 @@
       "created": "2026-11-29",
       "started": "2026-12-01",
       "finished": "2026-12-01",
-      "file": "docs/tasks/testing/task-20261129-12.md"
+      "file": "docs/tasks/done/task-20261129-12.md"
     },
     {
       "id": "task-20261129-13",
@@ -669,8 +669,8 @@
   "taskCounts": {
     "pending": 15,
     "in-progress": 0,
-    "testing": 1,
-    "done": 11,
+    "testing": 0,
+    "done": 12,
     "failed": 0
   },
   "screenshots": [
