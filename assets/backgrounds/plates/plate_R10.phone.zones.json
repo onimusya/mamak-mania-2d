@@ -3,70 +3,46 @@
   "size": "phone",
   "logicalWidth": 794,
   "logicalHeight": 360,
-  "note": "Approximate UI zone positions. Verify against reference images before use.",
+  "measuredFrom": "reference image (diff analysis + visual re-measurement)",
   "zones": [
     {
       "id": "receipt_panel",
-      "x": 237,
-      "y": 12,
-      "w": 320,
-      "h": 304,
-      "kind": "panel"
-    },
-    {
-      "id": "receipt_header",
-      "x": 245,
+      "x": 268,
       "y": 16,
-      "w": 304,
-      "h": 28,
-      "kind": "label"
-    },
-    {
-      "id": "receipt_items",
-      "x": 245,
-      "y": 48,
-      "w": 304,
-      "h": 192,
+      "w": 251,
+      "h": 136,
       "kind": "panel"
     },
     {
       "id": "score_total",
-      "x": 245,
-      "y": 244,
-      "w": 304,
-      "h": 36,
+      "x": 332,
+      "y": 217,
+      "w": 73,
+      "h": 47,
       "kind": "number"
     },
     {
       "id": "new_best_stamp",
-      "x": 490,
-      "y": 162,
-      "w": 240,
-      "h": 60,
+      "x": 446,
+      "y": 182,
+      "w": 46,
+      "h": 24,
       "kind": "label"
     },
     {
-      "id": "ali_character",
-      "x": 540,
-      "y": 60,
-      "w": 200,
-      "h": 240,
-      "kind": "icon-slot"
-    },
-    {
       "id": "btn_retry",
-      "x": 245,
-      "y": 296,
-      "w": 140,
-      "h": 40,
+      "x": 203,
+      "y": 307,
+      "w": 160,
+      "h": 42,
       "kind": "button"
     },
     {
       "id": "btn_menu",
-      "x": 409,
-      "y": 296,
-      "w": 140,
-      "h": 40,
+      "x": 431,
+      "y": 307,
+      "w": 160,
+      "h": 42,
       "kind": "button"
     }
   ]

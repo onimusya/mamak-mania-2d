@@ -3,22 +3,22 @@
   "size": "phone",
   "logicalWidth": 794,
   "logicalHeight": 360,
-  "note": "Approximate UI zone positions. Verify against reference images before use.",
+  "measuredFrom": "reference image (diff analysis + visual re-measurement)",
   "zones": [
     {
       "id": "progress_bar",
-      "x": 120,
-      "y": 295,
-      "w": 554,
-      "h": 24,
+      "x": 297,
+      "y": 293,
+      "w": 200,
+      "h": 22,
       "kind": "panel"
     },
     {
       "id": "tap_to_start",
-      "x": 220,
-      "y": 326,
-      "w": 354,
-      "h": 20,
+      "x": 168,
+      "y": 315,
+      "w": 460,
+      "h": 36,
       "kind": "label"
     }
   ]

@@ -693,6 +693,86 @@
   },
   "screenshots": [
     {
+      "file": "evidence/task-20261129-28/before-after.png",
+      "task": "task-20261129-28",
+      "screen": "before-after",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of before-after from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review/R02-best_score_chip-zone-vs-plate.png",
+      "task": "task-20261129-28",
+      "screen": "critic-r02-best-score-chip-zone-vs-plate",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-r02-best-score-chip-zone-vs-plate from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review/R02-best_score_chip-zone-vs-reference.png",
+      "task": "task-20261129-28",
+      "screen": "critic-r02-best-score-chip-zone-vs-reference",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-r02-best-score-chip-zone-vs-reference from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review/R02-desktop-zone-overlay-ref-vs-plate.png",
+      "task": "task-20261129-28",
+      "screen": "critic-r02-desktop-zone-overlay-ref-vs-plate",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-r02-desktop-zone-overlay-ref-vs-plate from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review/R03-desktop-zone-overlay-ref-vs-plate.png",
+      "task": "task-20261129-28",
+      "screen": "critic-r03-desktop-zone-overlay-ref-vs-plate",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-r03-desktop-zone-overlay-ref-vs-plate from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review/R09-desktop-baked-panel-crop.png",
+      "task": "task-20261129-28",
+      "screen": "critic-r09-desktop-baked-panel-crop",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-r09-desktop-baked-panel-crop from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review/R09-desktop-zone-overlay-ref-vs-plate.png",
+      "task": "task-20261129-28",
+      "screen": "critic-r09-desktop-zone-overlay-ref-vs-plate",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-r09-desktop-zone-overlay-ref-vs-plate from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review/R09-phone-baked-panel-full.png",
+      "task": "task-20261129-28",
+      "screen": "critic-r09-phone-baked-panel-full",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-r09-phone-baked-panel-full from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review/R09-phone-JUMP-DIVE-residual-text.png",
+      "task": "task-20261129-28",
+      "screen": "critic-r09-phone-jump-dive-residual-text",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-r09-phone-jump-dive-residual-text from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/zones-overlay.png",
+      "task": "task-20261129-28",
+      "screen": "zones-overlay",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of zones-overlay from task-20261129-28"
+    },
+    {
       "file": "evidence/task-20261129-11/critic-live-desktop-1080.png",
       "task": "task-20261129-11",
       "screen": "critic",
@@ -16006,6 +16086,55 @@
         "bytes": 21639
       }
     ],
-    "task-20261129-28": []
+    "task-20261129-28": [
+      {
+        "name": "before-after.png",
+        "bytes": 1624004
+      },
+      {
+        "name": "check-report.json",
+        "bytes": 41875
+      },
+      {
+        "name": "critic-review/CRITIC-REVIEW.md",
+        "bytes": 5098
+      },
+      {
+        "name": "critic-review/R02-best_score_chip-zone-vs-plate.png",
+        "bytes": 18990
+      },
+      {
+        "name": "critic-review/R02-best_score_chip-zone-vs-reference.png",
+        "bytes": 66298
+      },
+      {
+        "name": "critic-review/R02-desktop-zone-overlay-ref-vs-plate.png",
+        "bytes": 434639
+      },
+      {
+        "name": "critic-review/R03-desktop-zone-overlay-ref-vs-plate.png",
+        "bytes": 378771
+      },
+      {
+        "name": "critic-review/R09-desktop-baked-panel-crop.png",
+        "bytes": 70920
+      },
+      {
+        "name": "critic-review/R09-desktop-zone-overlay-ref-vs-plate.png",
+        "bytes": 323795
+      },
+      {
+        "name": "critic-review/R09-phone-JUMP-DIVE-residual-text.png",
+        "bytes": 43780
+      },
+      {
+        "name": "critic-review/R09-phone-baked-panel-full.png",
+        "bytes": 223006
+      },
+      {
+        "name": "zones-overlay.png",
+        "bytes": 2221035
+      }
+    ]
   }
 }

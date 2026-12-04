@@ -3,70 +3,86 @@
   "size": "phone",
   "logicalWidth": 794,
   "logicalHeight": 360,
-  "note": "Approximate UI zone positions. Verify against reference images before use.",
+  "measuredFrom": "reference image (diff analysis + visual re-measurement)",
   "zones": [
     {
-      "id": "screen_title",
-      "x": 40,
-      "y": 8,
-      "w": 714,
-      "h": 28,
-      "kind": "label"
+      "id": "main_panel",
+      "x": 0,
+      "y": 5,
+      "w": 794,
+      "h": 316,
+      "kind": "panel"
     },
     {
       "id": "setting_music",
-      "x": 30,
-      "y": 48,
-      "w": 734,
-      "h": 40,
+      "x": 120,
+      "y": 52,
+      "w": 554,
+      "h": 28,
       "kind": "panel"
     },
     {
       "id": "setting_sfx",
-      "x": 30,
-      "y": 96,
-      "w": 734,
-      "h": 40,
+      "x": 120,
+      "y": 92,
+      "w": 554,
+      "h": 28,
       "kind": "panel"
     },
     {
       "id": "setting_voice",
-      "x": 30,
-      "y": 144,
-      "w": 734,
-      "h": 40,
+      "x": 120,
+      "y": 132,
+      "w": 554,
+      "h": 28,
       "kind": "panel"
     },
     {
       "id": "setting_shake",
-      "x": 30,
-      "y": 192,
-      "w": 734,
-      "h": 40,
+      "x": 120,
+      "y": 172,
+      "w": 554,
+      "h": 28,
       "kind": "panel"
     },
     {
       "id": "setting_motion",
-      "x": 30,
-      "y": 240,
-      "w": 734,
-      "h": 40,
+      "x": 120,
+      "y": 212,
+      "w": 554,
+      "h": 28,
+      "kind": "panel"
+    },
+    {
+      "id": "setting_haptics",
+      "x": 120,
+      "y": 252,
+      "w": 554,
+      "h": 28,
+      "kind": "panel"
+    },
+    {
+      "id": "setting_btnsize",
+      "x": 120,
+      "y": 292,
+      "w": 554,
+      "h": 28,
       "kind": "panel"
     },
     {
       "id": "btn_reset",
-      "x": 297,
-      "y": 296,
+      "x": 300,
+      "y": 308,
       "w": 200,
-      "h": 40,
+      "h": 38,
       "kind": "button"
     },
     {
       "id": "btn_back",
-      "x": 8,
-      "y": 302,
-      "w": 80,
-      "h": 40,
+      "x": 530,
+      "y": 308,
+      "w": 152,
+      "h": 38,
       "kind": "button"
     }
   ]

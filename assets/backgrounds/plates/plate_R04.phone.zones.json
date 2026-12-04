@@ -3,38 +3,38 @@
   "size": "phone",
   "logicalWidth": 794,
   "logicalHeight": 360,
-  "note": "Approximate UI zone positions. Verify against reference images before use.",
+  "measuredFrom": "reference image (diff analysis + visual re-measurement)",
   "zones": [
     {
       "id": "page_title",
-      "x": 40,
-      "y": 8,
-      "w": 714,
-      "h": 28,
+      "x": 52,
+      "y": 5,
+      "w": 690,
+      "h": 36,
       "kind": "label"
     },
     {
       "id": "content_area",
-      "x": 30,
-      "y": 40,
-      "w": 734,
-      "h": 240,
+      "x": 68,
+      "y": 44,
+      "w": 658,
+      "h": 266,
       "kind": "panel"
     },
     {
       "id": "btn_back",
-      "x": 8,
-      "y": 302,
-      "w": 80,
-      "h": 40,
+      "x": 12,
+      "y": 316,
+      "w": 112,
+      "h": 38,
       "kind": "button"
     },
     {
       "id": "btn_next",
-      "x": 706,
-      "y": 302,
-      "w": 80,
-      "h": 40,
+      "x": 581,
+      "y": 211,
+      "w": 38,
+      "h": 34,
       "kind": "button"
     },
     {
@@ -42,7 +42,7 @@
       "x": 357,
       "y": 338,
       "w": 80,
-      "h": 16,
+      "h": 20,
       "kind": "label"
     }
   ]

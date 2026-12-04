@@ -3,54 +3,134 @@
   "size": "phone",
   "logicalWidth": 794,
   "logicalHeight": 360,
-  "note": "Approximate UI zone positions. Verify against reference images before use.",
+  "measuredFrom": "reference image (diff analysis + visual re-measurement)",
   "zones": [
     {
+      "id": "score_hud",
+      "x": 4,
+      "y": 4,
+      "w": 104,
+      "h": 50,
+      "kind": "number"
+    },
+    {
+      "id": "level_chip",
+      "x": 4,
+      "y": 57,
+      "w": 60,
+      "h": 18,
+      "kind": "label"
+    },
+    {
+      "id": "lives_hud",
+      "x": 694,
+      "y": 4,
+      "w": 74,
+      "h": 20,
+      "kind": "icon-slot"
+    },
+    {
+      "id": "boss_meter",
+      "x": 696,
+      "y": 26,
+      "w": 70,
+      "h": 14,
+      "kind": "panel"
+    },
+    {
+      "id": "pause_btn",
+      "x": 762,
+      "y": 4,
+      "w": 28,
+      "h": 28,
+      "kind": "button"
+    },
+    {
+      "id": "touch_left",
+      "x": 10,
+      "y": 299,
+      "w": 52,
+      "h": 52,
+      "kind": "button"
+    },
+    {
+      "id": "touch_right",
+      "x": 70,
+      "y": 299,
+      "w": 52,
+      "h": 52,
+      "kind": "button"
+    },
+    {
+      "id": "btn_jump",
+      "x": 587,
+      "y": 331,
+      "w": 37,
+      "h": 29,
+      "kind": "button"
+    },
+    {
+      "id": "btn_dive",
+      "x": 752,
+      "y": 320,
+      "w": 40,
+      "h": 38,
+      "kind": "button"
+    },
+    {
       "id": "panel_pause",
-      "x": 227,
-      "y": 48,
-      "w": 340,
-      "h": 264,
+      "x": 240,
+      "y": 42,
+      "w": 314,
+      "h": 272,
       "kind": "panel"
     },
     {
       "id": "panel_title",
-      "x": 243,
-      "y": 52,
-      "w": 308,
-      "h": 24,
+      "x": 256,
+      "y": 47,
+      "w": 282,
+      "h": 26,
       "kind": "label"
     },
     {
       "id": "btn_resume",
-      "x": 243,
-      "y": 86,
-      "w": 308,
-      "h": 36,
+      "x": 256,
+      "y": 81,
+      "w": 282,
+      "h": 42,
       "kind": "button"
     },
     {
       "id": "btn_restart",
-      "x": 243,
-      "y": 132,
-      "w": 308,
+      "x": 256,
+      "y": 133,
+      "w": 282,
       "h": 36,
       "kind": "button"
     },
     {
       "id": "btn_settings",
-      "x": 243,
-      "y": 178,
-      "w": 308,
+      "x": 256,
+      "y": 177,
+      "w": 282,
       "h": 36,
       "kind": "button"
     },
     {
       "id": "btn_quit",
-      "x": 243,
-      "y": 224,
-      "w": 308,
+      "x": 256,
+      "y": 221,
+      "w": 282,
       "h": 36,
+      "kind": "button"
+    },
+    {
+      "id": "diff_01",
+      "x": 388,
+      "y": 339,
+      "w": 60,
+      "h": 21,
       "kind": "button"
     }
   ]

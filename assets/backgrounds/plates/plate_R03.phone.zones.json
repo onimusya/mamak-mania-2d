@@ -3,31 +3,47 @@
   "size": "phone",
   "logicalWidth": 794,
   "logicalHeight": 360,
-  "note": "Approximate UI zone positions. Verify against reference images before use.",
+  "measuredFrom": "reference image (diff analysis + visual re-measurement)",
   "zones": [
     {
+      "id": "title_banner",
+      "x": 254,
+      "y": 0,
+      "w": 385,
+      "h": 6,
+      "kind": "label"
+    },
+    {
       "id": "card_mamak",
-      "x": 40,
-      "y": 20,
-      "w": 337,
-      "h": 290,
+      "x": 36,
+      "y": 48,
+      "w": 322,
+      "h": 268,
       "kind": "panel"
     },
     {
       "id": "card_pasar",
-      "x": 417,
-      "y": 20,
-      "w": 337,
-      "h": 290,
+      "x": 436,
+      "y": 48,
+      "w": 322,
+      "h": 268,
       "kind": "panel"
     },
     {
       "id": "btn_back",
-      "x": 8,
-      "y": 305,
-      "w": 80,
-      "h": 40,
+      "x": 14,
+      "y": 316,
+      "w": 120,
+      "h": 36,
       "kind": "button"
+    },
+    {
+      "id": "diff_01",
+      "x": 99,
+      "y": 0,
+      "w": 86,
+      "h": 30,
+      "kind": "number"
     }
   ]
 }
