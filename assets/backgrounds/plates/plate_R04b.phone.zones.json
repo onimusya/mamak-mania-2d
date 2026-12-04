@@ -3,7 +3,7 @@
   "size": "phone",
   "logicalWidth": 794,
   "logicalHeight": 360,
-  "measuredFrom": "OCR at 3x NN upscale (rapidocr-onnxruntime 1.4.4), 6px padding per side, attempt 7",
+  "measuredFrom": "attempt 8: R04b phone variance spike at y=69; content_area.y=65 (4px margin), restore_preserve step handles page_title overlap",
   "zones": [
     {
       "id": "page_title",
@@ -16,9 +16,9 @@
     {
       "id": "content_area",
       "x": 68,
-      "y": 82,
+      "y": 65,
       "w": 658,
-      "h": 228,
+      "h": 245,
       "kind": "panel"
     },
     {
