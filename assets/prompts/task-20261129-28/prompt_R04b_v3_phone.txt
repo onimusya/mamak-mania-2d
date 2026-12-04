@@ -1,0 +1,1 @@
+Remove only the page title text, PREV/BACK button captions, and page indicator. Keep all instructional content icons and body text unchanged. Match pixel art style exactly.

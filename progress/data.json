@@ -765,6 +765,62 @@
       "alt": "Screenshot of critic-r09-phone-jump-dive-residual-text from task-20261129-28"
     },
     {
+      "file": "evidence/task-20261129-28/critic-review-round2/r03-title-cropped.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round2-r03-title-cropped",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round2-r03-title-cropped from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round2/r03-title-ref.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round2-r03-title-ref",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round2-r03-title-ref from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round2/r04b-plate-blank-content.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round2-r04b-plate-blank-content",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round2-r04b-plate-blank-content from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round2/r04b-reference-content.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round2-r04b-reference-content",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round2-r04b-reference-content from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round2/r09-desktop-score-leak.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round2-r09-desktop-score-leak",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round2-r09-desktop-score-leak from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round2/r09-phone-plate-full.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round2-r09-phone-plate-full",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round2-r09-phone-plate-full from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round2/r09-phone-ref-full.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round2-r09-phone-ref-full",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round2-r09-phone-ref-full from task-20261129-28"
+    },
+    {
       "file": "evidence/task-20261129-28/zones-overlay.png",
       "task": "task-20261129-28",
       "screen": "zones-overlay",
@@ -16130,6 +16186,34 @@
       {
         "name": "critic-review/R09-phone-baked-panel-full.png",
         "bytes": 223006
+      },
+      {
+        "name": "critic-review-round2/r03-title-cropped.png",
+        "bytes": 10940
+      },
+      {
+        "name": "critic-review-round2/r03-title-ref.png",
+        "bytes": 12574
+      },
+      {
+        "name": "critic-review-round2/r04b-plate-blank-content.png",
+        "bytes": 116290
+      },
+      {
+        "name": "critic-review-round2/r04b-reference-content.png",
+        "bytes": 146457
+      },
+      {
+        "name": "critic-review-round2/r09-desktop-score-leak.png",
+        "bytes": 7019
+      },
+      {
+        "name": "critic-review-round2/r09-phone-plate-full.png",
+        "bytes": 167846
+      },
+      {
+        "name": "critic-review-round2/r09-phone-ref-full.png",
+        "bytes": 168596
       },
       {
         "name": "zones-overlay.png",

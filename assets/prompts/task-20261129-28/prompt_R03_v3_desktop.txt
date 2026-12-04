@@ -1,0 +1,1 @@
+Remove only the title text from inside the title panel banner and the BACK button caption. Keep the panel frame, borders, and rivets exactly in place. Keep both mode selection cards and all other elements. Match pixel art style exactly.

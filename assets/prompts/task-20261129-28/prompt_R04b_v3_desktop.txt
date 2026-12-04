@@ -1,0 +1,1 @@
+Remove only the page title text from the top banner, the PREV button caption, the BACK button caption, and the page indicator. Keep the entire content area unchanged including all instructional icons and body text. Match pixel art style and palette exactly.
