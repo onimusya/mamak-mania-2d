@@ -381,8 +381,8 @@
       "id": "task-20261129-12",
       "number": 12,
       "title": "Game rules core (headless simulation) and unit tests",
-      "folder": "pending",
-      "statusField": "pending",
+      "folder": "testing",
+      "statusField": "testing",
       "statusMatchesFolder": true,
       "phase": "1 Foundation",
       "builder": "wf-coder",
@@ -391,9 +391,9 @@
       "dependsOn": "task-20261129-02, and the art tasks 06-11 done (the user asked for the complete asset set before game coding starts)",
       "budget": "$0",
       "created": "2026-11-29",
-      "started": "",
-      "finished": "",
-      "file": "docs/tasks/pending/task-20261129-12.md"
+      "started": "2026-12-01",
+      "finished": "2026-12-01",
+      "file": "docs/tasks/testing/task-20261129-12.md"
     },
     {
       "id": "task-20261129-13",
@@ -667,9 +667,9 @@
     }
   ],
   "taskCounts": {
-    "pending": 16,
+    "pending": 15,
     "in-progress": 0,
-    "testing": 0,
+    "testing": 1,
     "done": 11,
     "failed": 0
   },
@@ -9625,6 +9625,14 @@
     {
       "kind": "unit",
       "label": "Vitest (unit-tests.txt)",
+      "result": "Tests: 198 passed, 0 failed. Files: 9 passed, 0 failed. Duration 11.11s",
+      "task": "task-20261129-12",
+      "file": "evidence/task-20261129-12/unit-tests.txt",
+      "source": "evidence"
+    },
+    {
+      "kind": "unit",
+      "label": "Vitest (unit-tests.txt)",
       "result": "Tests: 75 passed, 0 failed. Files: 5 passed, 0 failed. Duration 15.88s",
       "task": "task-20261129-11",
       "file": "evidence/task-20261129-11/unit-tests.txt",
@@ -15968,6 +15976,16 @@
       {
         "name": "unit-tests.txt",
         "bytes": 238
+      }
+    ],
+    "task-20261129-12": [
+      {
+        "name": "coverage-report.txt",
+        "bytes": 1338
+      },
+      {
+        "name": "unit-tests.txt",
+        "bytes": 225
       }
     ]
   }

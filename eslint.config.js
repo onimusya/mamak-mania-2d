@@ -9,6 +9,9 @@ export default tseslint.config(
   {
     files: ['**/*.{ts,js,mjs}'],
     languageOptions: { globals: { ...globals.browser, ...globals.node } },
+    rules: {
+      '@typescript-eslint/no-unused-vars': ['error', { argsIgnorePattern: '^_', varsIgnorePattern: '^_' }],
+    },
   },
   {
     // SPEC 15.3: the simulation is pure TypeScript. It must never import Phaser,

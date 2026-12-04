@@ -1,0 +1,9 @@
+﻿
+ RUN  v5.1.2 C:/Projects/Web/mamak-mania-2d/.worktrees/task-20261129-12
+
+
+ Test Files  9 passed (9)
+      Tests  198 passed (198)
+   Start at  10:51:57
+   Duration  11.11s (tests 92%, import 7%, worker 1%, transform 1%)
+
