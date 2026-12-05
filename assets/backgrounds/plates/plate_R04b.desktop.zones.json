@@ -3,7 +3,7 @@
   "size": "desktop",
   "logicalWidth": 640,
   "logicalHeight": 360,
-  "measuredFrom": "attempt 8: R04 vs R04b row-variance comparison shows content spike at y=72; content_area.y=68 (4px margin), restore_preserve step handles page_title overlap",
+  "measuredFrom": "attempt 9: button-colour pixel scans on R04b-how-to-play-p2.desktop.png — btn_prev art x=0-212 y=311-349; page_dots art x=295-415 y=310-348; btn_back art x=462-583 y=311-351; zones add 5-7px margin all sides",
   "zones": [
     {
       "id": "page_title",
@@ -23,26 +23,26 @@
     },
     {
       "id": "btn_prev",
-      "x": 140,
-      "y": 318,
-      "w": 54,
-      "h": 27,
+      "x": 0,
+      "y": 311,
+      "w": 215,
+      "h": 42,
       "kind": "button"
     },
     {
       "id": "btn_back",
-      "x": 484,
-      "y": 315,
-      "w": 83,
-      "h": 35,
+      "x": 458,
+      "y": 311,
+      "w": 128,
+      "h": 43,
       "kind": "button"
     },
     {
       "id": "page_dots",
-      "x": 299,
-      "y": 325,
-      "w": 46,
-      "h": 30,
+      "x": 293,
+      "y": 310,
+      "w": 124,
+      "h": 42,
       "kind": "label"
     }
   ]

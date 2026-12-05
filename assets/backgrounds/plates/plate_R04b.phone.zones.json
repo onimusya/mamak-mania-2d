@@ -3,7 +3,7 @@
   "size": "phone",
   "logicalWidth": 794,
   "logicalHeight": 360,
-  "measuredFrom": "attempt 8: R04b phone variance spike at y=69; content_area.y=65 (4px margin), restore_preserve step handles page_title overlap",
+  "measuredFrom": "attempt 9: button-colour pixel scans on R04b-how-to-play-p2.phone.png — btn_prev art x=0-241 y=311-347; page_dots art x=376-415 y=307-349; btn_back art x=547-695 y=307-349; content_area.h=241 (y=65-305) to free y=307-309 from restore_preserve; zones add 5-7px margin",
   "zones": [
     {
       "id": "page_title",
@@ -18,31 +18,31 @@
       "x": 68,
       "y": 65,
       "w": 658,
-      "h": 245,
+      "h": 241,
       "kind": "panel"
     },
     {
       "id": "btn_prev",
-      "x": 156,
-      "y": 314,
-      "w": 63,
-      "h": 32,
+      "x": 0,
+      "y": 311,
+      "w": 244,
+      "h": 39,
       "kind": "button"
     },
     {
       "id": "btn_back",
-      "x": 577,
-      "y": 311,
-      "w": 87,
-      "h": 37,
+      "x": 543,
+      "y": 307,
+      "w": 153,
+      "h": 46,
       "kind": "button"
     },
     {
       "id": "page_dots",
-      "x": 371,
-      "y": 323,
-      "w": 50,
-      "h": 31,
+      "x": 360,
+      "y": 307,
+      "w": 78,
+      "h": 46,
       "kind": "label"
     }
   ]

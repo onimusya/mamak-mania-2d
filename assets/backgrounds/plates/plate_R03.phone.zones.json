@@ -44,14 +44,6 @@
       "w": 85,
       "h": 28,
       "kind": "label"
-    },
-    {
-      "id": "selected_badge",
-      "x": 240,
-      "y": 303,
-      "w": 85,
-      "h": 28,
-      "kind": "label"
     }
   ]
 }

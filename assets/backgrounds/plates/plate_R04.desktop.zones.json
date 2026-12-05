@@ -3,7 +3,7 @@
   "size": "desktop",
   "logicalWidth": 640,
   "logicalHeight": 360,
-  "measuredFrom": "OCR at 3x NN upscale (rapidocr-onnxruntime 1.4.4), 6px padding per side, attempt 7",
+  "measuredFrom": "attempt 9: button-colour pixel scan on reference R04-how-to-play.desktop.png — btn art x=473-639 y=299-347; zone x=466,y=295,w=174,h=55 (7px left margin, extends to right image edge, 4px top/bottom margin)",
   "zones": [
     {
       "id": "page_title",
@@ -31,10 +31,10 @@
     },
     {
       "id": "btn_next",
-      "x": 487,
-      "y": 306,
-      "w": 79,
-      "h": 36,
+      "x": 466,
+      "y": 295,
+      "w": 174,
+      "h": 55,
       "kind": "button"
     },
     {

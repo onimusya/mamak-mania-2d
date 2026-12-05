@@ -1301,6 +1301,134 @@
       "alt": "Screenshot of critic-round7-r11-phone-highscores-leak-ref from task-20261129-28"
     },
     {
+      "file": "evidence/task-20261129-28/critic-review-round8/r03-desktop-titlebanner-plate-FIXED.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round8-r03-desktop-titlebanner-plate-fixed",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round8-r03-desktop-titlebanner-plate-fixed from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round8/r03-desktop-titlebanner-ref-FIXED.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round8-r03-desktop-titlebanner-ref-fixed",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round8-r03-desktop-titlebanner-ref-fixed from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round8/r04-desktop-btnnext-plate-LEAK.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round8-r04-desktop-btnnext-plate-leak",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round8-r04-desktop-btnnext-plate-leak from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round8/r04-desktop-btnnext-ref-LEAK.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round8-r04-desktop-btnnext-ref-leak",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round8-r04-desktop-btnnext-ref-leak from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round8/r04-phone-btnnext-plate-LEAK.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round8-r04-phone-btnnext-plate-leak",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round8-r04-phone-btnnext-plate-leak from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round8/r04-phone-btnnext-ref-LEAK.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round8-r04-phone-btnnext-ref-leak",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round8-r04-phone-btnnext-ref-leak from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round8/r04b-desktop-navrow-plate-LEAK.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round8-r04b-desktop-navrow-plate-leak",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round8-r04b-desktop-navrow-plate-leak from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round8/r04b-desktop-navrow-ref-LEAK.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round8-r04b-desktop-navrow-ref-leak",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round8-r04b-desktop-navrow-ref-leak from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round8/r04b-desktop-perfectcatch-plate-FIXED.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round8-r04b-desktop-perfectcatch-plate-fixed",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round8-r04b-desktop-perfectcatch-plate-fixed from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round8/r04b-desktop-perfectcatch-ref-FIXED.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round8-r04b-desktop-perfectcatch-ref-fixed",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round8-r04b-desktop-perfectcatch-ref-fixed from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round8/r04b-phone-navrow-plate-LEAK.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round8-r04b-phone-navrow-plate-leak",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round8-r04b-phone-navrow-plate-leak from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round8/r04b-phone-navrow-ref-LEAK.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round8-r04b-phone-navrow-ref-leak",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round8-r04b-phone-navrow-ref-leak from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round8/r04b-phone-perfectcatch-plate-FIXED.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round8-r04b-phone-perfectcatch-plate-fixed",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round8-r04b-phone-perfectcatch-plate-fixed from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round8/r04b-phone-perfectcatch-ref-FIXED.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round8-r04b-phone-perfectcatch-ref-fixed",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round8-r04b-phone-perfectcatch-ref-fixed from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round8/r11-phone-titlepanel-plate-FIXED.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round8-r11-phone-titlepanel-plate-fixed",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round8-r11-phone-titlepanel-plate-fixed from task-20261129-28"
+    },
+    {
+      "file": "evidence/task-20261129-28/critic-review-round8/r11-phone-titlepanel-ref-FIXED.png",
+      "task": "task-20261129-28",
+      "screen": "critic-round8-r11-phone-titlepanel-ref-fixed",
+      "viewport": "unknown",
+      "caption": "",
+      "alt": "Screenshot of critic-round8-r11-phone-titlepanel-ref-fixed from task-20261129-28"
+    },
+    {
       "file": "evidence/task-20261129-28/zones-overlay.png",
       "task": "task-20261129-28",
       "screen": "zones-overlay",
@@ -16648,6 +16776,14 @@
         "bytes": 37983
       },
       {
+        "name": "check-report-attempt9.json",
+        "bytes": 37983
+      },
+      {
+        "name": "check-report-critic-round8.json",
+        "bytes": 36878
+      },
+      {
         "name": "check-report-round5.json",
         "bytes": 36878
       },
@@ -17008,6 +17144,86 @@
         "bytes": 31824
       },
       {
+        "name": "critic-review-round8/CRITIC-REVIEW.md",
+        "bytes": 8334
+      },
+      {
+        "name": "critic-review-round8/check-report.json",
+        "bytes": 36878
+      },
+      {
+        "name": "critic-review-round8/guard-report.json",
+        "bytes": 3106
+      },
+      {
+        "name": "critic-review-round8/leak-report.json",
+        "bytes": 1498
+      },
+      {
+        "name": "critic-review-round8/r03-desktop-titlebanner-plate-FIXED.png",
+        "bytes": 5638
+      },
+      {
+        "name": "critic-review-round8/r03-desktop-titlebanner-ref-FIXED.png",
+        "bytes": 18850
+      },
+      {
+        "name": "critic-review-round8/r04-desktop-btnnext-plate-LEAK.png",
+        "bytes": 9778
+      },
+      {
+        "name": "critic-review-round8/r04-desktop-btnnext-ref-LEAK.png",
+        "bytes": 12108
+      },
+      {
+        "name": "critic-review-round8/r04-phone-btnnext-plate-LEAK.png",
+        "bytes": 15556
+      },
+      {
+        "name": "critic-review-round8/r04-phone-btnnext-ref-LEAK.png",
+        "bytes": 18195
+      },
+      {
+        "name": "critic-review-round8/r04b-desktop-navrow-plate-LEAK.png",
+        "bytes": 21064
+      },
+      {
+        "name": "critic-review-round8/r04b-desktop-navrow-ref-LEAK.png",
+        "bytes": 26070
+      },
+      {
+        "name": "critic-review-round8/r04b-desktop-perfectcatch-plate-FIXED.png",
+        "bytes": 32147
+      },
+      {
+        "name": "critic-review-round8/r04b-desktop-perfectcatch-ref-FIXED.png",
+        "bytes": 38082
+      },
+      {
+        "name": "critic-review-round8/r04b-phone-navrow-plate-LEAK.png",
+        "bytes": 20019
+      },
+      {
+        "name": "critic-review-round8/r04b-phone-navrow-ref-LEAK.png",
+        "bytes": 25431
+      },
+      {
+        "name": "critic-review-round8/r04b-phone-perfectcatch-plate-FIXED.png",
+        "bytes": 28833
+      },
+      {
+        "name": "critic-review-round8/r04b-phone-perfectcatch-ref-FIXED.png",
+        "bytes": 34503
+      },
+      {
+        "name": "critic-review-round8/r11-phone-titlepanel-plate-FIXED.png",
+        "bytes": 7958
+      },
+      {
+        "name": "critic-review-round8/r11-phone-titlepanel-ref-FIXED.png",
+        "bytes": 23555
+      },
+      {
         "name": "guard-report-attempt4.json",
         "bytes": 3106
       },
@@ -17028,11 +17244,19 @@
         "bytes": 3106
       },
       {
+        "name": "guard-report-attempt9.json",
+        "bytes": 3106
+      },
+      {
         "name": "leak-report-attempt7.json",
         "bytes": 1498
       },
       {
         "name": "leak-report-attempt8.json",
+        "bytes": 1498
+      },
+      {
+        "name": "leak-report-attempt9.json",
         "bytes": 1498
       },
       {

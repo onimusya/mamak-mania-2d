@@ -3,7 +3,7 @@
   "size": "phone",
   "logicalWidth": 794,
   "logicalHeight": 360,
-  "measuredFrom": "OCR at 3x NN upscale (rapidocr-onnxruntime 1.4.4), 6px padding per side, attempt 7",
+  "measuredFrom": "attempt 9: button-colour pixel scan on reference R04-how-to-play.phone.png — btn art x=550-793 y=303-341; zone x=543,y=299,w=251,h=46 (extends to right image edge)",
   "zones": [
     {
       "id": "page_title",
@@ -31,10 +31,10 @@
     },
     {
       "id": "btn_next",
-      "x": 588,
-      "y": 306,
-      "w": 73,
-      "h": 33,
+      "x": 543,
+      "y": 299,
+      "w": 251,
+      "h": 46,
       "kind": "button"
     },
     {

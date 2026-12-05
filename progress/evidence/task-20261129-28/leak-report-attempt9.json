@@ -1,0 +1,92 @@
+{
+  "passed": 17,
+  "failed": 0,
+  "total": 17,
+  "plates": [
+    {
+      "plate": "plate_R01.desktop",
+      "ok": true,
+      "leaks": []
+    },
+    {
+      "plate": "plate_R01.phone",
+      "ok": true,
+      "leaks": []
+    },
+    {
+      "plate": "plate_R02.desktop",
+      "ok": true,
+      "leaks": []
+    },
+    {
+      "plate": "plate_R02.phone",
+      "ok": true,
+      "leaks": []
+    },
+    {
+      "plate": "plate_R03.desktop",
+      "ok": true,
+      "leaks": []
+    },
+    {
+      "plate": "plate_R03.phone",
+      "ok": true,
+      "leaks": []
+    },
+    {
+      "plate": "plate_R04.desktop",
+      "ok": true,
+      "leaks": []
+    },
+    {
+      "plate": "plate_R04.phone",
+      "ok": true,
+      "leaks": []
+    },
+    {
+      "plate": "plate_R04b.desktop",
+      "ok": true,
+      "leaks": []
+    },
+    {
+      "plate": "plate_R04b.phone",
+      "ok": true,
+      "leaks": []
+    },
+    {
+      "plate": "plate_R10.desktop",
+      "ok": true,
+      "leaks": []
+    },
+    {
+      "plate": "plate_R10.phone",
+      "ok": true,
+      "leaks": []
+    },
+    {
+      "plate": "plate_R11.desktop",
+      "ok": true,
+      "leaks": []
+    },
+    {
+      "plate": "plate_R11.phone",
+      "ok": true,
+      "leaks": []
+    },
+    {
+      "plate": "plate_R12.desktop",
+      "ok": true,
+      "leaks": []
+    },
+    {
+      "plate": "plate_R12.phone",
+      "ok": true,
+      "leaks": []
+    },
+    {
+      "plate": "plate_R13.portrait",
+      "ok": true,
+      "leaks": []
+    }
+  ]
+}
